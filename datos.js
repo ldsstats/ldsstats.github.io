@@ -2004,16 +2004,16 @@ function generarHome() {
             ]},
        ]},
      { id: "2026-11-27", label: "VIE 27/11", torneos: [
-            { nombre: "FUTSAL PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 1", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
+            { nombre: "PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 1", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
             {l:"Comercial", v:"Villa Mitre", hora:"20:30", gl:8, gv:5, claseL:"comercial", claseV:"villamitre"},
-            {l:"Los 3 Chiflados", v:"Argentinos del Sud", hora:"22:00", gl:null, gv:null, claseL:"los3chiflados", claseV:"sydargentinos"},
+            {l:"Los 3 Chiflados", v:"Argentinos del Sud", hora:"22:00", gl:8, gv:2, claseL:"los3chiflados", claseV:"sydargentinos"},
             ]},
        ]},
      { id: "2026-11-28", label: "SÁB 28/11", torneos: [
             { nombre: "PROMOCIONAL | FINAL ANUAL", cat: "promocional", torLink: "promocional", noAutoResult: true, partidos: [
             {l:"Olimpo", v:"Comercial", hora:"17:00", gl:null, gv:null, claseL:"olimpo", claseV:"comercial",nota:"El ganador ascenderá; el perdedor jugará la promoción ante Sporting"},
             ]},
-            { nombre: "FUTSAL PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 2", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
+            { nombre: "PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 2", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
             {l:"Los 3 Chiflados", v:"Villa Mitre", hora:"20:30", gl:null, gv:null, claseL:"los3chiflados", claseV:"villamitre"},
             {l:"Comercial", v:"Argentinos del Sud", hora:"21:00", gl:null, gv:null, claseL:"comercial", claseV:"sydargentinos"},
             ]},
@@ -2026,7 +2026,7 @@ function generarHome() {
             { nombre: "REGIONAL FEDERAL AMATEUR | FINAL BONAERENSE PAMPEANA SUR | VUELTA", cat: "promocional", torLink: "promocional", noAutoResult: true, partidos: [
             {l:"Racing de Olavarría", v:"Huracán", hora:"20:00", gl:null, gv:null, claseL:"racingolavarria", claseV:"huracan",nota:"Ida: 1-3"},
             ]},
-            { nombre: "FUTSAL PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 3", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
+            { nombre: "PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 3", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
             {l:"Villa Mitre", v:"Argentinos del Sud", hora:"15:00", gl:null, gv:null, claseL:"villamitre", claseV:"sydargentinos"},
             {l:"Comercial", v:"Los 3 Chiflados", hora:"17:00", gl:null, gv:null, claseL:"comercial", claseV:"los3chiflados"},
             ]},
@@ -18039,6 +18039,7 @@ const BD_H2H = {
         { fecha: "Apertura 2026 - Fecha 9", torneo: "futsalreserva", l: "Comercial", v: "Villa Mitre", gl: 1, gv: 5 },
         { fecha: "Clausura 2026 - Fecha 9", torneo: "futsal", l: "Villa Mitre", v: "Comercial", gl: 1, gv: 4 },
         { fecha: "Clausura 2026 - Fecha 9", torneo: "futsalreserva", l: "Villa Mitre", v: "Comercial", gl: 5, gv: 3 },
+        { fecha: "Torneo Promocional - Subregión Pampeana Sur - Fecha 1", torneo: "futsal", l: "Comercial", v: "Villa Mitre", gl: 8, gv: 5 },
     ],
     "Dep. Futsal|Pacífico BB": [
         { fecha: "Apertura 2026 - Fecha 9", torneo: "futsal", l: "Dep. Futsal", v: "Pacífico BB", gl: 4, gv: 6 },
@@ -26431,15 +26432,15 @@ function generarFemeninoFinalAnual() {
 
 const BD_FUTSAL_PROMO_PAMPEANA = {
     posiciones: [
+        { n: "Los 3 Chiflados",    cl: "los3chiflados", pj: 1, pg: 1, pe: 0, pp: 0, gf: 8, gc: 2, pts: 3 },
         { n: "Comercial",          cl: "comercial",     pj: 1, pg: 1, pe: 0, pp: 0, gf: 8, gc: 5, pts: 3 },
-        { n: "Los 3 Chiflados",    cl: "los3chiflados", pj: 0, pg: 0, pe: 0, pp: 0, gf: 0, gc: 0, pts: 0 },
-        { n: "Argentinos del Sud", cl: "sydargentinos", pj: 0, pg: 0, pe: 0, pp: 0, gf: 0, gc: 0, pts: 0 },
-        { n: "Villa Mitre",        cl: "villamitre",    pj: 1, pg: 0, pe: 0, pp: 1, gf: 5, gc: 8, pts: 0 }
+        { n: "Villa Mitre",        cl: "villamitre",    pj: 1, pg: 0, pe: 0, pp: 1, gf: 5, gc: 8, pts: 0 },
+        { n: "Argentinos del Sud", cl: "sydargentinos", pj: 1, pg: 0, pe: 0, pp: 1, gf: 2, gc: 8, pts: 0 },
     ],
     fixture: [
         { fecha: 1, partidos: [
-            { l: "Comercial",       lk: "comercial",     v: "Villa Mitre",        vk: "villamitre",    hora: "20:30hs", gl: null, gv: null },
-            { l: "Los 3 Chiflados", lk: "los3chiflados", v: "Argentinos del Sud", vk: "sydargentinos", hora: "22:00hs", gl: null, gv: null }
+            { l: "Comercial",       lk: "comercial",     v: "Villa Mitre",        vk: "villamitre",    hora: "20:30hs", gl: 8, gv: 5 },
+            { l: "Los 3 Chiflados", lk: "los3chiflados", v: "Argentinos del Sud", vk: "sydargentinos", hora: "22:00hs", gl: 8, gv: 2 }
         ]},
         { fecha: 2, partidos: [
             { l: "Los 3 Chiflados", lk: "los3chiflados", v: "Villa Mitre",        vk: "villamitre",    hora: "19:00hs", gl: null, gv: null },
