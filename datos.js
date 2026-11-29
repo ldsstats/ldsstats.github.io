@@ -1948,7 +1948,7 @@ BD_FIXTURES.segundafemenino.reserva.find(f => f.fecha === 27).partidos.forEach(p
 });
 
 
-let diaSeleccionadoHome = "2026-11-28"; 
+let diaSeleccionadoHome = "2026-11-29"; 
 let mercadoPasesAbierto = false;
 
 function toggleMercadoPasesHome() {
@@ -2011,14 +2011,23 @@ function generarHome() {
        ]},
      { id: "2026-11-28", label: "SÁB 28/11", torneos: [
             { nombre: "PROMOCIONAL | FINAL ANUAL", cat: "promocional", torLink: "promocional", noAutoResult: true, partidos: [
-            {l:"Olimpo", v:"Comercial", hora:"17:00", gl:null, gv:null, claseL:"olimpo", claseV:"comercial",nota:"El ganador ascenderá; el perdedor jugará la promoción ante Sporting"},
+            {l:"Olimpo", v:"Comercial", hora:"17:00", gl:5, gv:1, claseL:"olimpo", claseV:"comercial",nota:"El ganador ascenderá; el perdedor jugará la promoción ante Sporting"},
+            ]},
+            { nombre: "PROMOCIÓN | FÚTBOL FEMENINO | PARTIDO 1", cat: "femenino", torLink: "femenino", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Petroquímicos", hora:"17:00", gl:0, gv:1, claseL:"laarmonia", claseV:"petroquimicos",nota:"Si gana La Armonía o empatan, el Velezano queda en Primera; si gana Petroquímicos se fuerza un segundo partido en terreno neutral"},
             ]},
             { nombre: "PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 2", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
             {l:"Los 3 Chiflados", v:"Villa Mitre", hora:"20:30", gl:null, gv:null, claseL:"los3chiflados", claseV:"villamitre"},
-            {l:"Comercial", v:"Argentinos del Sud", hora:"21:00", gl:null, gv:null, claseL:"comercial", claseV:"sydargentinos"},
+            {l:"Comercial", v:"Argentinos del Sud", hora:"21:00", gl:4, gv:3, claseL:"comercial", claseV:"sydargentinos"},
             ]},
        ]},
      { id: "2026-11-29", label: "DOM 29/11", torneos: [
+            { nombre: "FEMENINO | FINAL ANUAL", cat: "femenino", torLink: "femenino", noAutoResult: true, partidos: [
+            {l:"Municipales", v:"Villa Mitre", hora:"16:00", gl:null, gv:null, claseL:"municipales", claseV:"villamitre"},
+            ]},
+            { nombre: "RESERVA PROMOCIONAL | CLAUSURA | FINAL EXTRA", cat: "reserva_promocional", torLink: "reserva_promocional", noAutoResult: true, partidos: [
+            {l:"Olimpo", v:"Sansinena", hora:"11:00", gl:null, gv:null, claseL:"olimpo", claseV:"sansinena",nota:"Si gana Olimpo, será campeón anual; si gana Sansinena se quedará con el Clausura y habrá final anual entre estos equipos"},
+            ]},
             { nombre: "FEDERAL A | REVÁLIDA | SEMIFINAL - VUELTA", cat: "federala", torLink: "federala", noAutoResult: true, partidos: [
             {l:"Cipolletti", v:"Sarmiento de La Banda", hora:"17:00", gl:null, gv:null, claseL:"cipolletti", claseV:"sarmientolb",nota:"Ida: 0-0"},
             {l:"Olimpo", v:"Douglas Haig", hora:"20:00", gl:null, gv:null, claseL:"olimpo", claseV:"douglashaig",nota:"Ida: 2-2"},
@@ -2145,6 +2154,7 @@ function generarFixture(n, tor, cat) {
 
     if (cat === 'segundafemenino') {
         html += `<div onclick="navegar('segundafemeninoplayoffs')" style="background:linear-gradient(135deg,#7b1a1a,#a93226);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:bold;letter-spacing:0.5px;cursor:pointer;border-bottom:2px solid #f0a500;">🏆 Ver cuadro de Playoffs de 2° Femenino ▶</div>`;
+        html += `<div onclick="navegar('promocion2026fem')" style="background:linear-gradient(135deg,#7b1a1a,#a93226);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:bold;letter-spacing:0.5px;cursor:pointer;border-bottom:2px solid #f0a500;">🏆 Promoción 2026 ▶</div>`;
     }
 
     html += `<div class="nav-fechas">`;
@@ -16262,6 +16272,7 @@ const BD_H2H = {
         { fecha: "Fecha 26 - Torneo 2026", torneo: "reserva_segundafemenino", l: "Rosario PB", v: "Liniers", gl: 1, gv: 4 },
         { fecha: "Cuartos de Final - Ida - Torneo 2026 - 24 oct", torneo: "segundafemenino", l: "Rosario PB", v: "Liniers", gl: 1, gv: 2, goles_l: ["Juliana Ruiz"], goles_v: ["Paulina Acevedo","Giuliana Morano"] },
         { fecha: "Cuartos de Final - Vuelta - Torneo 2026 - 31 oct", torneo: "segundafemenino", l: "Liniers", v: "Rosario PB", gl: 2, gv: 2, goles_l: ["Paulina Acevedo","Agustina Borda"], goles_v: ["Celeste Medina","Valentina Cavalli"] },
+        { fecha: "Final - Torneo 2026", torneo: "reserva_segundafemenino", l: "Liniers", v: "Rosario PB", gl: 6, gv: 3 },
     ],
     "Olimpo|San Francisco": [
         { fecha: "Fecha 8 - Torneo 2026 - 17 may", torneo: "segundafemenino", l: "San Francisco", v: "Olimpo", gl: 4, gv: 0, goles_l: ["Rocío de Mirta (2)","Ariana Adassus","Julieta Coronel"], goles_v: [] },
@@ -16968,6 +16979,7 @@ const BD_H2H = {
         { fecha: "Fecha 10 - Clausura 2026 - 3 oct", torneo: "promocional", l: "Olimpo", v: "Comercial", gl: 4, gv: 0, goles_l: ["Joaquín Vidal (2)","Valentín Quidel","Nahuel Colmenares"], goles_v: []},
         { fecha: "Fecha 10 - Clausura 2026", torneo: "reserva_promocional", l: "Olimpo", v: "Comercial", gl: 0, gv: 0},
         { fecha: "Semifinales - Clausura 2026 - 14 nov", torneo: "promocional", l: "Olimpo", v: "Comercial", gl: 1, gv: 0, goles_l: ["Marcos Acosta"], goles_v: []},
+        { fecha: "Final Anual - 28 nov", torneo: "promocional", l: "Olimpo", v: "Comercial", gl: 5, gv: 1, goles_l: ["Joaquín Vidal (2)","Nahuel Colmenares (2)","Ivo Di Búo"], goles_v: ["Alejo Gil"]},
     ],
     "Rosario PB|Tiro Federal": [
         { fecha: "Fecha 3 - Apertura 2026 - 28 mar", torneo: "promocional", l: "Tiro Federal", v: "Rosario PB", gl: 2, gv: 0, goles_l: ["Diego Cuevas","Joaquín Laborde"], goles_v: []},
@@ -22182,6 +22194,7 @@ function navegarPerfilGoleadorClausura(cat, jugador, equipo, origen, totalOverri
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Apertura</button>
         <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','clausura')"
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#1a4a2e;color:#fff;">Clausura</button>
+        ${_btnFinalAnualGol(cat, false)}
         <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','total')"
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Total</button>
     </div>`;
@@ -22197,7 +22210,11 @@ function navegarPerfilGoleadorClausura(cat, jugador, equipo, origen, totalOverri
         <div><div style="font-size:13px;font-weight:bold;">${equipo}</div>
         <div style="font-size:11px;color:#555;">${totalMostrar} gol${totalMostrar!==1?'es':''} ${etiquetaMostrar}</div></div>
     </div>`;
-    const partidos = g.partidos || [];
+    let partidos = g.partidos || [];
+    if (origen === 'total' && cat === 'promocional') {
+        const gfa = BD_GOLEADORES_FINAL_ANUAL_PROMOCIONAL.find(x => x.jugador === jugador && x.equipo === equipo);
+        if (gfa) partidos = [...partidos, ...(gfa.partidos || [])];
+    }
     if (partidos.length === 0) {
         html += `<div style="text-align:center;padding:20px;color:#999;font-size:12px;">Sin partidos detallados</div>`;
     } else {
@@ -22239,6 +22256,7 @@ function navegarPerfilGoleadorClausura(cat, jugador, equipo, origen, totalOverri
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Apertura</button>
         <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','clausura')"
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#1a4a2e;color:#fff;">Clausura</button>
+        ${_btnFinalAnualGol(cat, false)}
         <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','total')"
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Total</button>
     </div>`;
@@ -22295,7 +22313,13 @@ function generarGoleadores(cat, torneo) {
             .flatMap(serie => [serie.ida, serie.vuelta])
             .filter(p => p && p.gl !== null)
             .map(p => ({ l: p.local.replace(/<[^>]+>/g, ''), v: p.visitante.replace(/<[^>]+>/g, ''), gl: p.gl, gv: p.gv, goles_l: p.goles_l || [], goles_v: p.goles_v || [] }));
-        partidos = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFem];
+        const promoSegFem = [BD_PROMOCION_2026_FEM.ida, BD_PROMOCION_2026_FEM.vuelta]
+            .filter(p => p && p.gl !== null)
+            .map(p => {
+                const l = p.local.replace(/<[^>]+>/g, ''), v = p.visitante.replace(/<[^>]+>/g, '');
+                return { l, v, gl: p.gl, gv: p.gv, goles_l: l === 'Petroquímicos' ? (p.goles_l || []) : [], goles_v: v === 'Petroquímicos' ? (p.goles_v || []) : [] };
+            });
+        partidos = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFem, ...promoSegFem];
     } else if (cat === 'federala') {
         const playoffsFederala = (BD_FEDERAL_PLAYOFFS.cuartos || [])
             .flatMap(serie => [serie.ida, serie.vuelta])
@@ -22320,6 +22344,7 @@ partidos = [...BD_FIXTURES.federala.posiciones.flatMap(f => f.partidos), ...BD_F
                 style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Apertura</button>
             <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','clausura')"
                 style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#1a4a2e;color:#fff;">Clausura</button>
+            ${_btnFinalAnualGol(cat, false)}
             <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','total')"
                 style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Total</button>
         </div>`;
@@ -22367,6 +22392,38 @@ partidos = [...BD_FIXTURES.federala.posiciones.flatMap(f => f.partidos), ...BD_F
         }
 
         return html;
+    }
+    if (torneo === 'finalanual' && cat === 'promocional') {
+        const listaFA = BD_GOLEADORES_FINAL_ANUAL_PROMOCIONAL.slice()
+            .sort((a, b) => b.goles - a.goles || a.equipo.localeCompare(b.equipo) || a.jugador.localeCompare(b.jugador));
+        const btnTab = (key, label) => `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('promocional','${key}')"
+            style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">${label}</button>`;
+        const tabsFA = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
+            + btnTab('apertura', 'Apertura') + btnTab('clausura', 'Clausura') + _btnFinalAnualGol('promocional', true) + btnTab('total', 'Total')
+            + `</div>`;
+        let hFA = `<div class="header-t">GOLEADORES — PROMOCIONAL (FINAL ANUAL)</div><table>
+        <thead><tr>
+            <th style="width:25px;">#</th>
+            <th style="text-align:left;padding-left:8px;">Jugador</th>
+            <th style="text-align:left;padding-left:8px;">Equipo</th>
+            <th class="c-stat">⚽</th>
+        </tr></thead><tbody>`;
+        let posFA = 1, prevFA = -1, idxFA = 0;
+        listaFA.forEach(g => {
+            idxFA++;
+            if (g.goles !== prevFA) { posFA = idxFA; prevFA = g.goles; }
+            const clFA = BD_EQUIPOS.promocional?.find(e => e.nombre === g.equipo)?.clase || '';
+            const jugFA = g.jugador.replace(/'/g, "\\'");
+            const eqFA = g.equipo.replace(/'/g, "\\'");
+            hFA += `<tr>
+                <td class="c-pos">${posFA}</td>
+                <td style="text-align:left;padding-left:8px;font-size:12px;cursor:pointer;color:#00331a;font-weight:bold;" onclick="navegarPerfilGoleadorFinalAnual('promocional','${jugFA}','${eqFA}','finalanual')">${g.jugador} ▶</td>
+                <td style="text-align:left;padding-left:8px;font-size:11px;"><div class="escudo ${clFA}" style="display:inline-block;vertical-align:middle;margin-right:4px;"></div>${g.equipo}</td>
+                <td class="c-stat"><b>${g.goles}</b></td>
+            </tr>`;
+        });
+        hFA += `</tbody></table>`;
+        return tabsFA + hFA;
     }
 if (torneo === 'total') {
         const golesTotal = {}, ecTotal = {};
@@ -22427,6 +22484,13 @@ if (torneo === 'total') {
             ecTotal[key].n += g.goles;
         });
 
+        (cat === 'promocional' ? BD_GOLEADORES_FINAL_ANUAL_PROMOCIONAL : []).forEach(g => {
+            const key = resolverKeyCat(g.jugador, g.equipo);
+            const equipo = resolverEquipoCat(g.jugador, g.equipo);
+            if (!golesTotal[key]) golesTotal[key] = { jugador: g.jugador, equipo, n: 0, origen: 'finalanual' };
+            golesTotal[key].n += g.goles;
+        });
+
         const listaTotal = Object.values(golesTotal).sort((a,b) => b.n - a.n || a.equipo.localeCompare(b.equipo) || a.jugador.localeCompare(b.jugador));
         const listaECTotal = Object.values(ecTotal).sort((a,b) => b.n - a.n || a.equipo.localeCompare(b.equipo) || a.jugador.localeCompare(b.jugador));
 
@@ -22436,6 +22500,7 @@ if (torneo === 'total') {
                 style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Apertura</button>
             <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','clausura')"
                 style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Clausura</button>
+            ${_btnFinalAnualGol(cat, false)}
             <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','total')"
                 style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#1a4a2e;color:#fff;">Total</button>
         </div>`;
@@ -22462,7 +22527,9 @@ if (torneo === 'total') {
                 });
                 const jugNorm = g.jugador.replace(/'/g, "\\'");
                 const eqNorm = g.equipo.split(' / ').pop().replace(/'/g, "\\'");
-                const clickFn = g.origen === 'clausura'
+                const clickFn = g.origen === 'finalanual'
+                    ? `navegarPerfilGoleadorFinalAnual('${cat}','${jugNorm}','${eqNorm}','total',${g.n})`
+                    : g.origen === 'clausura'
                     ? (esEC ? `navegarPerfilECClausura('${cat}','${jugNorm}','${eqNorm}','total',${g.n})` : `navegarPerfilGoleadorClausura('${cat}','${jugNorm}','${eqNorm}','total',${g.n})`)
                     : `verPerfilJugador('${jugNorm}','${eqNorm}','total',${g.n},'${cat}')`;
                 h += `<tr>
@@ -22516,6 +22583,36 @@ if (torneo === 'total') {
             }
             return html;
         }
+    if (torneo === 'finalanual' && cat === 'promocional') {
+        const gfa = BD_GOLEADORES_FINAL_ANUAL_PROMOCIONAL;
+        const btnTab = (key, label) => `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('promocional','${key}')"
+            style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">${label}</button>`;
+        let html = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
+            + btnTab('apertura', 'Apertura') + btnTab('clausura', 'Clausura') + btnTab('total', 'Total') + _btnFinalAnualGol('promocional', true)
+            + `</div>`;
+        html += `<div class="header-t">GOLEADORES — TORNEO PROMOCIONAL FINAL ANUAL 2026</div>`;
+        if (gfa.length === 0) {
+            html += `<div style="text-align:center;padding:20px;color:#999;font-size:12px;">Sin goles registrados</div>`;
+        } else {
+            html += `<table><thead><tr>
+                <th style="width:25px;">#</th>
+                <th style="text-align:left;padding-left:8px;">Jugador</th>
+                <th style="text-align:left;padding-left:4px;">Equipo</th>
+                <th class="c-stat">⚽</th>
+            </tr></thead><tbody>`;
+            gfa.slice().sort((a, b) => b.goles - a.goles).forEach((g, i) => {
+                const escudo = BD_EQUIPOS.promocional?.find(e => e.nombre === g.equipo)?.clase || '';
+                html += `<tr>
+                    <td class="c-pos">${i + 1}</td>
+                    <td style="text-align:left;padding-left:8px;font-size:12px;cursor:pointer;color:#00331a;font-weight:bold;" onclick="navegarPerfilGoleadorFinalAnual('promocional','${g.jugador.replace(/'/g,"&#39;")}','${g.equipo.replace(/'/g,"&#39;")}','finalanual')">${g.jugador} ▶</td>
+                    <td class="c-equipo"><div class="escudo ${escudo}"></div> ${g.equipo}</td>
+                    <td class="c-stat"><b>${g.goles}</b></td>
+                </tr>`;
+            });
+            html += `</tbody></table>`;
+        }
+        return html;
+    }
 if (torneo === 'total') {
             const golesTotal = {}, ecTotal = {};
             const partidosAp = BD_FIXTURES.femenino.apertura.flatMap(f => f.partidos);
@@ -22722,7 +22819,7 @@ const lista = Object.values(goles).filter(g => cat !== 'federala' || g.equipo ==
 
     const _tabsCats = {
     oficial:     [['apertura','Apertura'],['clausura','Clausura'],['total','Total']],
-    promocional: [['apertura','Apertura'],['clausura','Clausura'],['total','Total']],
+    promocional: [['apertura','Apertura'],['clausura','Clausura'],['finalanual','Final Anual'],['total','Total']],
     femenino:    [['apertura','Apertura'],['clausura','Clausura'],['total','Total']],
 };
     const tabs = _tabsCats[cat] ? (() => {
@@ -23103,7 +23200,13 @@ function generarPerfilJugador(jugador, equipo, origen, totalOverride, catPerfil)
             const playoffsSegFemPerfil = [...(BD_SEGUNDAFEMENINO_PLAYOFFS.cuartos||[]), ...(BD_SEGUNDAFEMENINO_PLAYOFFS.semis||[])]
                 .flatMap(s => [s.ida, s.vuelta]).filter(p => p && p.gl !== null)
                 .map(p => ({ l: p.local.replace(/<[^>]+>/g, ''), v: p.visitante.replace(/<[^>]+>/g, ''), gl: p.gl, gv: p.gv, goles_l: p.goles_l||[], goles_v: p.goles_v||[], dia: 'Playoffs' }));
-            const todosPartidosSegFem = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFemPerfil];
+            const promoSegFemPerfil = [BD_PROMOCION_2026_FEM.ida, BD_PROMOCION_2026_FEM.vuelta]
+                .filter(p => p && p.gl !== null)
+                .map(p => {
+                    const l = p.local.replace(/<[^>]+>/g, ''), v = p.visitante.replace(/<[^>]+>/g, '');
+                    return { l, v, gl: p.gl, gv: p.gv, goles_l: l === 'Petroquímicos' ? (p.goles_l || []) : [], goles_v: v === 'Petroquímicos' ? (p.goles_v || []) : [], clL: p.clL, clV: p.clV, dia: 'Promoción' };
+                });
+            const todosPartidosSegFem = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFemPerfil, ...promoSegFemPerfil];
             fixtures = [{ partidos: todosPartidosSegFem }];
         }
         else if (cat === 'federala') {
@@ -23170,10 +23273,10 @@ if (alias) {
             if (golesJugador > 0 && equipoEnEstePartido) {
                 const escRival = cat === 'federala'
                     ? (BD_EQUIPOS.federala.find(e => e.nombre === rival)?.clase || BD_EQUIPOS.federala_nonagonal.find(e => e.nombre === rival)?.clase || (condicion === 'Local' ? p.clV : p.clL) || '')
-                    : (BD_EQUIPOS[cat]?.find(e => e.nombre === rival)?.clase || '');
+                    : (BD_EQUIPOS[cat]?.find(e => e.nombre === rival)?.clase || (condicion === 'Local' ? p.clV : p.clL) || '');
                 const escPropio = cat === 'federala'
                     ? (BD_EQUIPOS.federala.find(e => e.nombre === equipoEnEstePartido)?.clase || BD_EQUIPOS.federala_nonagonal.find(e => e.nombre === equipoEnEstePartido)?.clase || (condicion === 'Local' ? p.clL : p.clV) || '')
-                    : (BD_EQUIPOS[cat]?.find(e => e.nombre === equipoEnEstePartido)?.clase || '');
+                    : (BD_EQUIPOS[cat]?.find(e => e.nombre === equipoEnEstePartido)?.clase || (condicion === 'Local' ? p.clL : p.clV) || '');
                 if (!partidosPorEquipo[equipoEnEstePartido]) partidosPorEquipo[equipoEnEstePartido] = [];
                 const etiquetaTorneo = (origen === 'total' && cat === catPerfil) ? 'Apertura' : catLabels[cat];
                 partidosPorEquipo[equipoEnEstePartido].push({ fecha: p.dia || '', torneo: etiquetaTorneo, condicion, rival, escRival, escPropio, resultado: `${p.gl}-${p.gv}`, goles: golesJugador, esEC });
@@ -23194,6 +23297,16 @@ if (alias) {
                 const escRival = BD_EQUIPOS[catPerfil]?.find(e => e.nombre === p.rival)?.clase || '';
                 if (!partidosPorEquipo[gc.equipo]) partidosPorEquipo[gc.equipo] = [];
                 partidosPorEquipo[gc.equipo].push({ fecha: p.fecha || '', torneo: 'Clausura', condicion: p.condicion, rival: p.rival, escRival, resultado: `${p.gl}-${p.gv}`, goles: p.goles, esEC: false });
+            });
+        });
+        const fuenteFinalAnual = catPerfil === 'promocional' ? BD_GOLEADORES_FINAL_ANUAL_PROMOCIONAL : null;
+        (fuenteFinalAnual || []).forEach(gf => {
+            if (gf.jugador !== jugador) return;
+            if (!equiposBuscarClausura.includes(gf.equipo)) return;
+            (gf.partidos || []).forEach(p => {
+                const escRival = BD_EQUIPOS[catPerfil]?.find(e => e.nombre === p.rival)?.clase || '';
+                if (!partidosPorEquipo[gf.equipo]) partidosPorEquipo[gf.equipo] = [];
+                partidosPorEquipo[gf.equipo].push({ fecha: p.fecha || '', torneo: 'Final Anual', condicion: p.condicion, rival: p.rival, escRival, resultado: `${p.gl}-${p.gv}`, goles: p.goles, esEC: false });
             });
         });
     }
@@ -24822,6 +24935,10 @@ function generarReservaSegundaFemeninoPlayoffs() {
             Reserva
         </button>
     </div>`;
+    html += `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+        <img src="Liniers.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+        <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 LINIERS — CAMPEÓN DE LA TEMPORADA 2026</span>
+    </div>`;
 
     html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">CUARTOS DE FINAL</div><table>`;
     BD_RESERVA_SEGUNDAFEMENINO_PLAYOFFS.cuartos.forEach((d, i) => {
@@ -24846,8 +24963,7 @@ function generarReservaSegundaFemeninoPlayoffs() {
     html += `</table>`;
     html += `<div style="height:8px;background:#f0f0f0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;"></div>`;
     html += `<div class="header-t" style="font-size:11px;background:#7b1a1a;">🏆 FINAL</div><table>`;
-    html += _renderPartidoPlayoff(BD_RESERVA_SEGUNDAFEMENINO_PLAYOFFS.final.ida);
-    html += _renderPartidoPlayoff(BD_RESERVA_SEGUNDAFEMENINO_PLAYOFFS.final.vuelta);
+    html += _renderPartidoPlayoff(BD_RESERVA_SEGUNDAFEMENINO_PLAYOFFS.final);
     html += `</table>`;
     return html;
 }
@@ -25882,10 +25998,7 @@ const BD_RESERVA_SEGUNDAFEMENINO_PLAYOFFS = {
             vuelta: { local: "<s>San Francisco</s>", clL: "sanfrancisco", visitante: "<b>Rosario PB</b>", clV: "rosariopb", gl: 0, gv: 1, goles_l: [], goles_v: [] }
         }
     ],
-    final: {
-        ida:    { local: "Rosario PB", clL: "rosariopb", visitante: "Liniers", clV: "liniers", gl: null, gv: null, goles_l: [], goles_v: [] },
-        vuelta: { local: "Liniers", clL: "liniers", visitante: "Rosario PB", clV: "rosariopb", gl: null, gv: null, goles_l: [], goles_v: [] }
-    }
+    final: { local: "Liniers", clL: "liniers", visitante: "Rosario PB", clV: "rosariopb", gl: 6, gv: 3, goles_l: [], goles_v: [] }
 };
 
 const BD_SUB15FEM_PLAYOFFS = {
@@ -26020,7 +26133,7 @@ function generarReservaFemeninoPlayoffs() {
         ${_btnPOFem('Apertura', torneoPlayoffsResFem === 'apertura', "torneoPlayoffsResFem='apertura';document.getElementById('contenido').innerHTML=generarReservaFemeninoPlayoffs()")}
         ${_btnPOFem('Clausura', torneoPlayoffsResFem === 'clausura', "torneoPlayoffsResFem='clausura';document.getElementById('contenido').innerHTML=generarReservaFemeninoPlayoffs()")}
 
-        ${_btnPOFem('Final Extra', torneoPlayoffsResFem === 'finalextra', "torneoPlayoffsResFem='finalextra';document.getElementById('contenido').innerHTML=generarReservaFemeninoPlayoffs()")}
+        ${_btnPOFem('Final Anual', torneoPlayoffsResFem === 'finalextra', "torneoPlayoffsResFem='finalextra';document.getElementById('contenido').innerHTML=generarReservaFemeninoPlayoffs()")}
     </div>`;
 
     if (torneoPlayoffsResFem === 'apertura') {
@@ -26028,8 +26141,8 @@ function generarReservaFemeninoPlayoffs() {
         return html;
     }
     if (torneoPlayoffsResFem === 'finalextra') {
-        html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">FINAL EXTRA</div><table>`;
-        html += _renderPartidoPlayoff(BD_RESERVA_FEMENINO_FINAL_EXTRA, 'Pendiente');
+        html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">FINAL ANUAL</div><table>`;
+        html += _renderPartidoPlayoff(BD_RESERVA_FEMENINO_FINAL_ANUAL, 'Pendiente');
         html += `</table>`;
         return html;
     }
@@ -26403,10 +26516,10 @@ function generarFutsalReservaFinalExtra() {
 
 /* ═══ FINALES ANUALES / FINAL EXTRA ═══ */
 
-const BD_PROMOCIONAL_FINAL_ANUAL = { local: "Comercial", clL: "comercial", visitante: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] };
+const BD_PROMOCIONAL_FINAL_ANUAL = { local: "Comercial", clL: "comercial", visitante: "Olimpo", clV: "olimpo", gl: 1, gv: 5, goles_l: ["Alejo Gil"], goles_v: ["Joaquín Vidal (2)","Nahuel Colmenares (2)","Ivo Di Búo"] };
 const BD_RESERVA_OFICIAL_FINAL_ANUAL = { local: "Sporting", clL: "sporting", visitante: "Liniers", clV: "liniers", gl: null, gv: null, goles_l: [], goles_v: [] };
 const BD_FEMENINO_FINAL_ANUAL = { local: "Municipales", clL: "municipales", visitante: "Villa Mitre", clV: "villamitre", gl: null, gv: null, goles_l: [], goles_v: [] };
-const BD_RESERVA_FEMENINO_FINAL_EXTRA = { local: "Municipales", clL: "municipales", visitante: "Tiro Federal", clV: "tirofederal", gl: null, gv: null, goles_l: [], goles_v: [] };
+const BD_RESERVA_FEMENINO_FINAL_ANUAL = { local: "Municipales", clL: "municipales", visitante: "Tiro Federal", clV: "tirofederal", gl: null, gv: null, goles_l: [], goles_v: [] };
 
 function _armarFinalAnual(titulo, partido) {
     let html = `<div class="header-t">${titulo}</div><table>`;
@@ -26416,7 +26529,15 @@ function _armarFinalAnual(titulo, partido) {
 }
 
 function generarPromocionalFinalAnual() {
-    return _armarFinalAnual('TORNEO PROMOCIONAL — FINAL ANUAL', BD_PROMOCIONAL_FINAL_ANUAL);
+    let html = `<div class="header-t">TORNEO PROMOCIONAL — FINAL ANUAL</div>`;
+    html += `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+        <img src="Olimpo.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+        <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 OLIMPO — CAMPEÓN DE LA TEMPORADA 2026 Y ASCENDIDO</span>
+    </div>`;
+    html += `<table>`;
+    html += _renderPartidoPlayoff(BD_PROMOCIONAL_FINAL_ANUAL, 'Pendiente');
+    html += `</table>`;
+    return html;
 }
 
 function generarReservaOficialFinalAnual() {
@@ -26432,10 +26553,10 @@ function generarFemeninoFinalAnual() {
 
 const BD_FUTSAL_PROMO_PAMPEANA = {
     posiciones: [
+        { n: "Comercial",          cl: "comercial",     pj: 2, pg: 2, pe: 0, pp: 0, gf: 12, gc: 8, pts: 6 },
         { n: "Los 3 Chiflados",    cl: "los3chiflados", pj: 1, pg: 1, pe: 0, pp: 0, gf: 8, gc: 2, pts: 3 },
-        { n: "Comercial",          cl: "comercial",     pj: 1, pg: 1, pe: 0, pp: 0, gf: 8, gc: 5, pts: 3 },
         { n: "Villa Mitre",        cl: "villamitre",    pj: 1, pg: 0, pe: 0, pp: 1, gf: 5, gc: 8, pts: 0 },
-        { n: "Argentinos del Sud", cl: "sydargentinos", pj: 1, pg: 0, pe: 0, pp: 1, gf: 2, gc: 8, pts: 0 },
+        { n: "Argentinos del Sud", cl: "sydargentinos", pj: 2, pg: 0, pe: 0, pp: 2, gf: 5, gc: 12, pts: 0 },
     ],
     fixture: [
         { fecha: 1, partidos: [
@@ -26444,7 +26565,7 @@ const BD_FUTSAL_PROMO_PAMPEANA = {
         ]},
         { fecha: 2, partidos: [
             { l: "Los 3 Chiflados", lk: "los3chiflados", v: "Villa Mitre",        vk: "villamitre",    hora: "19:00hs", gl: null, gv: null },
-            { l: "Comercial",       lk: "comercial",     v: "Argentinos del Sud", vk: "sydargentinos", hora: "21:00hs", gl: null, gv: null }
+            { l: "Comercial",       lk: "comercial",     v: "Argentinos del Sud", vk: "sydargentinos", hora: "21:00hs", gl: 4, gv: 3 }
         ]},
         { fecha: 3, partidos: [
             { l: "Villa Mitre",     lk: "villamitre",    v: "Argentinos del Sud", vk: "sydargentinos", hora: "15:00hs", gl: null, gv: null },
@@ -26498,5 +26619,124 @@ function generarFutsalPromoPampeanaSur() {
     });
     html += `</tbody></table>`;
 
+    return html;
+}
+
+
+/* ═══ GOLEADORES — FINAL ANUAL PROMOCIONAL ═══ */
+
+const BD_GOLEADORES_FINAL_ANUAL_PROMOCIONAL = [
+    { jugador: "Nahuel Colmenares", equipo: "Olimpo", goles: 2,
+      partidos: [
+          { fecha: "Final Anual", rival: "Comercial", gl: 1, gv: 5, condicion: "Visitante", goles: 2 }
+      ]
+    },
+    { jugador: "Joaquín Vidal", equipo: "Olimpo", goles: 2,
+      partidos: [
+          { fecha: "Final Anual", rival: "Comercial", gl: 1, gv: 5, condicion: "Visitante", goles: 2 }
+      ]
+    },
+    { jugador: "Ivo Di Buo", equipo: "Olimpo", goles: 1,
+      partidos: [
+          { fecha: "Final Anual", rival: "Comercial", gl: 1, gv: 5, condicion: "Visitante", goles: 1 }
+      ]
+    },
+    { jugador: "Alejo Gil", equipo: "Comercial", goles: 1,
+      partidos: [
+          { fecha: "Final Anual", rival: "Olimpo", gl: 1, gv: 5, condicion: "Local", goles: 1 }
+      ]
+    }
+];
+
+function _btnFinalAnualGol(cat, activo) {
+    if (cat !== 'promocional') return '';
+    return `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('promocional','finalanual')"
+        style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};">Final Anual</button>`;
+}
+
+function navegarPerfilGoleadorFinalAnual(cat, jugador, equipo, origen, totalOverride) {
+    const g = (BD_GOLEADORES_FINAL_ANUAL_PROMOCIONAL || []).find(x => x.jugador === jugador && x.equipo === equipo);
+    if (!g) return;
+    const escudo = BD_EQUIPOS[cat]?.find(e => e.nombre === equipo)?.clase || '';
+    const totalMostrar = (origen === 'total' && totalOverride !== undefined) ? Number(totalOverride) : g.goles;
+    const etiquetaMostrar = origen === 'total' ? 'en el año 2026' : 'en la Final Anual';
+    const btn = (key, label, activo) => `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','${key}')"
+        style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};">${label}</button>`;
+    const tabsHtml = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
+        + btn('apertura', 'Apertura', false) + btn('clausura', 'Clausura', false)
+        + btn('finalanual', 'Final Anual', origen !== 'total') + btn('total', 'Total', origen === 'total')
+        + `</div>`;
+    let html = `<div style="display:flex;align-items:center;gap:8px;padding:8px 10px;background:#f5f5f5;border-bottom:1px solid #ddd;cursor:pointer;"
+        onclick="document.getElementById('contenido').innerHTML=generarGoleadores('${cat}','${origen === 'total' ? 'total' : 'finalanual'}')">
+        <span style="font-size:16px;color:#00331a;">←</span>
+        <span style="font-size:11px;color:#555;">Volver a Goleadores</span>
+    </div>`;
+    html += tabsHtml;
+    html += `<div class="header-t" style="font-size:16px;text-align:center;padding:12px;">⚽ ${jugador}</div>`;
+    html += `<div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f0f7f0;border-bottom:1px solid #c8e6c9;">
+        <div class="escudo ${escudo}"></div>
+        <div><div style="font-size:13px;font-weight:bold;">${equipo}</div>
+        <div style="font-size:11px;color:#555;">${totalMostrar} gol${totalMostrar !== 1 ? 'es' : ''} ${etiquetaMostrar}</div></div>
+    </div>`;
+    const partidos = g.partidos || [];
+    if (partidos.length === 0) {
+        html += `<div style="text-align:center;padding:20px;color:#999;font-size:12px;">Sin partidos detallados</div>`;
+    } else {
+        html += `<div class="header-t">PARTIDOS</div>
+        <div style="font-size:11px;">
+            <div style="display:flex;background:#eee;font-weight:bold;padding:5px 8px;border-bottom:2px solid #ccc;font-size:10px;">
+                <div style="width:70px;flex-shrink:0;">Fecha</div>
+                <div style="flex:1;">Rival</div>
+                <div style="width:40px;text-align:center;">Res.</div>
+                <div style="width:30px;text-align:center;">⚽</div>
+            </div>`;
+        partidos.forEach(p => {
+            const escRival = BD_EQUIPOS[cat]?.find(e => e.nombre === p.rival)?.clase || '';
+            html += `<div style="display:flex;align-items:center;padding:5px 8px;border-bottom:1px solid #eee;">
+                <div style="width:70px;flex-shrink:0;font-size:9px;color:#666;">${p.fecha}</div>
+                <div style="flex:1;display:flex;align-items:center;gap:4px;">
+                    <div class="escudo ${escRival}" style="flex-shrink:0;"></div>
+                    <span>${p.condicion === 'Local' ? 'vs' : 'en'} ${p.rival}</span>
+                </div>
+                <div style="width:40px;text-align:center;font-size:11px;">${p.gl}-${p.gv}</div>
+                <div style="width:30px;text-align:center;font-weight:bold;">${p.goles}</div>
+            </div>`;
+        });
+        html += `</div>`;
+    }
+    document.getElementById('contenido').innerHTML = html;
+    document.documentElement.scrollTop = 0;
+}
+
+
+/* ═══ PROMOCIÓN 2026 ═══ */
+
+const BD_PROMOCION_2026 = { local: "Sporting", clL: "sporting", visitante: "Comercial", clV: "comercial", gl: null, gv: null, goles_l: [], goles_v: [] };
+
+const BD_PROMOCION_2026_FEM = {
+    ida:    { local: "La Armonía", clL: "laarmonia", visitante: "Petroquímicos", clV: "petroquimicos", gl: 0, gv: 1, goles_l: [], goles_v: ["Camila Raúl"] },
+    vuelta: { local: "Petroquímicos", clL: "petroquimicos", visitante: "La Armonía", clV: "laarmonia", gl: null, gv: null, goles_l: [], goles_v: [] }
+};
+
+function _viseraPromocion2026(cat) {
+    const destino = (cat === 'oficial' || cat === 'promocional') ? 'promocion2026'
+                  : (cat === 'femenino') ? 'promocion2026fem'
+                  : null;
+    if (!destino) return '';
+    return `<div onclick="navegar('${destino}')" style="background:linear-gradient(135deg,#7b1a1a,#a93226);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:bold;letter-spacing:0.5px;cursor:pointer;border-bottom:2px solid #f0a500;">🏆 Promoción 2026 ▶</div>`;
+}
+
+function generarPromocion2026() {
+    let html = `<div class="header-t">PROMOCIÓN 2026</div><table>`;
+    html += _renderPartidoPlayoff(BD_PROMOCION_2026, 'Pendiente');
+    html += `</table>`;
+    return html;
+}
+
+function generarPromocion2026Fem() {
+    let html = `<div class="header-t">PROMOCIÓN 2026</div><table>`;
+    html += _renderPartidoPlayoff(BD_PROMOCION_2026_FEM.ida, 'Pendiente');
+    html += _renderPartidoPlayoff(BD_PROMOCION_2026_FEM.vuelta, 'Pendiente');
+    html += `</table>`;
     return html;
 }
