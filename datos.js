@@ -2017,7 +2017,7 @@ function generarHome() {
             {l:"La Armonía", v:"Petroquímicos", hora:"17:00", gl:0, gv:1, claseL:"laarmonia", claseV:"petroquimicos",nota:"Si gana La Armonía o empatan, el Velezano queda en Primera; si gana Petroquímicos se fuerza un segundo partido en terreno neutral"},
             ]},
             { nombre: "PROMOCIONAL DE FUTSAL | SUBREGIÓN PAMPEANA SUR | FECHA 2", cat: "futsalpromopampeana", torLink: "futsalpromopampeana", noAutoResult: true, partidos: [
-            {l:"Los 3 Chiflados", v:"Villa Mitre", hora:"20:30", gl:null, gv:null, claseL:"los3chiflados", claseV:"villamitre"},
+            {l:"Los 3 Chiflados", v:"Villa Mitre", hora:"20:30", gl:3, gv:0, claseL:"los3chiflados", claseV:"villamitre"},
             {l:"Comercial", v:"Argentinos del Sud", hora:"21:00", gl:4, gv:3, claseL:"comercial", claseV:"sydargentinos"},
             ]},
        ]},
@@ -2026,7 +2026,7 @@ function generarHome() {
             {l:"Municipales", v:"Villa Mitre", hora:"16:00", gl:null, gv:null, claseL:"municipales", claseV:"villamitre"},
             ]},
             { nombre: "RESERVA PROMOCIONAL | CLAUSURA | FINAL EXTRA", cat: "reserva_promocional", torLink: "reserva_promocional", noAutoResult: true, partidos: [
-            {l:"Olimpo", v:"Sansinena", hora:"11:00", gl:null, gv:null, claseL:"olimpo", claseV:"sansinena",nota:"Si gana Olimpo, será campeón anual; si gana Sansinena se quedará con el Clausura y habrá final anual entre estos equipos"},
+            {l:"Olimpo", v:"Sansinena", hora:"11:00", gl:1, gv:2, claseL:"olimpo", claseV:"sansinena",nota:"Si gana Olimpo, será campeón anual; si gana Sansinena se quedará con el Clausura y habrá final anual entre estos equipos"},
             ]},
             { nombre: "FEDERAL A | REVÁLIDA | SEMIFINAL - VUELTA", cat: "federala", torLink: "federala", noAutoResult: true, partidos: [
             {l:"Cipolletti", v:"Sarmiento de La Banda", hora:"17:00", gl:null, gv:null, claseL:"cipolletti", claseV:"sarmientolb",nota:"Ida: 0-0"},
@@ -18001,6 +18001,7 @@ const BD_H2H = {
         { fecha: "Apertura 2026 - Fecha 7", torneo: "futsalreserva", l: "Los 3 Chiflados", v: "Villa Mitre", gl: 4, gv: 3 },
         { fecha: "Clausura 2026 - Fecha 7", torneo: "futsal", l: "Villa Mitre", v: "Los 3 Chiflados", gl: 1, gv: 5 },
         { fecha: "Clausura 2026 - Fecha 7", torneo: "futsalreserva", l: "Villa Mitre", v: "Los 3 Chiflados", gl: 4, gv: 5 },
+        { fecha: "Promocional de Futsal 2026 - Fecha 2 - 28 nov", torneo: "futsal", l: "Los 3 Chiflados", v: "Villa Mitre", gl: 3, gv: 0 },
     ],
     "Catamarca|Dublin": [
         { fecha: "Apertura 2026 - Fecha 7", torneo: "futsal", l: "Dublin", v: "Catamarca", gl: 2, gv: 5 },
@@ -18239,6 +18240,9 @@ function generarReserva(cat) {
     }
     if (cat === 'oficial') {
         html += `<div onclick="navegar('reservaoficialfinalanual')" style="background:linear-gradient(135deg,#7b1a1a,#a93226);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:bold;letter-spacing:0.5px;cursor:pointer;border-bottom:2px solid #f0a500;">🏆 Ver Final Anual ▶</div>`;
+    }
+    if (cat === 'promocional') {
+        html += `<div onclick="navegar('reservapromocionalfinalanual')" style="background:linear-gradient(135deg,#7b1a1a,#a93226);color:#fff;text-align:center;padding:9px 12px;font-size:12px;font-weight:bold;letter-spacing:0.5px;cursor:pointer;border-bottom:2px solid #f0a500;">🏆 Final Anual ▶</div>`;
     }
 
     // Fixture — igual que generarFixture pero leyendo de reserva
@@ -26342,7 +26346,7 @@ const BD_RESERVA_PROMOCIONAL_CLAUSURA_PLAYOFFS = {
         { local: "<s>Tiro Federal</s>", clL: "tirofederal", visitante: "<b>Sansinena</b>", clV: "sansinena", gl: 2, gv: 2, pen_l:3, pen_v:4, goles_l: [], goles_v: [] }
     ],
     final: { local: "<b>Sansinena</b>", clL: "sansinena", visitante: "<s>Pacífico BB</s>", clV: "pacificobb", gl: 2, gv: 0, goles_l: [], goles_v: [] },
-    finalExtra: { local: "Olimpo", clL: "olimpo", visitante: "Sansinena", clV: "sansinena", gl: null, gv: null, goles_l: [], goles_v: [] }
+    finalExtra: { local: "Olimpo", clL: "olimpo", visitante: "Sansinena", clV: "sansinena", gl: 1, gv: 2, goles_l: [], goles_v: [] }
 };
 
 const BD_FUTSAL_CLAUSURA_PLAYOFFS = {
@@ -26399,7 +26403,14 @@ function generarReservaOficialPlayoffsClausura() {
 
 function generarReservaPromocionalPlayoffsClausura() {
     const bd = BD_RESERVA_PROMOCIONAL_CLAUSURA_PLAYOFFS;
-    let html = _armarPOClausura('RESERVA PROMOCIONAL — PLAYOFFS CLAUSURA 2026', 'SEMIFINALES', bd.semifinales);
+    let html = `<div class="header-t">RESERVA PROMOCIONAL — PLAYOFFS CLAUSURA 2026</div>`;
+    html += `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+        <img src="Sansinena.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+        <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 SANSINENA — GANADOR DEL CLAUSURA</span>
+    </div>`;
+    html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">SEMIFINALES</div><table>`;
+    bd.semifinales.forEach(p => { html += _renderPartidoPlayoff(p); });
+    html += `</table>`;
     html += `<div style="height:8px;background:#f0f0f0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;"></div>`;
     html += `<div class="header-t" style="font-size:11px;background:#7b1a1a;">🏆 FINAL</div><table>`;
     html += _renderPartidoPlayoff(bd.final, 'Pendiente');
@@ -26553,9 +26564,9 @@ function generarFemeninoFinalAnual() {
 
 const BD_FUTSAL_PROMO_PAMPEANA = {
     posiciones: [
+        { n: "Los 3 Chiflados",    cl: "los3chiflados", pj: 2, pg: 2, pe: 0, pp: 0, gf: 11, gc: 2, pts: 6 },
         { n: "Comercial",          cl: "comercial",     pj: 2, pg: 2, pe: 0, pp: 0, gf: 12, gc: 8, pts: 6 },
-        { n: "Los 3 Chiflados",    cl: "los3chiflados", pj: 1, pg: 1, pe: 0, pp: 0, gf: 8, gc: 2, pts: 3 },
-        { n: "Villa Mitre",        cl: "villamitre",    pj: 1, pg: 0, pe: 0, pp: 1, gf: 5, gc: 8, pts: 0 },
+        { n: "Villa Mitre",        cl: "villamitre",    pj: 2, pg: 0, pe: 0, pp: 2, gf: 5, gc: 11, pts: 0 },
         { n: "Argentinos del Sud", cl: "sydargentinos", pj: 2, pg: 0, pe: 0, pp: 2, gf: 5, gc: 12, pts: 0 },
     ],
     fixture: [
@@ -26564,7 +26575,7 @@ const BD_FUTSAL_PROMO_PAMPEANA = {
             { l: "Los 3 Chiflados", lk: "los3chiflados", v: "Argentinos del Sud", vk: "sydargentinos", hora: "22:00hs", gl: 8, gv: 2 }
         ]},
         { fecha: 2, partidos: [
-            { l: "Los 3 Chiflados", lk: "los3chiflados", v: "Villa Mitre",        vk: "villamitre",    hora: "19:00hs", gl: null, gv: null },
+            { l: "Los 3 Chiflados", lk: "los3chiflados", v: "Villa Mitre",        vk: "villamitre",    hora: "19:00hs", gl: 3, gv: 0 },
             { l: "Comercial",       lk: "comercial",     v: "Argentinos del Sud", vk: "sydargentinos", hora: "21:00hs", gl: 4, gv: 3 }
         ]},
         { fecha: 3, partidos: [
@@ -26737,6 +26748,18 @@ function generarPromocion2026Fem() {
     let html = `<div class="header-t">PROMOCIÓN 2026</div><table>`;
     html += _renderPartidoPlayoff(BD_PROMOCION_2026_FEM.ida, 'Pendiente');
     html += _renderPartidoPlayoff(BD_PROMOCION_2026_FEM.vuelta, 'Pendiente');
+    html += `</table>`;
+    return html;
+}
+
+
+/* ═══ RESERVA PROMOCIONAL — FINAL ANUAL ═══ */
+
+const BD_RESERVA_PROMOCIONAL_FINAL_ANUAL = { local: "Sansinena", clL: "sansinena", visitante: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] };
+
+function generarReservaPromocionalFinalAnual() {
+    let html = `<div class="header-t">RESERVA PROMOCIONAL — FINAL ANUAL</div><table>`;
+    html += _renderPartidoPlayoff(BD_RESERVA_PROMOCIONAL_FINAL_ANUAL, 'Pendiente');
     html += `</table>`;
     return html;
 }
