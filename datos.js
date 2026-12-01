@@ -1977,6 +1977,10 @@ function generarHome() {
 
 
      { id: "2026-12-01", label: "MAR 01/12", torneos: [
+            { nombre: "SENIOR | CLAUSURA | SEMIFINALES", cat: "seniorclausura", torLink: "seniorclausura", noAutoResult: true, partidos: [
+            {l:"Libertad", v:"San Francisco", hora:"20:00", gl:null, gv:null, claseL:"libertad", claseV:"sanfrancisco",nota:"en cancha de Empleados de Comercio"},
+            {l:"Pacífico (C)", v:"Huracán", hora:"21:30", gl:null, gv:null, claseL:"pacificoc", claseV:"huracan",nota:"en cancha de Empleados de Comercio"},
+            ]},
             { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | IDA", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
             {l:"La Esperanza", v:"La Estación", hora:"21:00", gl:null, gv:null, claseL:"laesperanza", claseV:"laestacion",nota:"en cancha de Don Bosco"},
             {l:"CAJU San Bernardo", v:"Banco Provincia", hora:"21:00", gl:null, gv:null, claseL:"cajusanbernardo", claseV:"bancoprovincia",nota:"en el Polideportivo Mar de Ajó"},
