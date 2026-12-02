@@ -1978,8 +1978,8 @@ function generarHome() {
 
      { id: "2026-12-01", label: "MAR 01/12", torneos: [
             { nombre: "SENIOR | CLAUSURA | SEMIFINALES", cat: "seniorclausura", torLink: "seniorclausura", noAutoResult: true, partidos: [
-            {l:"Libertad", v:"San Francisco", hora:"20:00", gl:null, gv:null, claseL:"libertad", claseV:"sanfrancisco",nota:"en cancha de Empleados de Comercio"},
-            {l:"Pacífico (C)", v:"Huracán", hora:"21:30", gl:null, gv:null, claseL:"pacificoc", claseV:"huracan",nota:"en cancha de Empleados de Comercio"},
+            {l:"Libertad", v:"San Francisco", hora:"20:00", gl:4, gv:1, claseL:"libertad", claseV:"sanfrancisco",nota:"en cancha de Empleados de Comercio"},
+            {l:"Pacífico (C)", v:"Huracán", hora:"21:30", gl:3, gv:2, claseL:"pacificoc", claseV:"huracan",nota:"en cancha de Empleados de Comercio"},
             ]},
             { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | IDA", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
             {l:"La Esperanza", v:"La Estación", hora:"21:00", gl:null, gv:null, claseL:"laesperanza", claseV:"laestacion",nota:"en cancha de Don Bosco"},
@@ -19973,15 +19973,19 @@ const BD_GOLEADORES_SENIOR_CLAUSURA = [
     { nombre: "Emiliano Jofré", equipo: "Sansinena", goles: 6 },
     { nombre: "Juan Pablo Hipperdinger", equipo: "Huracán", goles: 6 },
     { nombre: "Guillermo Pascual", equipo: "Pacífico BB", goles: 4 },
+    { nombre: "Leandro Duelle", equipo: "Pacífico (C)", goles: 4 },
+    { nombre: "Cristian Pedraza", equipo: "Libertad", goles: 4 },
     { nombre: "Fernando Lucas", equipo: "Bella Vista", goles: 4 },
     { nombre: "Leandro Piérez", equipo: "Comercial", goles: 3 },
     { nombre: "Juan Manuel Diez", equipo: "Huracán", goles: 3 },
     { nombre: "Cristian Lucero", equipo: "Huracán", goles: 3 },
     { nombre: "Pablo Cerra", equipo: "Libertad", goles: 3 },
-    { nombre: "Cristian Pedraza", equipo: "Libertad", goles: 3 },
     { nombre: "Darío Dieser", equipo: "Libertad", goles: 3 },
-    { nombre: "Leandro Duelle", equipo: "Pacífico (C)", goles: 3 },
+    { nombre: "Matías Vázquez", equipo: "Libertad", goles: 3 },
+    { nombre: "César Pascal", equipo: "Libertad", goles: 3 },
+    { nombre: "Mariano Moreno", equipo: "Libertad", goles: 3 },
     { nombre: "Cristian Negrín", equipo: "Pacífico (C)", goles: 3 },
+    { nombre: "Esteban Angelini", equipo: "Pacífico (C)", goles: 3 },
     { nombre: "Paolo Quiroga", equipo: "Sporting", goles: 3 },
     { nombre: "Pablo Moggia", equipo: "Sansinena", goles: 3 },
     { nombre: "Sebastián Weidele", equipo: "Sansinena", goles: 3 },
@@ -19993,15 +19997,13 @@ const BD_GOLEADORES_SENIOR_CLAUSURA = [
     { nombre: "Emiliano Esmoli", equipo: "Comercial", goles: 2 },
     { nombre: "Emanuel Ihitz", equipo: "Comercial", goles: 2 },
     { nombre: "Francisco Pereyra", equipo: "Huracán", goles: 2 },
-    { nombre: "Matías Vázquez", equipo: "Libertad", goles: 2 },
-    { nombre: "César Pascal", equipo: "Libertad", goles: 2 },
-    { nombre: "Mariano Moreno", equipo: "Libertad", goles: 2 },
+    { nombre: "Iván López", equipo: "Huracán", goles: 2 },
     { nombre: "Sebastián Bacuco", equipo: "San Francisco", goles: 2 },
     { nombre: "Gustavo Fernández", equipo: "Pacífico BB", goles: 2 },
     { nombre: "Ramón López", equipo: "Pacífico BB", goles: 2 },
     { nombre: "Claudio Ibáñez", equipo: "Pacífico BB", goles: 2 },
     { nombre: "Lucas Arias", equipo: "Pacífico (C)", goles: 2 },
-    { nombre: "Esteban Angelini", equipo: "Pacífico (C)", goles: 2 },
+    { nombre: "Ignacio Salas", equipo: "Pacífico (C)", goles: 2 },
     { nombre: "Víctor Loyarte", equipo: "Tiro Federal", goles: 2 },
     { nombre: "Víctor Martínez", equipo: "San Francisco", goles: 2 },
     { nombre: "Nicolás Martin", equipo: "Sansinena", goles: 2 },
@@ -20022,19 +20024,18 @@ const BD_GOLEADORES_SENIOR_CLAUSURA = [
     { nombre: "Marcos Ramos", equipo: "San Francisco", goles: 1 },
     { nombre: "Federico Timi", equipo: "San Francisco", goles: 1 },
     { nombre: "Sebastian Alfonsin", equipo: "San Francisco", goles: 1 },
+    { nombre: "Juan Ignacio Nielsen", equipo: "San Francisco", goles: 1 },
     { nombre: "Fernando Pérez", equipo: "Sporting", goles: 1 },
     { nombre: "Hernán Sangripandi", equipo: "Pacífico BB", goles: 1 },
     { nombre: "Fernando Rodríguez", equipo: "Pacífico (C)", goles: 1 },
     { nombre: "Fernando Marabini", equipo: "Pacífico (C)", goles: 1 },
     { nombre: "Santiago Martín", equipo: "Pacífico (C)", goles: 1 },
-    { nombre: "Ignacio Salas", equipo: "Pacífico (C)", goles: 1 },
     { nombre: "Alejandro Umaña", equipo: "Bella Vista", goles: 1 },
     { nombre: "Gustavo Pereyra", equipo: "Bella Vista", goles: 1 },
     { nombre: "Luciano Álvarez", equipo: "Bella Vista", goles: 1 },
     { nombre: "Nicolás Bellito", equipo: "Bella Vista", goles: 1 },
     { nombre: "José Luis Chaparro", equipo: "Bella Vista", goles: 1 },
     { nombre: "Héctor Valderrama", equipo: "Huracán", goles: 1 },
-    { nombre: "Iván López", equipo: "Huracán", goles: 1 },
     { nombre: "Gabriel Brendel", equipo: "Huracán", goles: 1 },
     { nombre: "Sergio Pereyra", equipo: "Huracán", goles: 1 },
     { nombre: "Mauricio Díaz", equipo: "Sansinena", goles: 1 },
@@ -20042,7 +20043,9 @@ const BD_GOLEADORES_SENIOR_CLAUSURA = [
     { nombre: "Lucas Mansilla", equipo: "Sansinena", goles: 1 },
     { nombre: "Cristian González", equipo: "Sansinena", goles: 1 },
 ];
-const BD_GOLES_CONTRA_SENIOR_CLAUSURA = [];
+const BD_GOLES_CONTRA_SENIOR_CLAUSURA = [
+    { nombre: "Diego Romanelli", equipo: "Pacífico (C)", goles: 1 }
+];
 
 function generarSeniorGoleadores(torneo) {
     torneo = torneo || 'apertura';
@@ -26506,9 +26509,10 @@ const BD_SENIOR_CLAUSURA_PLAYOFFS = {
         { local: "Huracán", clL: "huracan", visitante: "Sporting", clV: "sporting", gl: 3, gv: 0, goles_l: ["Iván López","César Panduro","Francisco Pereyra"], goles_v: [] }
     ],
     semifinales: [
-        { local: "Libertad", clL: "libertad", visitante: "San Francisco", clV: "sanfrancisco", gl: null, gv: null, goles_l: [], goles_v: [] },
-        { local: "Pacífico (C)", clL: "pacificoc", visitante: "Huracán", clV: "huracan", gl: null, gv: null, goles_l: [], goles_v: [] }
-    ]
+        { local: "Libertad", clL: "libertad", visitante: "San Francisco", clV: "sanfrancisco", gl: 4, gv: 1, goles_l: ["Mariano Moreno","César Pascal","Cristian Pedraza","Matías Vázquez"], goles_v: ["Juan Ignacio Nielsen"] },
+        { local: "Pacífico (C)", clL: "pacificoc", visitante: "Huracán", clV: "huracan", gl: 3, gv: 2, goles_l: ["Esteban Angelini","Leandro Duelle","Ignacio Salas","Diego Romanelli (e/c)"], goles_v: ["Iván López"] }
+    ],
+    final: { local: "Libertad", clL: "libertad", visitante: "Pacífico (C)", clV: "pacificoc", gl: null, gv: null, goles_l: [], goles_v: [] }
 };
 
 function generarSeniorPlayoffsClausura() {
@@ -26526,6 +26530,10 @@ function generarSeniorPlayoffsClausura() {
     html += `<div style="height:8px;background:#f0f0f0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;"></div>`;
     html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">SEMIFINALES</div><table>`;
     BD_SENIOR_CLAUSURA_PLAYOFFS.semifinales.forEach(p => { html += _renderPartidoPlayoff(p, 'Pendiente'); });
+    html += `</table>`;
+    html += `<div style="height:8px;background:#f0f0f0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;"></div>`;
+    html += `<div class="header-t" style="font-size:11px;background:#7b1a1a;">🏆 FINAL</div><table>`;
+    html += _renderPartidoPlayoff(BD_SENIOR_CLAUSURA_PLAYOFFS.final, 'Pendiente');
     html += `</table>`;
 
     return html;
@@ -26877,7 +26885,7 @@ const BD_FUTSAL_ASCENSO_PAMPEANA = {
           vuelta: { l: "La Estación", lk: "laestacion", v: "La Esperanza", vk: "laesperanza", dia: "A confirmar", gl: null, gv: null }
         },
         { nombre: "SERIE 2",
-          ida:    { l: "CAJU San Bernardo", lk: "cajusanbernardo", v: "Banco Provincia", vk: "bancoprovincia", dia: "Mar 1/12 · 21hs", gl: null, gv: null },
+          ida:    { l: "CAJU San Bernardo", lk: "cajusanbernardo", v: "Banco Provincia", vk: "bancoprovincia", dia: "Mar 1/12 · 21hs", gl: 4, gv: 5 },
           vuelta: { l: "Banco Provincia", lk: "bancoprovincia", v: "CAJU San Bernardo", vk: "cajusanbernardo", dia: "A confirmar", gl: null, gv: null }
         }
     ]
