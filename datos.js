@@ -1948,7 +1948,7 @@ BD_FIXTURES.segundafemenino.reserva.find(f => f.fecha === 27).partidos.forEach(p
 });
 
 
-let diaSeleccionadoHome = "2026-12-01"; 
+let diaSeleccionadoHome = "2026-12-02"; 
 let mercadoPasesAbierto = false;
 
 function toggleMercadoPasesHome() {
@@ -1983,12 +1983,15 @@ function generarHome() {
             ]},
             { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | IDA", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
             {l:"La Esperanza", v:"La Estación", hora:"21:00", gl:null, gv:null, claseL:"laesperanza", claseV:"laestacion",nota:"en cancha de Don Bosco"},
-            {l:"CAJU San Bernardo", v:"Banco Provincia", hora:"21:00", gl:null, gv:null, claseL:"cajusanbernardo", claseV:"bancoprovincia",nota:"en el Polideportivo Mar de Ajó"},
+            {l:"CAJU San Bernardo", v:"Banco Provincia", hora:"21:00", gl:4, gv:5, claseL:"cajusanbernardo", claseV:"bancoprovincia",nota:"en el Polideportivo Mar de Ajó"},
             ]},
        ]},
      { id: "2026-12-02", label: "MIÉ 02/12", torneos: [
             { nombre: "OFICIAL | CLAUSURA | FINAL EXTRA", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
             {l:"Huracán", v:"Bella Vista", hora:"19:00", gl:null, gv:null, claseL:"huracan", claseV:"bellavista",nota:"Si gana Huracán será campeón anual; si gana Bella Vista se quedará con el Clausura y habrá final anual"},
+            ]},
+            { nombre: "RESERVA OFICIAL | FINAL ANUAL", cat: "reserva_oficial", torLink: "reserva:oficial", noAutoResult: true, partidos: [
+            {l:"Liniers", v:"Sporting", hora:"16:30", gl:null, gv:null, claseL:"liniers", claseV:"sporting"},
             ]},
        ]},
     ];
@@ -16581,6 +16584,7 @@ const BD_H2H = {
         { fecha: "Torneo 2026 - Fecha 18", torneo: "sub15fem", l: "San Francisco", v: "Libertad", gl: 6, gv: 1 },
         { fecha: "Fecha 9 - Clausura 2026 - 26 ago", torneo: "oficial", l: "Libertad", v: "San Francisco", gl: 1, gv: 1, goles_l: ["Franco Pane"], goles_v: ["Alexis Vega"] },
         { fecha: "Fecha 9 - Clausura 2026", torneo: "reserva_oficial", l: "Libertad", v: "San Francisco", gl: 4, gv: 0 },
+        { fecha: "Clausura 2026 - Semifinales", torneo: "senior", l: "Libertad", v: "San Francisco", gl: 4, gv: 1, goles_l: ["Mariano Moreno","César Pascal","Cristian Pedraza","Matías Vázquez"], goles_v: ["Juan Ignacio Nielsen"] },
     ],
     "Bella Vista|Liniers": [
         { fecha: "Fecha 2 - Apertura 2026 - 24 mar 2026", torneo: "oficial", l: "Bella Vista", v: "Liniers", gl: 0, gv: 1, goles_l: [], goles_v: ["Rodrigo Phillip"] },
@@ -17447,6 +17451,7 @@ const BD_H2H = {
         { fecha: "Fecha 18 - Torneo 2026 - 02 ago", torneo: "segundafemenino", l: "Pacífico (C)", v: "Huracán", gl: 0, gv: 4, goles_l: [], goles_v: ["Rosa Chávez (2)","Nahiara Gualas","Luciana Huichal"] },
         { fecha: "Fecha 27 - Torneo 2026 - 04 oct", torneo: "segundafemenino", l: "Pacífico (C)", v: "Huracán", gl: 0, gv: 5, goles_l: [], goles_v: ["Micaela Oyarzún (3)","Keila Iglesias (2)"] },
         { fecha: "Clausura 2026 - Fecha 5", torneo: "senior", l: "Pacífico (C)", v: "Huracán", gl: 1, gv: 0, goles_l: ["Cristian Negrín"], goles_v: [] },
+        { fecha: "Clausura 2026 - Semifinales", torneo: "senior", l: "Pacífico (C)", v: "Huracán", gl: 3, gv: 2, goles_l: ["Esteban Angelini","Ignacio Salas","Leandro Duelle"], goles_v: ["Iván López","Diego Romanelli (e/c)"] },
     ],
     "Pacífico BB|Sporting": [
         { fecha: "Apertura 2026 - Fecha 5", torneo: "senior", l: "Sporting", v: "Pacífico BB", gl: 1, gv: 0, goles_l: ["Marcos Cossú"], goles_v: [] },
