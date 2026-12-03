@@ -1948,7 +1948,7 @@ BD_FIXTURES.segundafemenino.reserva.find(f => f.fecha === 27).partidos.forEach(p
 });
 
 
-let diaSeleccionadoHome = "2026-12-02"; 
+let diaSeleccionadoHome = "2026-12-06"; 
 let mercadoPasesAbierto = false;
 
 function toggleMercadoPasesHome() {
@@ -1982,16 +1982,21 @@ function generarHome() {
             {l:"Pacífico (C)", v:"Huracán", hora:"21:30", gl:3, gv:2, claseL:"pacificoc", claseV:"huracan",nota:"en cancha de Empleados de Comercio"},
             ]},
             { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | IDA", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
-            {l:"La Esperanza", v:"La Estación", hora:"21:00", gl:null, gv:null, claseL:"laesperanza", claseV:"laestacion",nota:"en cancha de Don Bosco"},
+            {l:"La Esperanza", v:"La Estación", hora:"21:00", gl:4, gv:1, claseL:"laesperanza", claseV:"laestacion",nota:"en cancha de Don Bosco"},
             {l:"CAJU San Bernardo", v:"Banco Provincia", hora:"21:00", gl:4, gv:5, claseL:"cajusanbernardo", claseV:"bancoprovincia",nota:"en el Polideportivo Mar de Ajó"},
             ]},
        ]},
      { id: "2026-12-02", label: "MIÉ 02/12", torneos: [
             { nombre: "OFICIAL | CLAUSURA | FINAL EXTRA", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
-            {l:"Huracán", v:"Bella Vista", hora:"19:00", gl:null, gv:null, claseL:"huracan", claseV:"bellavista",nota:"Si gana Huracán será campeón anual; si gana Bella Vista se quedará con el Clausura y habrá final anual"},
+            {l:"Huracán", v:"Bella Vista", hora:"19:00", gl:3, gv:2, claseL:"huracan", claseV:"bellavista",nota:"Si gana Huracán será campeón anual; si gana Bella Vista se quedará con el Clausura y habrá final anual"},
             ]},
             { nombre: "RESERVA OFICIAL | FINAL ANUAL", cat: "reserva_oficial", torLink: "reserva:oficial", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Sporting", hora:"16:30", gl:null, gv:null, claseL:"liniers", claseV:"sporting"},
+            {l:"Liniers", v:"Sporting", hora:"16:30", gl:1, gv:2, claseL:"liniers", claseV:"sporting"},
+            ]},
+       ]},
+     { id: "2026-12-06", label: "DOM 06/12", torneos: [
+            { nombre: "PROMOCIÓN OFICIAL/PROMOCIÓN", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
+            {l:"Sporting", v:"Comercial", hora:"16:00", gl:null, gv:null, claseL:"sporting", claseV:"comercial",nota:"Si gana Sporting o empata se quedará en Primera A; si gana Comercial habrá un nuevo duelo en escenario neutral"},
             ]},
        ]},
     ];
@@ -17019,6 +17024,7 @@ const BD_H2H = {
         { fecha: "Clausura 2026 - Fecha 3", torneo: "senior", l: "Huracán", v: "Bella Vista", gl: 1, gv: 2, goles_l: ["Felipe Hippendinger"], goles_v: ["Fernando Lucas","Víctor Torrero"] },
         { fecha: "Fecha 14 - Clausura 2026 - 31 oct", torneo: "oficial", l: "Bella Vista", v: "Huracán", gl: 2, gv: 3, goles_l: ["Felipe Acharez","Máximo Notti"], goles_v: ["Johan Munives","Tomás Segovia","Agustín Seisdedos"] },
         { fecha: "Fecha 14 - Clausura 2026", torneo: "reserva_oficial", l: "Bella Vista", v: "Huracán", gl: 2, gv: 1 },
+        { fecha: "Final Extra - Clausura 2026 - 2 DIC 2026", torneo: "oficial", l: "Huracán", v: "Bella Vista", gl: 3, gv: 2, goles_l: ["Axel Hiess (e/c)","Fabián Dauwalder","Iván Agudiak"], goles_v: ["Rodrigo Gómez","Felipe Acharez"] },
     ],
     "Pacífico (C)|San Francisco": [
         { fecha: "Apertura 2026 - Fecha 3", torneo: "senior", l: "Pacífico (C)", v: "San Francisco", gl: 2, gv: 1, goles_l: ["Fabián Soto","Nicolás Arroyo"], goles_v: ["Gabriel Duawalder"] },
@@ -17792,6 +17798,7 @@ const BD_H2H = {
         { fecha: "Fecha 6 - Clausura 2026", torneo: "reserva_oficial", l: "Sporting", v: "Liniers", gl: 0, gv: 2 },
         { fecha: "Fecha 13 - Clausura 2026 - 25 oct", torneo: "oficial", l: "Liniers", v: "Sporting", gl: 1, gv: 0, goles_l: ["Joaquín Castro"], goles_v: [] },
         { fecha: "Fecha 13 - Clausura 2026", torneo: "reserva_oficial", l: "Liniers", v: "Sporting", gl: 6, gv: 0 },
+        { fecha: "Final Anual 2026 - 2 dic 2026", torneo: "reserva_oficial", l: "Sporting", v: "Liniers", gl: 1, gv: 2 },
     ],
     "Dublin|Olimpo": [
         { fecha: "Fecha 7 - Apertura 2026 - 25 abr 2026", torneo: "promocional", l: "Olimpo", v: "Dublin", gl: 3, gv: 0, goles_l: ["William Vidal","Joaquín Vidal","Nahuel Colmenares"], goles_v: [] },
@@ -18082,6 +18089,7 @@ const BD_H2H = {
         { fecha: "Apertura 2026 - Fecha 12", torneo: "futsalreserva", l: "La Estación", v: "La Esperanza", gl: 3, gv: 3 },
         { fecha: "Clausura 2026 - Fecha 12", torneo: "futsal", l: "La Esperanza", v: "La Estación", gl: 4, gv: 6 },
         { fecha: "Clausura 2026 - Fecha 12", torneo: "futsalreserva", l: "La Esperanza", v: "La Estación", gl: 4, gv: 1 },
+        { fecha: "Torneo Ascenso de Futsal - Subregión Pampeana Sur - Ida - 3 dic. 2026", torneo: "futsal", l: "La Esperanza", v: "La Estación", gl: 4, gv: 1 },
     ],
     "Dep. Futsal|Liniers": [
         { fecha: "Apertura 2026 - Fecha 12", torneo: "futsal", l: "Liniers", v: "Dep. Futsal", gl: 3, gv: 3 },
@@ -21383,12 +21391,13 @@ const BD_GOLEADORES_CLAUSURA_OFICIAL = [
           { fecha: "Final", rival: "Libertad", gl: 3, gv: 1, condicion: "Local", goles: 1 }
       ]
     },
-{ jugador: "Rodrigo Gómez", equipo: "Bella Vista", goles: 5,
+{ jugador: "Rodrigo Gómez", equipo: "Bella Vista", goles: 6,
       partidos: [
           { fecha: "Fecha 1", rival: "San Francisco", gl: 1, gv: 2, condicion: "Local", goles: 1 },
           { fecha: "Fecha 5", rival: "Villa Mitre", gl: 1, gv: 0, condicion: "Local", goles: 1 },
           { fecha: "Fecha 10", rival: "Libertad", gl: 2, gv: 0, condicion: "Local", goles: 1 },
           { fecha: "Fecha 12", rival: "Villa Mitre", gl: 1, gv: 3, condicion: "Visitante", goles: 2 },
+          { fecha: "Final extra", rival: "Huracán", gl: 3, gv: 2, condicion: "Visitante", goles: 1 },
       ]
     },
 { jugador: "Nahuel Bardella", equipo: "Bella Vista", goles: 3,
@@ -21398,10 +21407,11 @@ const BD_GOLEADORES_CLAUSURA_OFICIAL = [
           { fecha: "Final", rival: "Libertad", gl: 3, gv: 1, condicion: "Local", goles: 1 }
       ]
     },
-{ jugador: "Felipe Acharez", equipo: "Bella Vista", goles: 2,
+{ jugador: "Felipe Acharez", equipo: "Bella Vista", goles: 3,
       partidos: [
           { fecha: "Fecha 9", rival: "Liniers", gl: 0, gv: 2, condicion: "Visitante", goles: 1 },
-          { fecha: "Fecha 14", rival: "Huracán", gl: 2, gv: 3, condicion: "Local", goles: 1 }
+          { fecha: "Fecha 14", rival: "Huracán", gl: 2, gv: 3, condicion: "Local", goles: 1 },
+          { fecha: "Final extra", rival: "Huracán", gl: 3, gv: 2, condicion: "Visitante", goles: 1 },
       ]
     },
 { jugador: "Máximo Notti", equipo: "Bella Vista", goles: 1,
@@ -21612,15 +21622,17 @@ const BD_GOLEADORES_CLAUSURA_OFICIAL = [
           { fecha: "Fecha 13", rival: "San Francisco", gl: 2, gv: 0, condicion: "Local", goles: 1 }
       ]
     },
-{ jugador: "Fabián Dauwalder", equipo: "Huracán", goles: 1,
+{ jugador: "Fabián Dauwalder", equipo: "Huracán", goles: 2,
       partidos: [
-          { fecha: "Fecha 13", rival: "San Francisco", gl: 2, gv: 0, condicion: "Local", goles: 1 }
+          { fecha: "Fecha 13", rival: "San Francisco", gl: 2, gv: 0, condicion: "Local", goles: 1 },
+          { fecha: "Final extra", rival: "Bella Vista", gl: 3, gv: 2, condicion: "Local", goles: 1 },
       ]
     },
-{ jugador: "Iván Agudiak", equipo: "Huracán", goles: 2,
+{ jugador: "Iván Agudiak", equipo: "Huracán", goles: 3,
       partidos: [
           { fecha: "Fecha 4", rival: "La Armonía", gl: 2, gv: 2, condicion: "Visitante", goles: 1 },
-          { fecha: "Fecha 8", rival: "Libertad", gl: 1, gv: 0, condicion: "Local", goles: 1 }
+          { fecha: "Fecha 8", rival: "Libertad", gl: 1, gv: 0, condicion: "Local", goles: 1 },
+          { fecha: "Final extra", rival: "Bella Vista", gl: 3, gv: 2, condicion: "Local", goles: 1 },
       ]
     },
 { jugador: "Antonio Andragnez", equipo: "Huracán", goles: 1,
@@ -22071,6 +22083,11 @@ const BD_EC_CLAUSURA_OFICIAL = [
 { jugador: "Lautaro Vega", equipo: "San Francisco", goles: 1,
       partidos: [
           { fecha: "Semifinales", rival: "Bella Vista", gl: 1, gv: 2, condicion: "Local", goles: 1 }
+      ]
+    },
+{ jugador: "Axel Hiess", equipo: "Bella Vista", goles: 1,
+      partidos: [
+          { fecha: "Final extra", rival: "Huracán", gl: 3, gv: 2, condicion: "Visitante", goles: 1 }
       ]
     },
 ];
@@ -25037,7 +25054,7 @@ const BD_CAMPEONES_RANKING = [
     { nombre: "Villa Mitre",   clase: "villamitre",    titulos: 9,  anios: ["1940","1944","1991","1992","1993","1994","1998","2003","2017(C)"] },
     { nombre: "Rosario PB",    clase: "rosariopb",     titulos: 8,  anios: ["1939","1959","1969","1971","1972","1975","2001","2018(C)"] },
     { nombre: "Bella Vista",   clase: "bellavista",    titulos: 8,  anios: ["1957","1960","1961","2000","2008","2010","2016(A)","2023(C)"] },
-    { nombre: "Huracán",       clase: "huracan",       titulos: 5,  anios: ["1967","1970","2015(C)","2023(A)","2025"] },
+    { nombre: "Huracán",       clase: "huracan",       titulos: 6,  anios: ["1967","1970","2015(C)","2023(A)","2025","2026"] },
     { nombre: "Sansinena",     clase: "sansinena",     titulos: 4,  anios: ["1923","1946","2014(A)","2014(C)"] },
     { nombre: "Tiro Federal",  clase: "tirofederal",   titulos: 4,  anios: ["2004","2013","2016(C)","2022"] },
     { nombre: "Porteño",       clase: "porteno",       titulos: 2,  anios: [1908,1915] },
@@ -25173,7 +25190,8 @@ const BD_CRONOLOGIA = [
     { anio: "2023", clase: "huracan",     nombre: "Huracán",      detalle: "4° título: título compartido con Bella Vista por temporal que imposibilitó jugar la final del 17 de diciembre de 2023)" },
     { anio: "2023", clase: "bellavista",     nombre: "Bella Vista",      detalle: "8° título: título compartido con Huracán por temporal que imposibilitó jugar la final del 17 de diciembre de 2023)" },
     { anio: "2024", clase: "liniers",     nombre: "Liniers",      detalle: "20° Título: al ganar ambos torneos, superando por penales a Bella Vista en el último partido el 1 de diciembre de 2024" },
-    { anio: "2025", clase: "huracan",     nombre: "Huracán",      detalle: "5° título: venció a Bella Vista por penales en cancha de Villa Mitre luego de empatar 1-1 (14 de diciembre de 2025)" }
+    { anio: "2025", clase: "huracan",     nombre: "Huracán",      detalle: "5° título: venció a Bella Vista por penales en cancha de Villa Mitre luego de empatar 1-1 (14 de diciembre de 2025)" },
+    { anio: "2026", clase: "huracan",     nombre: "Huracán",      detalle: "6° título: Bicampeón al vencer al haberse quedado con ambos certámenes del año. La final extra del Clausura la ganó en la última pelota por 3-2 a Bella Vista (2 de diciembre de 2026)" }
 ];
 
 function generarCampeonesHistoricos() {
@@ -25223,6 +25241,7 @@ function generarCampeonesHistoricos() {
    ══════════════════════════════════════════════════════════ */
 const BD_CAMPEONES_2026 = {
     oficial:            [
+    { anio: "2026", equipo: "Huracán", clase: "huracan", detalle: "Ganador del Clausura 2026 al vencer a Bella Vista por 3-2 el 02/12/2026 en la final extra y campeón anual", destacado: true },
     { anio: "2026", equipo: "Huracán", clase: "huracan", detalle: "Ganador del Apertura 2026 al vencer a Liniers por 2-0 el 26/7/2026 en la final extra jugada en cancha de Tiro Federal" }
 ],
     promocional:        [
@@ -25230,7 +25249,9 @@ const BD_CAMPEONES_2026 = {
     { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Ganador del Clausura 2026 al vencer a Tiro Federal por 2-0 en su cancha el 21/11/2026" },
     { anio: "2026", equipo: "Comercial", clase: "comercial", detalle: "Ganador del Apertura 2026 al vencer a Tiro Federal por penales (3-0) tras igualar 0-0 en los 90' el 11/7/2026" },
 ],
-    reservaoficial:     [    { anio: "2026", equipo: "Liniers", clase: "liniers", detalle: "Ganador del Clausura 2026 al vencer a Villa Mitre por 2-1 el 25/11/2026" },
+    reservaoficial:     [
+    { anio: "2026", equipo: "Liniers", clase: "liniers", detalle: "Ganador del Torneo 2026 al vencer a Sporting por 2-1 el 2/12/2026 en la final anual", destacado: true },
+    { anio: "2026", equipo: "Liniers", clase: "liniers", detalle: "Ganador del Clausura 2026 al vencer a Villa Mitre por 2-1 el 25/11/2026" },
     { anio: "2026", equipo: "Sporting", clase: "sporting", detalle: "Ganador del Apertura 2026 al vencer a Villa Mitre por 2-1 el 19/7/2026" },
 ],
     reservapromocional: [
@@ -26209,7 +26230,7 @@ const BD_OFICIAL_CLAUSURA_PLAYOFFS = {
         { local: "San Francisco", clL: "sanfrancisco", visitante: "<b>Bella Vista</b>", clV: "bellavista", gl: 1, gv: 2, goles_l: [], goles_v: [] }
     ],
     final: { local: "Bella Vista", clL: "bellavista", visitante: "Libertad", clV: "libertad", gl: 3, gv: 1, goles_l: ["Nahuel Bardella","Matías Mayer","Gabino Bellegia"], goles_v: ["Santiago Soto"] },
-    finalextra: { local: "Huracán", clL: "huracan", visitante: "Bella Vista", clV: "bellavista", gl: null, gv: null, goles_l: [], goles_v: [] },
+    finalextra: { local: "Huracán", clL: "huracan", visitante: "Bella Vista", clV: "bellavista", gl: 3, gv: 2, goles_l: ["Fabián Dauwalder","Iván Agudiak"], goles_v: ["Axel Hiess (e/c)","Rodrigo Gómez","Felipe Acharez"] },
     desempate: { local: "La Armonía", clL: "laarmonia", visitante: "<b>Sporting</b>", clV: "sporting", gl: 0, gv: 2, goles_l: [], goles_v: [] }
 };
 
@@ -26560,7 +26581,7 @@ function generarFutsalReservaFinalExtra() {
 /* ═══ FINALES ANUALES / FINAL EXTRA ═══ */
 
 const BD_PROMOCIONAL_FINAL_ANUAL = { local: "Comercial", clL: "comercial", visitante: "Olimpo", clV: "olimpo", gl: 1, gv: 5, goles_l: ["Alejo Gil"], goles_v: ["Joaquín Vidal (2)","Nahuel Colmenares (2)","Ivo Di Búo"] };
-const BD_RESERVA_OFICIAL_FINAL_ANUAL = { local: "Sporting", clL: "sporting", visitante: "Liniers", clV: "liniers", gl: null, gv: null, goles_l: [], goles_v: [] };
+const BD_RESERVA_OFICIAL_FINAL_ANUAL = { local: "Sporting", clL: "sporting", visitante: "Liniers", clV: "liniers", gl: 1, gv: 2, goles_l: [], goles_v: [] };
 const BD_FEMENINO_FINAL_ANUAL = { local: "Municipales", clL: "municipales", visitante: "Villa Mitre", clV: "villamitre", gl: 3, gv: 1, goles_l: ["Stefanía Sueyro","Tania Espíndola","Victoria Nervi"], goles_v: ["Paola Melgarejo"] };
 const BD_RESERVA_FEMENINO_FINAL_ANUAL = { local: "Municipales", clL: "municipales", visitante: "Tiro Federal", clV: "tirofederal", gl: 1, gv: 2, goles_l: [], goles_v: [] };
 
@@ -26886,7 +26907,7 @@ function navegarPerfilGoleadoraFinalAnual(jugadora, equipo, origen, totalOverrid
 const BD_FUTSAL_ASCENSO_PAMPEANA = {
     series: [
         { nombre: "SERIE 1",
-          ida:    { l: "La Esperanza", lk: "laesperanza", v: "La Estación", vk: "laestacion", dia: "Mar 1/12 · 21hs", gl: null, gv: null },
+          ida:    { l: "La Esperanza", lk: "laesperanza", v: "La Estación", vk: "laestacion", dia: "Mar 1/12 · 21hs", gl: 4, gv: 1 },
           vuelta: { l: "La Estación", lk: "laestacion", v: "La Esperanza", vk: "laesperanza", dia: "A confirmar", gl: null, gv: null }
         },
         { nombre: "SERIE 2",
