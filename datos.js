@@ -26256,6 +26256,10 @@ function generarOficialPlayoffsClausura() {
     </div>`;
 
     if (subOficialClausuraPO === 'playoffs') {
+        html += `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+            <img src="Huracán.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+            <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 HURACÁN — GANADOR DEL CLAUSURA Y CAMPEÓN ANUAL</span>
+        </div>`;
         html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">SEMIFINALES</div><table>`;
         BD_OFICIAL_CLAUSURA_PLAYOFFS.semifinales.forEach(p => { html += _renderPartidoPlayoff(p); });
         html += `</table>`;
@@ -26605,7 +26609,15 @@ function generarPromocionalFinalAnual() {
 }
 
 function generarReservaOficialFinalAnual() {
-    return _armarFinalAnual('RESERVA OFICIAL — FINAL ANUAL', BD_RESERVA_OFICIAL_FINAL_ANUAL);
+    let html = `<div class="header-t">RESERVA OFICIAL — FINAL ANUAL</div>`;
+    html += `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+        <img src="Liniers.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+        <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 LINIERS CAMPEÓN 2026</span>
+    </div>`;
+    html += `<table>`;
+    html += _renderPartidoPlayoff(BD_RESERVA_OFICIAL_FINAL_ANUAL, 'Pendiente');
+    html += `</table>`;
+    return html;
 }
 
 function generarFemeninoFinalAnual() {
