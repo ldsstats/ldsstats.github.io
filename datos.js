@@ -2008,8 +2008,11 @@ function generarHome() {
             { nombre: "REGIONAL FEDERAL AMATEUR FEMENINO - CUARTOS DE FINAL", cat: "regamateurfem", torLink: "regamateurfem", noAutoResult: true, partidos: [
             {l:"Villa Mitre", v:"Ferro  de Comodoro Rivadavia", hora:"09:00", gl:10, gv:1, claseL:"villamitre", claseV:"ferrocomodoro"},
             {l:"Somra", v:"Gimnasia de Mendoza", hora:"11:00", gl:2, gv:1, claseL:"somra", claseV:"gimnasiamza"},
-            {l:"Central Córdoba (SdE)", v:"San Lorenzo del Cafayate", hora:"17:00", gl:null, gv:null, claseL:"centralcbasgo", claseV:"sanlorenzocafayate"},
-            {l:"Guaraní Antonio Franco", v:"Santa María De Oro", hora:"19:00", gl:null, gv:null, claseL:"guaraniaf", claseV:"santamaria"},
+            {l:"Central Córdoba (SdE)", v:"San Lorenzo del Cafayate", hora:"17:00", gl:6, gv:1, claseL:"centralcbasgo", claseV:"sanlorenzocafayate"},
+            {l:"Guaraní Antonio Franco", v:"Santa María De Oro", hora:"19:00", gl:0, gv:0, pen_l:2, pen_v:3, claseL:"guaraniaf", claseV:"santamaria"},
+            ]},
+            { nombre: "PROMOCIÓN - FÚTBOL FEMENINO - VUELTA", cat: "femenino", torLink: "femenino", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Petroquímicos", hora:"17:00", gl:2, gv:1, claseL:"laarmonia", claseV:"petroquimicos"},
             ]},
             { nombre: "RESERVA PROMOCIONAL - FINAL EXTRA", cat: "reserva_promocional", torLink: "reserva_promocional", noAutoResult: true, partidos: [
             {l:"Olimpo", v:"Sansinena", hora:"17:00", gl:null, gv:null, claseL:"olimpo", claseV:"sansinena"},
@@ -2017,10 +2020,14 @@ function generarHome() {
        ]},
      { id: "2026-12-06", label: "DOM 06/12", torneos: [
             { nombre: "PROMOCIÓN OFICIAL/PROMOCIÓN", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
-            {l:"Sporting", v:"Comercial", hora:"16:00", gl:null, gv:null, claseL:"sporting", claseV:"comercial",nota:"Si gana Sporting o empata se quedará en Primera A; si gana Comercial habrá un nuevo duelo en escenario neutral"},
+            {l:"Sporting", v:"Comercial", hora:"16:00", gl:0, gv:0, pen_l:5, pen_v:6, claseL:"sporting", claseV:"comercial",nota:"Si gana Sporting se quedará en Primera A; si gana Comercial habrá un nuevo duelo en escenario neutral"},
+            ]},
+            { nombre: "FEDERAL A - REVÁLIDA - FINAL - IDA", cat: "federala", torLink: "federala", noAutoResult: true, partidos: [
+            {l:"Olimpo", v:"Cipolletti", hora:"20:30", gl:null, gv:null, claseL:"olimpo", claseV:"cipolletti"},
             ]},
             { nombre: "REGIONAL FEDERAL AMATEUR FEMENINO - SEMIFINALES", cat: "regamateurfem", torLink: "regamateurfem", noAutoResult: true, partidos: [
-            {l:"Villa Mitre", v:"Somra", hora:"10:00", gl:null, gv:null, claseL:"villamitre", claseV:"somra"},
+            {l:"Villa Mitre", v:"Somra", hora:"10:00", gl:1, gv:0, claseL:"villamitre", claseV:"somra"},
+            {l:"Central Córdoba (SdE)", v:"Santa María de Oro", hora:"10:00", gl:3, gv:0, claseL:"centralcbasgo", claseV:"santamaria"},
             ]},
        ]},
     ];
@@ -17914,6 +17921,7 @@ const BD_H2H = {
     ],
     "La Armonía|Petroquímicos": [
         { fecha: "Promoción 2026 - Ida", torneo: "promocion", l: "La Armonía", v: "Petroquímicos", gl: 0, gv: 1, goles_l: [], goles_v: ["Camila Raúl"] },
+        { fecha: "Promoción 2026 - Ida", torneo: "promocion", l: "La Armonía", v: "Petroquímicos", gl: 2, gv: 1, goles_l: ["Melany Quilodrán (2)"], goles_v: ["Cintia Saavedra"] },
     ],
     "Huracán|Pacífico BB": [
         { fecha: "Apertura 2026 - Fecha 8", torneo: "senior", l: "Pacífico BB", v: "Huracán", gl: 2, gv: 3, goles_l: ["Maximiliano Delaudo","Hernán Sangripandi"], goles_v: ["César Panduro (2)","Sergio Pereyra"] },
@@ -17951,6 +17959,9 @@ const BD_H2H = {
     "Juventud Unida|Sporting": [
         { fecha: "Torneo 2026 - Fecha 8", torneo: "sub15fem", l: "Juventud Unida", v: "Sporting", gl: 2, gv: 2 },
         { fecha: "Torneo 2026 - Fecha 19", torneo: "sub15fem", l: "Sporting", v: "Juventud Unida", gl: 0, gv: 0 },
+    ],
+    "Comercial|Sporting": [
+        { fecha: "Promoción 2026 - Partido 1 - 6 dic.", torneo: "oficial", l: "Sporting", v: "Comercial", gl: 0, gv: 0, pen_l:4, pen_v:5 },
     ],
     "Juventud Unida|Liniers": [
         { fecha: "Torneo 2026 - Fecha 9", torneo: "sub15fem", l: "Liniers", v: "Juventud Unida", gl: 6, gv: 0 },
@@ -18113,7 +18124,8 @@ const BD_H2H = {
         { fecha: "Apertura 2026 - Fecha 12", torneo: "futsalreserva", l: "La Estación", v: "La Esperanza", gl: 3, gv: 3 },
         { fecha: "Clausura 2026 - Fecha 12", torneo: "futsal", l: "La Esperanza", v: "La Estación", gl: 4, gv: 6 },
         { fecha: "Clausura 2026 - Fecha 12", torneo: "futsalreserva", l: "La Esperanza", v: "La Estación", gl: 4, gv: 1 },
-        { fecha: "Torneo Ascenso de Futsal - Subregión Pampeana Sur - Ida - 3 dic. 2026", torneo: "futsal", l: "La Esperanza", v: "La Estación", gl: 4, gv: 1 },
+        { fecha: "Torneo Ascenso de Futsal - Subregión Pampeana Sur - Ida - 1 dic. 2026", torneo: "futsal", l: "La Esperanza", v: "La Estación", gl: 4, gv: 1 },
+        { fecha: "Torneo Ascenso de Futsal - Subregión Pampeana Sur - Vuelta  - 3 dic. 2026", torneo: "futsal", l: "La Estación", v: "La Esperanza", gl: 2, gv: 4 },
     ],
     "Dep. Futsal|Liniers": [
         { fecha: "Apertura 2026 - Fecha 12", torneo: "futsal", l: "Liniers", v: "Dep. Futsal", gl: 3, gv: 3 },
@@ -18194,6 +18206,17 @@ const BD_H2H = {
     ],
     "Douglas Haig|Olimpo": [
         { fecha: "Reválida - Quinta ronda - Ida - 22 nov 2026", torneo: "federala", l: "Douglas Haig", v: "Olimpo", gl: 2, gv: 2, goles_l: [], goles_v: ["Brian Guille (2)"] },
+    ],
+    "Ferro de Comodoro Rivadavia|Villa Mitre": [
+        { fecha: "Torneo Federal Femenino 2026 - Cuartos de final - 05 dic. 2026", torneo: "regamateurfem", l: "Villa Mitre", v: "Ferro de Comodoro Rivadavia", gl: 10, gv: 1, goles_l: [], goles_v: ["Sol Menéndez Perrone (3)","Jéssica Mella (2)","Lucrecia Semper","Dana Ramos","Morena Bouven","Sofía Gómez","Vera Moggia"] },
+    ],
+    "Huracán|Ferro de Pico": [
+        { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Cuarta Ronda - Ida", torneo: "regamateurtemp", l: "Ferro de Pico", v: "Huracán", gl: 3, gv: 0, goles_l: [], goles_v: [] },
+        { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Cuarta Ronda - Vuelta", torneo: "regamateurtemp", l: "Huracán", v: "Ferro de Pico", gl: 5, gv: 1, goles_l: ["Leonel Navarro (2)","Iván Agudiak (2)","Walter Linares"], goles_v: [] },
+    ],
+    "Huracán|Racing de Olavarría": [
+        { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Quinta Ronda - Ida", torneo: "regamateurtemp", l: "Huracán", v: "Racing de Olavarría", gl: 3, gv: 1, goles_l: ["Leonel Navarro","Brian Scalco","Agustín Seisdedos"], goles_v: [] },
+        { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Quinta Ronda - Vuelta", torneo: "regamateurtemp", l: "Racing de Olavarría", v: "Huracán", gl: 1, gv: 0, goles_l: [], goles_v: [] },
     ],
 };
 
@@ -20284,8 +20307,10 @@ function generarHistorial() {
                     rivales: [
                         { nombre: "Sarmiento de Pigué",              clase: "sarmientopigue",      cat: "Regional Amateur" },
                         { nombre: "Ferro de Olavarría",              clase: "ferrolavarria",      cat: "Regional Amateur" },
-                        { nombre: "Independiente de San Cayetano",              clase: "indeptesancayetano",      cat: "Regional Amateur" },
                         { nombre: "Santa Rita",              clase: "santarita",      cat: "Regional Amateur" },
+                        { nombre: "Independiente de San Cayetano",              clase: "indeptesancayetano",      cat: "Regional Amateur" },
+                        { nombre: "Ferro de Pico",              clase: "ferropico",      cat: "Regional Amateur" },
+                        { nombre: "Racing de Olavarría",              clase: "racingolavarria",      cat: "Regional Amateur" },
                     ]
                 },
                 {
@@ -20294,6 +20319,8 @@ function generarHistorial() {
                         { nombre: "Racing de Fortín Olavarría",              clase: "racingfortin",      cat: "Regional Femenino" },
                         { nombre: "Ciudad de Olavarría",              clase: "ciudadolavarria",      cat: "Regional Femenino" },
                         { nombre: "Dep. San José de Tandil",              clase: "depsanjose",      cat: "Regional Femenino" },
+                        { nombre: "Ferro de Comodoro Rivadavia",              clase: "ferrocomodoro",      cat: "Regional Femenino" },
+                        { nombre: "Somra",              clase: "somra",      cat: "Regional Femenino" },
                     ]
                 }
             ]
@@ -22141,6 +22168,7 @@ function navegarPerfilGoleadoraClausura(jugadora, equipo, origen, totalOverride)
         <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','clausura')"
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#1a4a2e;color:#fff;">Clausura</button>
         ${_btnFinalAnualGolFem(false)}
+        ${_btnPromocionGolFem(false)}
         <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','total')"
             style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Total</button>
     </div>`;
@@ -22160,6 +22188,8 @@ function navegarPerfilGoleadoraClausura(jugadora, equipo, origen, totalOverride)
     if (origen === 'total') {
         const gfa = (BD_GOLEADORAS_FINAL_ANUAL_FEM || []).find(x => x.jugadora === jugadora && x.equipo === equipo);
         if (gfa) partidos = [...partidos, ...(gfa.partidos || [])];
+        const gpr = (BD_GOLEADORAS_PROMOCION_FEM || []).find(x => x.jugadora === jugadora && x.equipo === equipo);
+        if (gpr) partidos = [...partidos, ...(gpr.partidos || [])];
     }
     if (partidos.length === 0) {
         html += `<div style="text-align:center;padding:20px;color:#999;font-size:12px;">Sin partidos detallados</div>`;
@@ -22173,7 +22203,7 @@ function navegarPerfilGoleadoraClausura(jugadora, equipo, origen, totalOverride)
                 <div style="width:30px;text-align:center;">⚽</div>
             </div>`;
         partidos.forEach(p => {
-            const escRival = BD_EQUIPOS.femenino?.find(e => e.nombre === p.rival)?.clase || '';
+            const escRival = BD_EQUIPOS.femenino?.find(e => e.nombre === p.rival)?.clase || p.clRival || '';
             html += `<div style="display:flex;align-items:center;padding:5px 8px;border-bottom:1px solid #eee;">
                 <div style="width:70px;flex-shrink:0;font-size:9px;color:#666;">${p.fecha}</div>
                 <div style="flex:1;display:flex;align-items:center;gap:4px;">
@@ -22565,8 +22595,9 @@ if (torneo === 'total') {
                     style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Apertura</button>
                 <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','clausura')"
                     style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#1a4a2e;color:#fff;">Clausura</button>
-                <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','total')"
                 ${_btnFinalAnualGolFem(false)}
+                ${_btnPromocionGolFem(false)}
+                <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','total')"
                     style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Total</button>
             </div>`;
             let html = tabsHtml + '<div class="header-t">GOLEADORAS — 1° FEMENINO CLAUSURA 2026</div>';
@@ -22598,7 +22629,7 @@ if (torneo === 'total') {
             const btnTab = (key, label) => `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','${key}')"
                 style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">${label}</button>`;
             let html = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
-                + btnTab('apertura', 'Apertura') + btnTab('clausura', 'Clausura') + _btnFinalAnualGolFem(true) + btnTab('total', 'Total')
+                + btnTab('apertura', 'Apertura') + btnTab('clausura', 'Clausura') + _btnFinalAnualGolFem(true) + _btnPromocionGolFem(false) + btnTab('total', 'Total')
                 + `</div>`;
             html += `<div class="header-t">GOLEADORAS — 1° FEMENINO FINAL ANUAL 2026</div>`;
             if (gfa.length === 0) {
@@ -22618,6 +22649,40 @@ if (torneo === 'total') {
                     html += `<tr>
                         <td class="c-pos">${pos}</td>
                         <td style="text-align:left;padding-left:8px;font-size:12px;cursor:pointer;color:#00331a;font-weight:bold;" onclick="navegarPerfilGoleadoraFinalAnual('${g.jugadora.replace(/'/g,"&#39;")}','${g.equipo.replace(/'/g,"&#39;")}','finalanual')">${g.jugadora} ▶</td>
+                        <td style="text-align:left;padding-left:8px;font-size:11px;"><div class="escudo ${cl}" style="display:inline-block;vertical-align:middle;margin-right:4px;"></div>${g.equipo}</td>
+                        <td class="c-stat"><b>${g.goles}</b></td>
+                    </tr>`;
+                });
+                html += `</tbody></table>`;
+            }
+            return html;
+        }
+        if (torneo === 'promocion') {
+            const gpr = (BD_GOLEADORAS_PROMOCION_FEM || []).slice()
+                .sort((a, b) => b.goles - a.goles || a.equipo.localeCompare(b.equipo) || a.jugadora.localeCompare(b.jugadora));
+            const btnTab = (key, label) => `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','${key}')"
+                style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">${label}</button>`;
+            let html = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
+                + btnTab('apertura', 'Apertura') + btnTab('clausura', 'Clausura') + _btnFinalAnualGolFem(false) + _btnPromocionGolFem(true) + btnTab('total', 'Total')
+                + `</div>`;
+            html += `<div class="header-t">GOLEADORAS — 1° FEMENINO PROMOCIÓN 2026</div>`;
+            if (gpr.length === 0) {
+                html += `<div style="text-align:center;padding:20px;color:#999;font-size:12px;">Sin goles registrados</div>`;
+            } else {
+                html += `<table><thead><tr>
+                    <th style="width:25px;">#</th>
+                    <th style="text-align:left;padding-left:8px;">Jugadora</th>
+                    <th style="text-align:left;padding-left:8px;">Equipo</th>
+                    <th class="c-stat">⚽</th>
+                </tr></thead><tbody>`;
+                let pos = 1, prev = -1, idx = 0;
+                gpr.forEach(g => {
+                    idx++;
+                    if (g.goles !== prev) { pos = idx; prev = g.goles; }
+                    const cl = BD_EQUIPOS.femenino?.find(e => e.nombre === g.equipo)?.clase || '';
+                    html += `<tr>
+                        <td class="c-pos">${pos}</td>
+                        <td style="text-align:left;padding-left:8px;font-size:12px;cursor:pointer;color:#00331a;font-weight:bold;" onclick="navegarPerfilGoleadoraPromocion('${g.jugadora.replace(/'/g,"&#39;")}','${g.equipo.replace(/'/g,"&#39;")}','promocion')">${g.jugadora} ▶</td>
                         <td style="text-align:left;padding-left:8px;font-size:11px;"><div class="escudo ${cl}" style="display:inline-block;vertical-align:middle;margin-right:4px;"></div>${g.equipo}</td>
                         <td class="c-stat"><b>${g.goles}</b></td>
                     </tr>`;
@@ -22712,6 +22777,13 @@ if (torneo === 'total') {
                 golesTotal[key].n += g.goles;
             });
 
+            (BD_GOLEADORAS_PROMOCION_FEM || []).forEach(g => {
+                const key = resolverKeyFem(g.jugadora, g.equipo);
+                const equipo = resolverEquipoFem(g.jugadora, g.equipo);
+                if (!golesTotal[key]) golesTotal[key] = { jugador: g.jugadora, equipo, n: 0, origen: 'promocion' };
+                golesTotal[key].n += g.goles;
+            });
+
             const listaTotal = Object.values(golesTotal).sort((a,b) => b.n - a.n || a.equipo.localeCompare(b.equipo) || a.jugador.localeCompare(b.jugador));
             const listaECTotal = Object.values(ecTotal).sort((a,b) => b.n - a.n || a.equipo.localeCompare(b.equipo) || a.jugador.localeCompare(b.jugador));
 
@@ -22721,6 +22793,7 @@ if (torneo === 'total') {
                 <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','clausura')"
                     style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#fff;color:#1a4a2e;">Clausura</button>
                 ${_btnFinalAnualGolFem(false)}
+                ${_btnPromocionGolFem(false)}
                 <button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','total')"
                     style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:#1a4a2e;color:#fff;">Total</button>
             </div>`;
@@ -22747,7 +22820,7 @@ if (torneo === 'total') {
                     });
                     const jugNorm = g.jugador.replace(/'/g, "\\'");
                     const eqNorm = g.equipo.split(' / ').pop().replace(/'/g, "\\'");
-                    const clickFn = g.origen === 'finalanual' ? `navegarPerfilGoleadoraFinalAnual('${jugNorm}','${eqNorm}','total',${g.n})` : g.origen === 'clausura' ? `navegarPerfilGoleadoraClausura('${jugNorm}','${eqNorm}','total',${g.n})` : `verPerfilJugador('${jugNorm}','${eqNorm}','total',${g.n},'femenino')`;
+                    const clickFn = g.origen === 'promocion' ? `navegarPerfilGoleadoraPromocion('${jugNorm}','${eqNorm}','total',${g.n})` : g.origen === 'finalanual' ? `navegarPerfilGoleadoraFinalAnual('${jugNorm}','${eqNorm}','total',${g.n})` : g.origen === 'clausura' ? `navegarPerfilGoleadoraClausura('${jugNorm}','${eqNorm}','total',${g.n})` : `verPerfilJugador('${jugNorm}','${eqNorm}','total',${g.n},'femenino')`;
                     h += `<tr>
                         <td class="c-pos">${pos}</td>
                         <td style="text-align:left;padding-left:8px;font-size:12px;cursor:pointer;color:#00331a;font-weight:bold;" onclick="${clickFn}">${g.jugador} ▶</td>
@@ -22871,7 +22944,7 @@ const lista = Object.values(goles).filter(g => cat !== 'federala' || g.equipo ==
     const _tabsCats = {
     oficial:     [['apertura','Apertura'],['clausura','Clausura'],['total','Total']],
     promocional: [['apertura','Apertura'],['clausura','Clausura'],['finalanual','Final Anual'],['total','Total']],
-    femenino:    [['apertura','Apertura'],['clausura','Clausura'],['finalanual','Final Anual'],['total','Total']],
+    femenino:    [['apertura','Apertura'],['clausura','Clausura'],['finalanual','Final Anual'],['promocion','Promoción 2026'],['total','Total']],
 };
     const tabs = _tabsCats[cat] ? (() => {
         const opciones = _tabsCats[cat];
@@ -23358,6 +23431,17 @@ if (alias) {
                     const escRival = BD_EQUIPOS.femenino?.find(e => e.nombre === p.rival)?.clase || '';
                     if (!partidosPorEquipo[gf.equipo]) partidosPorEquipo[gf.equipo] = [];
                     partidosPorEquipo[gf.equipo].push({ fecha: p.fecha || '', torneo: 'Final Anual', condicion: p.condicion, rival: p.rival, escRival, resultado: `${p.gl}-${p.gv}`, goles: p.goles, esEC: false });
+                });
+            });
+        }
+        if (catPerfil === 'femenino') {
+            (BD_GOLEADORAS_PROMOCION_FEM || []).forEach(gp => {
+                if (gp.jugadora !== jugador) return;
+                if (!equiposBuscarClausura.includes(gp.equipo)) return;
+                (gp.partidos || []).forEach(p => {
+                    const escRival = BD_EQUIPOS.femenino?.find(e => e.nombre === p.rival)?.clase || p.clRival || '';
+                    if (!partidosPorEquipo[gp.equipo]) partidosPorEquipo[gp.equipo] = [];
+                    partidosPorEquipo[gp.equipo].push({ fecha: p.fecha || '', torneo: 'Promoción', condicion: p.condicion, rival: p.rival, escRival, resultado: `${p.gl}-${p.gv}`, goles: p.goles, esEC: false });
                 });
             });
         }
@@ -24088,6 +24172,31 @@ const BD_REG_AMATEUR_FEM = {
                 }
             ]
         },
+        {
+            id: "cuartos-de-final",
+            nombre: "Cuartos de final",
+            duelos: [
+                { partido: { local: "<b>Villa Mitre</b>", clL: "villamitre", visitante: "<s>Ferro de Comodoro Rivadavia</s>", clV: "ferrocomodoro", gl: 10, gv: 1, goles_l: ["Sol Menéndez Perrone (3)","Lucrecia Semper","Dana Ramos","Morena Bouven","Jéssica Mella (2)","Sofía Gómez","Vera Moggia"], goles_v: [] } },
+                { partido: { local: "<b>Somra</b>", clL: "somra", visitante: "<s>Gimnasia de Mendoza</s>", clV: "gimnasiamza", gl: 2, gv: 1, goles_l: [], goles_v: [] } },
+                { partido: { local: "<b>Central Córdoba SdE</b>", clL: "centralcbasgo", visitante: "<s>San Lorenzo del Cafayate</s>", clV: "sanlorenzocafayate", gl: 6, gv: 1, goles_l: [], goles_v: [] } },
+                { partido: { local: "<s>Guaraní Antonio Franco</s>", clL: "guaraniaf", visitante: "<b>Santa María de Oro</b>", clV: "santamaria", gl: 0, gv: 0, pen_l: 2, pen_v: 3, goles_l: [], goles_v: [] } }
+            ]
+        },
+        {
+            id: "semifinales",
+            nombre: "Semifinales",
+            duelos: [
+                { partido: { local: "Villa Mitre", clL: "villamitre", visitante: "Somra", clV: "somra", gl: 1, gv: 0, goles_l: ["Vera Moggia"], goles_v: [] } },
+                { partido: { local: "Central Córdoba SdE", clL: "centralcbasgo", visitante: "Santa María de Oro", clV: "santamaria", gl: 3, gv: 0, goles_l: [], goles_v: [] } }
+            ]
+        },
+        {
+            id: "final",
+            nombre: "Final",
+            duelos: [
+                { partido: { local: "Villa Mitre", clL: "villamitre", visitante: "Central Córdoba (SdE)", clV: "centralcbasgo", gl: null, gv: null, goles_l: [], goles_v: [] } }
+            ]
+        },
     ]
 };
 
@@ -24151,24 +24260,26 @@ BD_GOLEADORES_REGAMATEUR.push({
 
 const BD_GOLEADORAS_REGAMATEURFEM = [];
 BD_GOLEADORAS_REGAMATEURFEM.push({
-    jugadora: "Lucrecia Semper", equipo: "Villa Mitre", goles: 3,
+    jugadora: "Lucrecia Semper", equipo: "Villa Mitre", goles: 4,
     partidos: [
         { rival: "Municipales", resultado: "Villa Mitre 4 - 1 Municipales", instancia: "Primera Ronda - Ida (Doblete)" },
         { rival: "Ciudad de Olavarría", resultado: "Ciudad de Olavarría 3 - 2 Villa Mitre", instancia: "Tercera Ronda - Ida" },
+        { rival: "Ferro de Comodoro Rivadavia", resultado: "Villa Mitre 10 - 1 Ferro de Comodoro Rivadavia", instancia: "Cuartos de Final" },
     ]
 });
 BD_GOLEADORAS_REGAMATEURFEM.push({
-    jugadora: "Morena Bouven", equipo: "Villa Mitre", goles: 5,
+    jugadora: "Morena Bouven", equipo: "Villa Mitre", goles: 6,
     partidos: [
         { rival: "Municipales", resultado: "Villa Mitre 4 - 1 Municipales", instancia: "Primera Ronda - Ida" },
         { rival: "Municipales", resultado: "Municipales 1 - 2 Villa Mitre", instancia: "Primera Ronda - Vuelta" },
         { rival: "Racing de Fortín Olavarría", resultado: "Racing de Fortín Olavarría 1 - 2 Villa Mitre", instancia: "Segunda Ronda - Ida" },
         { rival: "Ciudad de Olavarría", resultado: "Villa Mitre 5 - 0 Ciudad de Olavarría", instancia: "Tercera Ronda - Ida" },
         { rival: "Dep. San José de Tandil", resultado: "Villa Mitre 2 - 1 Dep. San José de Tandil", instancia: "Cuarta Ronda - Vuelta" },
+        { rival: "Ferro de Comodoro Rivadavia", resultado: "Villa Mitre 10 - 1 Ferro de Comodoro Rivadavia", instancia: "Cuartos de Final" },
     ]
 });
 BD_GOLEADORAS_REGAMATEURFEM.push({
-    jugadora: "Sol Menéndez Perrone", equipo: "Villa Mitre", goles: 8,
+    jugadora: "Sol Menéndez Perrone", equipo: "Villa Mitre", goles: 11,
     partidos: [
         { rival: "Municipales", resultado: "Villa Mitre 4 - 1 Municipales", instancia: "Primera Ronda - Ida" },
         { rival: "Racing de Fortín Olavarría", resultado: "Racing de Fortín Olavarría 1 - 2 Villa Mitre", instancia: "Segunda Ronda - Ida" },
@@ -24176,6 +24287,7 @@ BD_GOLEADORAS_REGAMATEURFEM.push({
         { rival: "Ciudad de Olavarría", resultado: "Ciudad de Olavarría 3 - 2 Villa Mitre", instancia: "Tercera Ronda - Ida" },
         { rival: "Ciudad de Olavarría", resultado: "Villa Mitre 5 - 0 Ciudad de Olavarría", instancia: "Tercera Ronda - Ida" },
         { rival: "Dep. San José de Tandil", resultado: "Dep. San José de Tandil 3 - 3 Villa Mitre", instancia: "Cuarta Ronda - Ida (Doblete)" },
+        { rival: "Ferro de Comodoro Rivadavia", resultado: "Villa Mitre 10 - 1 Ferro de Comodoro Rivadavia", instancia: "Cuartos de Final (Triplete)" },
     ]
 });
 BD_GOLEADORAS_REGAMATEURFEM.push({
@@ -24187,10 +24299,11 @@ BD_GOLEADORAS_REGAMATEURFEM.push({
     ]
 });
 BD_GOLEADORAS_REGAMATEURFEM.push({
-    jugadora: "Jéssica Mella", equipo: "Villa Mitre", goles: 3,
+    jugadora: "Jéssica Mella", equipo: "Villa Mitre", goles: 5,
     partidos: [
         { rival: "Racing de Fortín Olavarría", resultado: "Racing de Fortín Olavarría 1 - 2 Villa Mitre", instancia: "Segunda Ronda - Vuelta (Doblete)" },
         { rival: "Dep. San José de Tandil", resultado: "Villa Mitre 2 - 1 Dep. San José de Tandil", instancia: "Cuarta Ronda - Vuelta" },
+        { rival: "Ferro de Comodoro Rivadavia", resultado: "Villa Mitre 10 - 1 Ferro de Comodoro Rivadavia", instancia: "Cuartos de Final (Doblete" },
     ]
 });
 BD_GOLEADORAS_REGAMATEURFEM.push({
@@ -24211,9 +24324,28 @@ BD_GOLEADORAS_REGAMATEURFEM.push({
         { rival: "Ciudad de Olavarría", resultado: "Villa Mitre 5 - 0 Ciudad de Olavarría", instancia: "Tercera Ronda - Ida" },
     ]
 });
+BD_GOLEADORAS_REGAMATEURFEM.push({
+    jugadora: "Dana Ramos", equipo: "Villa Mitre", goles: 1,
+    partidos: [
+        { rival: "Ferro de Comodoro Rivadavia", resultado: "Villa Mitre 10 - 1 Ferro de Comodoro Rivadavia", instancia: "Cuartos de Final" },
+    ]
+});
+BD_GOLEADORAS_REGAMATEURFEM.push({
+    jugadora: "Vera Moggia", equipo: "Villa Mitre", goles: 2,
+    partidos: [
+        { rival: "Ferro de Comodoro Rivadavia", resultado: "Villa Mitre 10 - 1 Ferro de Comodoro Rivadavia", instancia: "Cuartos de Final" },
+        { rival: "Somra", resultado: "Villa Mitre 1 - 0 Somra", instancia: "Semifinales" },
+    ]
+});
+BD_GOLEADORAS_REGAMATEURFEM.push({
+    jugadora: "Sofía Gómez", equipo: "Villa Mitre", goles: 1,
+    partidos: [
+        { rival: "Ferro de Comodoro Rivadavia", resultado: "Villa Mitre 10 - 1 Ferro de Comodoro Rivadavia", instancia: "Cuartos de Final" },
+    ]
+});
 
 function generarRegAmateurFem() {
-const faseActual = BD_REG_AMATEUR_FEM.fases.find(f => f.nombre === "Cuarta Ronda") || BD_REG_AMATEUR_FEM.fases[0];
+const faseActual = BD_REG_AMATEUR_FEM.fases.find(f => f.nombre === "Semifinales") || BD_REG_AMATEUR_FEM.fases[0];
 
     let botones = `<div style="display:flex;gap:6px;flex-wrap:wrap;padding:8px 8px 4px;">`;
     BD_REG_AMATEUR_FEM.fases.forEach((f, idx) => {
@@ -24241,8 +24373,9 @@ function _renderFaseRegAmateurFem(fase) {
 
     fase.duelos.forEach((duelo, idx) => {
         if (idx > 0) html += `<div style="height:10px;background:#f0f0f0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;"></div>`;
-        html += _renderPartidoRAF(duelo.ida);
-        html += _renderPartidoRAF(duelo.vuelta);
+        if (duelo.partido) html += _renderPartidoRAF(duelo.partido);
+        if (duelo.ida) html += _renderPartidoRAF(duelo.ida);
+        if (duelo.vuelta) html += _renderPartidoRAF(duelo.vuelta);
     });
 
     return html;
@@ -24250,7 +24383,8 @@ function _renderFaseRegAmateurFem(fase) {
 
 function _renderPartidoRAF(p) {
     const jugado = p.gl !== null && p.gl !== undefined;
-    const resultado = jugado ? `${p.gl} - ${p.gv}` : 'vs';
+    const penTxt = (jugado && p.pen_l !== undefined && p.pen_l !== null) ? ` <span style="font-size:9px;color:#888;">(${p.pen_l}-${p.pen_v} pen.)</span>` : '';
+    const resultado = jugado ? `${p.gl} - ${p.gv}${penTxt}` : 'vs';
     let html = `<table style="width:100%;"><tbody><tr>
         <td class="c-loc">
             <span style="direction:ltr;display:inline-flex;align-items:center;justify-content:flex-end;width:100%;">
@@ -26811,11 +26945,11 @@ function navegarPerfilGoleadorFinalAnual(cat, jugador, equipo, origen, totalOver
 
 /* ═══ PROMOCIÓN 2026 ═══ */
 
-const BD_PROMOCION_2026 = { local: "Sporting", clL: "sporting", visitante: "Comercial", clV: "comercial", gl: null, gv: null, goles_l: [], goles_v: [] };
+const BD_PROMOCION_2026 = { local: "Sporting", clL: "sporting", visitante: "Comercial", clV: "comercial", gl: 0, gv: 0, pen_l:4, pen_v:5, goles_l: [], goles_v: [] };
 
 const BD_PROMOCION_2026_FEM = {
-    ida:    { local: "La Armonía", clL: "laarmonia", visitante: "Petroquímicos", clV: "petroquimicos", gl: 0, gv: 1, goles_l: [], goles_v: ["Camila Raúl"] },
-    vuelta: { local: "Petroquímicos", clL: "petroquimicos", visitante: "La Armonía", clV: "laarmonia", gl: null, gv: null, goles_l: [], goles_v: [] }
+    ida:    { local: "<b>La Armonía</b>", clL: "laarmonia", visitante: "Petroquímicos", clV: "petroquimicos", gl: 0, gv: 1, goles_l: [], goles_v: ["Camila Raúl"] },
+    vuelta: { local: "Petroquímicos", clL: "petroquimicos", visitante: "<b>La Armonía</b>", clV: "laarmonia", gl: 1, gv: 2, goles_l: ["Cintia Saavedra"], goles_v: ["Melany Quilodrán (2)"] }
 };
 
 function _viseraPromocion2026(cat) {
@@ -26847,7 +26981,12 @@ function generarPromocion2026Fem() {
 const BD_RESERVA_PROMOCIONAL_FINAL_ANUAL = { local: "Sansinena", clL: "sansinena", visitante: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] };
 
 function generarReservaPromocionalFinalAnual() {
-    let html = `<div class="header-t">RESERVA PROMOCIONAL — FINAL ANUAL</div><table>`;
+    let html = `<div class="header-t">RESERVA PROMOCIONAL — FINAL ANUAL</div>`;
+    html += `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+        <img src="Sansinena.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+        <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 SANSINENA — CAMPEÓN 2026</span>
+    </div>`;
+    html += `<table>`;
     html += _renderPartidoPlayoff(BD_RESERVA_PROMOCIONAL_FINAL_ANUAL, 'Pendiente');
     html += `</table>`;
     return html;
@@ -26894,7 +27033,7 @@ function navegarPerfilGoleadoraFinalAnual(jugadora, equipo, origen, totalOverrid
         style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};">${label}</button>`;
     const tabsHtml = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
         + btn('apertura', 'Apertura', false) + btn('clausura', 'Clausura', false)
-        + btn('finalanual', 'Final Anual', origen !== 'total') + btn('total', 'Total', origen === 'total')
+        + btn('finalanual', 'Final Anual', origen !== 'total') + btn('promocion', 'Promoción 2026', false) + btn('total', 'Total', origen === 'total')
         + `</div>`;
     let html = `<div style="display:flex;align-items:center;gap:8px;padding:8px 10px;background:#f5f5f5;border-bottom:1px solid #ddd;cursor:pointer;"
         onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','${origen === 'total' ? 'total' : 'finalanual'}')">
@@ -26972,4 +27111,74 @@ function generarFutsalAscensoPampeana() {
         html += `</table>`;
     });
     return html;
+}
+
+
+/* ═══ GOLEADORAS — PROMOCIÓN 2026 (1° FEMENINO) ═══ */
+
+const BD_GOLEADORAS_PROMOCION_FEM = [
+    { jugadora: "Melany Quilodrán", equipo: "La Armonía", goles: 2,
+      partidos: [
+          { fecha: "Promoción - Vuelta", rival: "Petroquímicos", clRival: "petroquimicos", gl: 1, gv: 2, condicion: "Visitante", goles: 2 }
+      ]
+    }
+];
+
+function _btnPromocionGolFem(activo) {
+    return `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','promocion')"
+        style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};">Promoción 2026</button>`;
+}
+
+function navegarPerfilGoleadoraPromocion(jugadora, equipo, origen, totalOverride) {
+    const g = (BD_GOLEADORAS_PROMOCION_FEM || []).find(x => x.jugadora === jugadora && x.equipo === equipo);
+    if (!g) return;
+    const escudo = BD_EQUIPOS.femenino?.find(e => e.nombre === equipo)?.clase || '';
+    const totalMostrar = (origen === 'total' && totalOverride !== undefined) ? Number(totalOverride) : g.goles;
+    const etiquetaMostrar = origen === 'total' ? 'en el año 2026' : 'en la Promoción 2026';
+    const btn = (key, label, activo) => `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','${key}')"
+        style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};">${label}</button>`;
+    const tabsHtml = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
+        + btn('apertura', 'Apertura', false) + btn('clausura', 'Clausura', false) + btn('finalanual', 'Final Anual', false)
+        + btn('promocion', 'Promoción 2026', origen !== 'total') + btn('total', 'Total', origen === 'total')
+        + `</div>`;
+    let html = `<div style="display:flex;align-items:center;gap:8px;padding:8px 10px;background:#f5f5f5;border-bottom:1px solid #ddd;cursor:pointer;"
+        onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','${origen === 'total' ? 'total' : 'promocion'}')">
+        <span style="font-size:16px;color:#00331a;">←</span>
+        <span style="font-size:11px;color:#555;">Volver a Goleadoras</span>
+    </div>`;
+    html += tabsHtml;
+    html += `<div class="header-t" style="font-size:16px;text-align:center;padding:12px;">⚽ ${jugadora}</div>`;
+    html += `<div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f0f7f0;border-bottom:1px solid #c8e6c9;">
+        <div class="escudo ${escudo}"></div>
+        <div><div style="font-size:13px;font-weight:bold;">${equipo}</div>
+        <div style="font-size:11px;color:#555;">${totalMostrar} gol${totalMostrar !== 1 ? 'es' : ''} ${etiquetaMostrar}</div></div>
+    </div>`;
+    const partidos = g.partidos || [];
+    if (partidos.length === 0) {
+        html += `<div style="text-align:center;padding:20px;color:#999;font-size:12px;">Sin partidos detallados</div>`;
+    } else {
+        html += `<div class="header-t">PARTIDOS</div>
+        <div style="font-size:11px;">
+            <div style="display:flex;background:#eee;font-weight:bold;padding:5px 8px;border-bottom:2px solid #ccc;font-size:10px;">
+                <div style="width:70px;flex-shrink:0;">Fecha</div>
+                <div style="flex:1;">Rival</div>
+                <div style="width:40px;text-align:center;">Res.</div>
+                <div style="width:30px;text-align:center;">⚽</div>
+            </div>`;
+        partidos.forEach(p => {
+            const escRival = BD_EQUIPOS.femenino?.find(e => e.nombre === p.rival)?.clase || p.clRival || '';
+            html += `<div style="display:flex;align-items:center;padding:5px 8px;border-bottom:1px solid #eee;">
+                <div style="width:70px;flex-shrink:0;font-size:9px;color:#666;">${p.fecha}</div>
+                <div style="flex:1;display:flex;align-items:center;gap:4px;">
+                    <div class="escudo ${escRival}" style="flex-shrink:0;"></div>
+                    <span>${p.condicion === 'Visitante' ? 'en' : 'vs'} ${p.rival}</span>
+                </div>
+                <div style="width:40px;text-align:center;font-size:11px;">${p.gl}-${p.gv}</div>
+                <div style="width:30px;text-align:center;font-weight:bold;">${p.goles}</div>
+            </div>`;
+        });
+        html += `</div>`;
+    }
+    document.getElementById('contenido').innerHTML = html;
+    document.documentElement.scrollTop = 0;
 }
