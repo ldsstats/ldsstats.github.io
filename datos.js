@@ -1994,9 +1994,33 @@ function generarHome() {
             {l:"Liniers", v:"Sporting", hora:"16:30", gl:1, gv:2, claseL:"liniers", claseV:"sporting"},
             ]},
        ]},
+     { id: "2026-12-03", label: "JUE 03/12", torneos: [
+            { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | VUELTA", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
+            {l:"La Estación", v:"La Esperanza", hora:"21:00", gl:2, gv:4, claseL:"laestacion", claseV:"laesperanza",nota:"Ida: 1-4"},
+            ]},
+       ]},
+     { id: "2026-12-04", label: "VIE 04/12", torneos: [
+            { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | VUELTA (LA ESPERANZA/LA ESTACIÓN)", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
+            {l:"Banco Provincia", v:"CAJU San Bernardo", hora:"21:00", gl:3, gv:3, claseL:"bancoprovincia", claseV:"cajusanbernardo",nota:"Ida: 5-4"},
+            ]},
+       ]},
+     { id: "2026-12-05", label: "SÁB 05/12", torneos: [
+            { nombre: "REGIONAL FEDERAL AMATEUR FEMENINO - CUARTOS DE FINAL", cat: "regamateurfem", torLink: "regamateurfem", noAutoResult: true, partidos: [
+            {l:"Villa Mitre", v:"Ferro  de Comodoro Rivadavia", hora:"09:00", gl:10, gv:1, claseL:"villamitre", claseV:"ferrocomodoro"},
+            {l:"Somra", v:"Gimnasia de Mendoza", hora:"11:00", gl:2, gv:1, claseL:"somra", claseV:"gimnasiamza"},
+            {l:"Central Córdoba (SdE)", v:"San Lorenzo del Cafayate", hora:"17:00", gl:null, gv:null, claseL:"centralcbasgo", claseV:"sanlorenzocafayate"},
+            {l:"Guaraní Antonio Franco", v:"Santa María De Oro", hora:"19:00", gl:null, gv:null, claseL:"guaraniaf", claseV:"santamaria"},
+            ]},
+            { nombre: "RESERVA PROMOCIONAL - FINAL EXTRA", cat: "reserva_promocional", torLink: "reserva_promocional", noAutoResult: true, partidos: [
+            {l:"Olimpo", v:"Sansinena", hora:"17:00", gl:null, gv:null, claseL:"olimpo", claseV:"sansinena"},
+            ]},
+       ]},
      { id: "2026-12-06", label: "DOM 06/12", torneos: [
             { nombre: "PROMOCIÓN OFICIAL/PROMOCIÓN", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
             {l:"Sporting", v:"Comercial", hora:"16:00", gl:null, gv:null, claseL:"sporting", claseV:"comercial",nota:"Si gana Sporting o empata se quedará en Primera A; si gana Comercial habrá un nuevo duelo en escenario neutral"},
+            ]},
+            { nombre: "REGIONAL FEDERAL AMATEUR FEMENINO - SEMIFINALES", cat: "regamateurfem", torLink: "regamateurfem", noAutoResult: true, partidos: [
+            {l:"Villa Mitre", v:"Somra", hora:"10:00", gl:null, gv:null, claseL:"villamitre", claseV:"somra"},
             ]},
        ]},
     ];
@@ -26920,11 +26944,11 @@ const BD_FUTSAL_ASCENSO_PAMPEANA = {
     series: [
         { nombre: "SERIE 1",
           ida:    { l: "La Esperanza", lk: "laesperanza", v: "La Estación", vk: "laestacion", dia: "Mar 1/12 · 21hs", gl: 4, gv: 1 },
-          vuelta: { l: "La Estación", lk: "laestacion", v: "La Esperanza", vk: "laesperanza", dia: "A confirmar", gl: null, gv: null }
+          vuelta: { l: "La Estación", lk: "laestacion", v: "La Esperanza", vk: "laesperanza", dia: "Jue 3/12 · 21hs", gl: null, gv: null }
         },
         { nombre: "SERIE 2",
           ida:    { l: "CAJU San Bernardo", lk: "cajusanbernardo", v: "Banco Provincia", vk: "bancoprovincia", dia: "Mar 1/12 · 21hs", gl: 4, gv: 5 },
-          vuelta: { l: "Banco Provincia", lk: "bancoprovincia", v: "CAJU San Bernardo", vk: "cajusanbernardo", dia: "A confirmar", gl: null, gv: null }
+          vuelta: { l: "Banco Provincia", lk: "bancoprovincia", v: "CAJU San Bernardo", vk: "cajusanbernardo", dia: "Vie 4/12 · 21hs", gl: 3, gv: 3 }
         }
     ]
 };

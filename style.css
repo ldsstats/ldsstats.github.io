@@ -183,6 +183,7 @@ tr[onclick]:hover td { background-color: #e8f5e9 !important; }
 .santamaria::after { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: #004da6; clip-path: polygon(0 0, 50% 50%, 100% 0, 100% 25%, 50% 75%, 0 25%); }
 .somra { background: linear-gradient(90deg, white 50%, green 50%); }
 .gimnasiamza { background: linear-gradient(90deg, #000 20%, #fff 20%, #fff 40%, #000 40%, #000 60%, #fff 60%, #fff 80%, #000 80%); }
+.ferrocomodoro { background: linear-gradient(90deg, #34377A 20%, #fff 20%, #fff 40%, #34377A 40%, #34377A 60%, #fff 60%, #fff 80%, #34377A 80%); }
 
 
 /* MENÚ DESPLEGABLE */
@@ -498,4 +499,125 @@ tr[onclick]:hover td { background-color: #e8f5e9 !important; }
 }
 @media (max-width: 600px) {
     .c-equipo { max-width: none !important; }
+}
+
+
+/* ═══ GOLEADORAS — FINAL ANUAL 1° FEMENINO ═══ */
+
+const BD_GOLEADORAS_FINAL_ANUAL_FEM = [
+    { jugadora: "Stefanía Sueyro", equipo: "Municipales", goles: 1,
+      partidos: [
+          { fecha: "Final Anual", rival: "Villa Mitre", gl: 3, gv: 1, condicion: "Neutral", goles: 1 }
+      ]
+    },
+    { jugadora: "Tania Espíndola", equipo: "Municipales", goles: 1,
+      partidos: [
+          { fecha: "Final Anual", rival: "Villa Mitre", gl: 3, gv: 1, condicion: "Neutral", goles: 1 }
+      ]
+    },
+    { jugadora: "Victoria Nervi", equipo: "Municipales", goles: 1,
+      partidos: [
+          { fecha: "Final Anual", rival: "Villa Mitre", gl: 3, gv: 1, condicion: "Neutral", goles: 1 }
+      ]
+    },
+    { jugadora: "Paola Melgarejo", equipo: "Villa Mitre", goles: 1,
+      partidos: [
+          { fecha: "Final Anual", rival: "Municipales", gl: 3, gv: 1, condicion: "Neutral", goles: 1 }
+      ]
+    }
+];
+
+function _btnFinalAnualGolFem(activo) {
+    return `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','finalanual')"
+        style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};">Final Anual</button>`;
+}
+
+function navegarPerfilGoleadoraFinalAnual(jugadora, equipo, origen, totalOverride) {
+    const g = (BD_GOLEADORAS_FINAL_ANUAL_FEM || []).find(x => x.jugadora === jugadora && x.equipo === equipo);
+    if (!g) return;
+    const escudo = BD_EQUIPOS.femenino?.find(e => e.nombre === equipo)?.clase || '';
+    const totalMostrar = (origen === 'total' && totalOverride !== undefined) ? Number(totalOverride) : g.goles;
+    const etiquetaMostrar = origen === 'total' ? 'en el año 2026' : 'en la Final Anual';
+    const btn = (key, label, activo) => `<button onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','${key}')"
+        style="font-size:10px;padding:4px 12px;border:1px solid #1a4a2e;border-radius:12px;cursor:pointer;font-weight:bold;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};">${label}</button>`;
+    const tabsHtml = `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`
+        + btn('apertura', 'Apertura', false) + btn('clausura', 'Clausura', false)
+        + btn('finalanual', 'Final Anual', origen !== 'total') + btn('total', 'Total', origen === 'total')
+        + `</div>`;
+    let html = `<div style="display:flex;align-items:center;gap:8px;padding:8px 10px;background:#f5f5f5;border-bottom:1px solid #ddd;cursor:pointer;"
+        onclick="document.getElementById('contenido').innerHTML=generarGoleadores('femenino','${origen === 'total' ? 'total' : 'finalanual'}')">
+        <span style="font-size:16px;color:#00331a;">←</span>
+        <span style="font-size:11px;color:#555;">Volver a Goleadoras</span>
+    </div>`;
+    html += tabsHtml;
+    html += `<div class="header-t" style="font-size:16px;text-align:center;padding:12px;">⚽ ${jugadora}</div>`;
+    html += `<div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f0f7f0;border-bottom:1px solid #c8e6c9;">
+        <div class="escudo ${escudo}"></div>
+        <div><div style="font-size:13px;font-weight:bold;">${equipo}</div>
+        <div style="font-size:11px;color:#555;">${totalMostrar} gol${totalMostrar !== 1 ? 'es' : ''} ${etiquetaMostrar}</div></div>
+    </div>`;
+    const partidos = g.partidos || [];
+    if (partidos.length === 0) {
+        html += `<div style="text-align:center;padding:20px;color:#999;font-size:12px;">Sin partidos detallados</div>`;
+    } else {
+        html += `<div class="header-t">PARTIDOS</div>
+        <div style="font-size:11px;">
+            <div style="display:flex;background:#eee;font-weight:bold;padding:5px 8px;border-bottom:2px solid #ccc;font-size:10px;">
+                <div style="width:70px;flex-shrink:0;">Fecha</div>
+                <div style="flex:1;">Rival</div>
+                <div style="width:40px;text-align:center;">Res.</div>
+                <div style="width:30px;text-align:center;">⚽</div>
+            </div>`;
+        partidos.forEach(p => {
+            const escRival = BD_EQUIPOS.femenino?.find(e => e.nombre === p.rival)?.clase || '';
+            html += `<div style="display:flex;align-items:center;padding:5px 8px;border-bottom:1px solid #eee;">
+                <div style="width:70px;flex-shrink:0;font-size:9px;color:#666;">${p.fecha}</div>
+                <div style="flex:1;display:flex;align-items:center;gap:4px;">
+                    <div class="escudo ${escRival}" style="flex-shrink:0;"></div>
+                    <span>${p.condicion === 'Visitante' ? 'en' : 'vs'} ${p.rival}</span>
+                </div>
+                <div style="width:40px;text-align:center;font-size:11px;">${p.gl}-${p.gv}</div>
+                <div style="width:30px;text-align:center;font-weight:bold;">${p.goles}</div>
+            </div>`;
+        });
+        html += `</div>`;
+    }
+    document.getElementById('contenido').innerHTML = html;
+    document.documentElement.scrollTop = 0;
+}
+
+/* ═══ FUTSAL — TORNEO ASCENSO SUBREGIÓN PAMPEANA SUR ═══ */
+
+const BD_FUTSAL_ASCENSO_PAMPEANA = {
+    series: [
+        { nombre: "SERIE 1",
+          ida:    { l: "La Esperanza", lk: "laesperanza", v: "La Estación", vk: "laestacion", dia: "Mar 1/12 · 21hs", gl: null, gv: null },
+          vuelta: { l: "La Estación", lk: "laestacion", v: "La Esperanza", vk: "laesperanza", dia: "A confirmar", gl: null, gv: null }
+        },
+        { nombre: "SERIE 2",
+          ida:    { l: "CAJU San Bernardo", lk: "cajusanbernardo", v: "Banco Provincia", vk: "bancoprovincia", dia: "Mar 1/12 · 21hs", gl: null, gv: null },
+          vuelta: { l: "Banco Provincia", lk: "bancoprovincia", v: "CAJU San Bernardo", vk: "cajusanbernardo", dia: "A confirmar", gl: null, gv: null }
+        }
+    ]
+};
+
+function generarFutsalAscensoPampeana() {
+    const filaPartido = p => {
+        const res = p.gl !== null ? `${p.gl} - ${p.gv}` : '- -';
+        return `<tr>
+            <td class="c-loc"><span style="direction:ltr;display:inline-flex;align-items:center;justify-content:flex-end;width:100%;">${p.l} <div class="escudo ${p.lk}" style="display:inline-block;vertical-align:middle;margin-left:4px;"></div></span></td>
+            <td class="c-res">${res}</td>
+            <td class="c-vis"><div class="escudo ${p.vk}" style="display:inline-block;vertical-align:middle;margin-right:4px;"></div> ${p.v}</td>
+        </tr>`;
+    };
+    const barra = texto => `<tr><td colspan="3" style="text-align:center;font-weight:bold;background:#eee;font-size:11px;padding:4px;">${texto}</td></tr>`;
+
+    let html = `<div class="header-t">TORNEO ASCENSO - SUBREGIÓN PAMPEANA SUR</div>`;
+    BD_FUTSAL_ASCENSO_PAMPEANA.series.forEach(s => {
+        html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">${s.nombre}</div><table>`;
+        html += barra(`IDA · ${s.ida.dia}`) + filaPartido(s.ida);
+        html += barra(`VUELTA · ${s.vuelta.dia}`) + filaPartido(s.vuelta);
+        html += `</table>`;
+    });
+    return html;
 }
