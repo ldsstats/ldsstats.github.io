@@ -1948,7 +1948,7 @@ BD_FIXTURES.segundafemenino.reserva.find(f => f.fecha === 27).partidos.forEach(p
 });
 
 
-let diaSeleccionadoHome = "2026-12-06"; 
+let diaSeleccionadoHome = "2026-12-08"; 
 let mercadoPasesAbierto = false;
 
 function toggleMercadoPasesHome() {
@@ -1976,58 +1976,9 @@ function generarHome() {
     const agenda = [
 
 
-     { id: "2026-12-01", label: "MAR 01/12", torneos: [
-            { nombre: "SENIOR | CLAUSURA | SEMIFINALES", cat: "seniorclausura", torLink: "seniorclausura", noAutoResult: true, partidos: [
-            {l:"Libertad", v:"San Francisco", hora:"20:00", gl:4, gv:1, claseL:"libertad", claseV:"sanfrancisco",nota:"en cancha de Empleados de Comercio"},
-            {l:"Pacífico (C)", v:"Huracán", hora:"21:30", gl:3, gv:2, claseL:"pacificoc", claseV:"huracan",nota:"en cancha de Empleados de Comercio"},
-            ]},
-            { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | IDA", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
-            {l:"La Esperanza", v:"La Estación", hora:"21:00", gl:4, gv:1, claseL:"laesperanza", claseV:"laestacion",nota:"en cancha de Don Bosco"},
-            {l:"CAJU San Bernardo", v:"Banco Provincia", hora:"21:00", gl:4, gv:5, claseL:"cajusanbernardo", claseV:"bancoprovincia",nota:"en el Polideportivo Mar de Ajó"},
-            ]},
-       ]},
-     { id: "2026-12-02", label: "MIÉ 02/12", torneos: [
-            { nombre: "OFICIAL | CLAUSURA | FINAL EXTRA", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
-            {l:"Huracán", v:"Bella Vista", hora:"19:00", gl:3, gv:2, claseL:"huracan", claseV:"bellavista",nota:"Si gana Huracán será campeón anual; si gana Bella Vista se quedará con el Clausura y habrá final anual"},
-            ]},
-            { nombre: "RESERVA OFICIAL | FINAL ANUAL", cat: "reserva_oficial", torLink: "reserva:oficial", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Sporting", hora:"16:30", gl:1, gv:2, claseL:"liniers", claseV:"sporting"},
-            ]},
-       ]},
-     { id: "2026-12-03", label: "JUE 03/12", torneos: [
-            { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | VUELTA", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
-            {l:"La Estación", v:"La Esperanza", hora:"21:00", gl:2, gv:4, claseL:"laestacion", claseV:"laesperanza",nota:"Ida: 1-4"},
-            ]},
-       ]},
-     { id: "2026-12-04", label: "VIE 04/12", torneos: [
-            { nombre: "ZONA ASCENSO DE FUTSAL | SUBREGIÓN PAMPEANA SUR | VUELTA (LA ESPERANZA/LA ESTACIÓN)", cat: "futsalascensopampeana", torLink: "futsalascensopampeana", noAutoResult: true, partidos: [
-            {l:"Banco Provincia", v:"CAJU San Bernardo", hora:"21:00", gl:3, gv:3, claseL:"bancoprovincia", claseV:"cajusanbernardo",nota:"Ida: 5-4"},
-            ]},
-       ]},
-     { id: "2026-12-05", label: "SÁB 05/12", torneos: [
-            { nombre: "REGIONAL FEDERAL AMATEUR FEMENINO - CUARTOS DE FINAL", cat: "regamateurfem", torLink: "regamateurfem", noAutoResult: true, partidos: [
-            {l:"Villa Mitre", v:"Ferro  de Comodoro Rivadavia", hora:"09:00", gl:10, gv:1, claseL:"villamitre", claseV:"ferrocomodoro"},
-            {l:"Somra", v:"Gimnasia de Mendoza", hora:"11:00", gl:2, gv:1, claseL:"somra", claseV:"gimnasiamza"},
-            {l:"Central Córdoba (SdE)", v:"San Lorenzo del Cafayate", hora:"17:00", gl:6, gv:1, claseL:"centralcbasgo", claseV:"sanlorenzocafayate"},
-            {l:"Guaraní Antonio Franco", v:"Santa María De Oro", hora:"19:00", gl:0, gv:0, pen_l:2, pen_v:3, claseL:"guaraniaf", claseV:"santamaria"},
-            ]},
-            { nombre: "PROMOCIÓN - FÚTBOL FEMENINO - VUELTA", cat: "femenino", torLink: "femenino", noAutoResult: true, partidos: [
-            {l:"La Armonía", v:"Petroquímicos", hora:"17:00", gl:2, gv:1, claseL:"laarmonia", claseV:"petroquimicos"},
-            ]},
-            { nombre: "RESERVA PROMOCIONAL - FINAL EXTRA", cat: "reserva_promocional", torLink: "reserva_promocional", noAutoResult: true, partidos: [
-            {l:"Olimpo", v:"Sansinena", hora:"17:00", gl:null, gv:null, claseL:"olimpo", claseV:"sansinena"},
-            ]},
-       ]},
-     { id: "2026-12-06", label: "DOM 06/12", torneos: [
-            { nombre: "PROMOCIÓN OFICIAL/PROMOCIÓN", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
-            {l:"Sporting", v:"Comercial", hora:"16:00", gl:0, gv:0, pen_l:5, pen_v:6, claseL:"sporting", claseV:"comercial",nota:"Si gana Sporting se quedará en Primera A; si gana Comercial habrá un nuevo duelo en escenario neutral"},
-            ]},
-            { nombre: "FEDERAL A - REVÁLIDA - FINAL - IDA", cat: "federala", torLink: "federala", noAutoResult: true, partidos: [
-            {l:"Olimpo", v:"Cipolletti", hora:"20:30", gl:null, gv:null, claseL:"olimpo", claseV:"cipolletti"},
-            ]},
-            { nombre: "REGIONAL FEDERAL AMATEUR FEMENINO - SEMIFINALES", cat: "regamateurfem", torLink: "regamateurfem", noAutoResult: true, partidos: [
-            {l:"Villa Mitre", v:"Somra", hora:"10:00", gl:1, gv:0, claseL:"villamitre", claseV:"somra"},
-            {l:"Central Córdoba (SdE)", v:"Santa María de Oro", hora:"10:00", gl:3, gv:0, claseL:"centralcbasgo", claseV:"santamaria"},
+     { id: "2026-12-08", label: "MAR 08/12", torneos: [
+            { nombre: "SENIOR - CLAUSURA - FINAL", cat: "seniorclausura", torLink: "seniorclausura", noAutoResult: true, partidos: [
+            {l:"Libertad", v:"Pacífico (C)", hora:"18:00", gl:null, gv:null, claseL:"libertad", claseV:"pacificoc",nota:"en cancha de San Francisco"},
             ]},
        ]},
     ];
@@ -2291,7 +2242,7 @@ const BD_FEDERAL_REVALIDA = {
     ],
     sextaRonda: [
         {
-            ida:    { local: "Olimpo", clL: "olimpo", visitante: "Cipolletti", clV: "cipolletti", gl: null, gv: null, goles_l: [], goles_v: [] },
+            ida:    { local: "Olimpo", clL: "olimpo", visitante: "Cipolletti", clV: "cipolletti", gl: 0, gv: 1, goles_l: [], goles_v: [] },
             vuelta: { local: "Cipolletti", clL: "cipolletti", visitante: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] }
         }
     ]
@@ -17017,7 +16968,7 @@ const BD_H2H = {
         { fecha: "Apertura 2026 - Fecha 13", torneo: "futsalreserva", l: "Petroquímicos", v: "Liniers", gl: 3, gv: 9 },
         { fecha: "Clausura 2026 - Fecha 13", torneo: "futsal", l: "Liniers", v: "Petroquímicos", gl: 4, gv: 2 },
         { fecha: "Clausura 2026 - Fecha 13", torneo: "futsalreserva", l: "Liniers", v: "Petroquímicos", gl: 11, gv: 1 },
-        { fecha: "Final - Torneo 2026 - 21 nov", torneo: "segundafemenino", l: "Liniers", v: "Petroquímicos", gl: 2, gv: 2, pen_l:5, pen_v:3, goles_l: ["Paulina Acevedo"], goles_v: []},
+        { fecha: "Final - Torneo 2026 - 21 nov", torneo: "segundafemenino", l: "Liniers", v: "Petroquímicos", gl: 2, gv: 2, pen_l:2, pen_v:0, goles_l: ["Paulina Acevedo (2)"], goles_v: ["Renata Segovia","Camila Raúl"]},
     ],
     "Olimpo|Sansinena": [
         { fecha: "Fecha 3 - Torneo 2026 - 05 abr", torneo: "segundafemenino", l: "Sansinena", v: "Olimpo", gl: 2, gv: 1, goles_l: ["Estefanía Arapey","Melina Gómez"], goles_v: ["Flavia Curín"]},
@@ -17564,6 +17515,7 @@ const BD_H2H = {
     ],
     "Cipolletti|Olimpo": [
         { fecha: "Fecha 7 - Nonagonal - 06 sep 2026", torneo: "federala", l: "Olimpo", v: "Cipoletti", gl: 1, gv: 1, goles_l: ["Brian Guille"], goles_v: ["Andrés Almirón"] },
+        { fecha: "Final - Reválida - Ida - 06 dic 2026", torneo: "federala", l: "Olimpo", v: "Cipoletti", gl: 0, gv: 1, goles_l: [], goles_v: ["Andrés Almirón"] },
     ],
     "Atenas de Río Cuarto|Olimpo": [
         { fecha: "Fecha 6 - Nonagonal - 30 ago 2026", torneo: "federala", l: "Atenas de Río Cuarto", v: "Olimpo", gl: 1, gv: 0, goles_l: ["Facundo Quiroga"], goles_v: [] },
@@ -22351,13 +22303,16 @@ function generarGoleadores(cat, torneo) {
             .flatMap(serie => [serie.ida, serie.vuelta])
             .filter(p => p && p.gl !== null)
             .map(p => ({ l: p.local.replace(/<[^>]+>/g, ''), v: p.visitante.replace(/<[^>]+>/g, ''), gl: p.gl, gv: p.gv, goles_l: p.goles_l || [], goles_v: p.goles_v || [] }));
+        const finalSegFem = [(BD_SEGUNDAFEMENINO_PLAYOFFS.final || {}).ida, (BD_SEGUNDAFEMENINO_PLAYOFFS.final || {}).vuelta]
+            .filter(p => p && p.gl !== null)
+            .map(p => ({ l: p.local.replace(/<[^>]+>/g, ''), v: p.visitante.replace(/<[^>]+>/g, ''), gl: p.gl, gv: p.gv, goles_l: p.goles_l || [], goles_v: p.goles_v || [] }));
         const promoSegFem = [BD_PROMOCION_2026_FEM.ida, BD_PROMOCION_2026_FEM.vuelta]
             .filter(p => p && p.gl !== null)
             .map(p => {
                 const l = p.local.replace(/<[^>]+>/g, ''), v = p.visitante.replace(/<[^>]+>/g, '');
                 return { l, v, gl: p.gl, gv: p.gv, goles_l: l === 'Petroquímicos' ? (p.goles_l || []) : [], goles_v: v === 'Petroquímicos' ? (p.goles_v || []) : [] };
             });
-        partidos = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFem, ...promoSegFem];
+        partidos = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFem, ...finalSegFem, ...promoSegFem];
     } else if (cat === 'federala') {
         const playoffsFederala = (BD_FEDERAL_PLAYOFFS.cuartos || [])
             .flatMap(serie => [serie.ida, serie.vuelta])
@@ -23324,13 +23279,16 @@ function generarPerfilJugador(jugador, equipo, origen, totalOverride, catPerfil)
             const playoffsSegFemPerfil = [...(BD_SEGUNDAFEMENINO_PLAYOFFS.cuartos||[]), ...(BD_SEGUNDAFEMENINO_PLAYOFFS.semis||[])]
                 .flatMap(s => [s.ida, s.vuelta]).filter(p => p && p.gl !== null)
                 .map(p => ({ l: p.local.replace(/<[^>]+>/g, ''), v: p.visitante.replace(/<[^>]+>/g, ''), gl: p.gl, gv: p.gv, goles_l: p.goles_l||[], goles_v: p.goles_v||[], dia: 'Playoffs' }));
+            const finalSegFemPerfil = [(BD_SEGUNDAFEMENINO_PLAYOFFS.final || {}).ida, (BD_SEGUNDAFEMENINO_PLAYOFFS.final || {}).vuelta]
+                .filter(p => p && p.gl !== null)
+                .map(p => ({ l: p.local.replace(/<[^>]+>/g, ''), v: p.visitante.replace(/<[^>]+>/g, ''), gl: p.gl, gv: p.gv, goles_l: p.goles_l||[], goles_v: p.goles_v||[], dia: 'Final' }));
             const promoSegFemPerfil = [BD_PROMOCION_2026_FEM.ida, BD_PROMOCION_2026_FEM.vuelta]
                 .filter(p => p && p.gl !== null)
                 .map(p => {
                     const l = p.local.replace(/<[^>]+>/g, ''), v = p.visitante.replace(/<[^>]+>/g, '');
                     return { l, v, gl: p.gl, gv: p.gv, goles_l: l === 'Petroquímicos' ? (p.goles_l || []) : [], goles_v: v === 'Petroquímicos' ? (p.goles_v || []) : [], clL: p.clL, clV: p.clV, dia: 'Promoción' };
                 });
-            const todosPartidosSegFem = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFemPerfil, ...promoSegFemPerfil];
+            const todosPartidosSegFem = [...BD_FIXTURES.segundafemenino.torneo2026.flatMap(f => f.partidos), ...playoffsSegFemPerfil, ...finalSegFemPerfil, ...promoSegFemPerfil];
             fixtures = [{ partidos: todosPartidosSegFem }];
         }
         else if (cat === 'federala') {
@@ -26183,7 +26141,7 @@ const BD_SEGUNDAFEMENINO_PLAYOFFS = {
         },
     ],
     final: {
-        vuelta: { local: "<b>Liniers</b>", clL: "liniers", visitante: "Petroquímicos", clV: "petroquimicos", gl: 2, gv: 2, pen_l:5, pen_v:3, goles_l: [], goles_v: [] }
+        vuelta: { local: "<b>Liniers</b>", clL: "liniers", visitante: "Petroquímicos", clV: "petroquimicos", gl: 2, gv: 2, pen_l:2, pen_v:0, goles_l: ["Paulina Acevedo","Paulina Acevedo"], goles_v: ["Renata Segovia","Camila Raúl"] }
         },
 };
 
