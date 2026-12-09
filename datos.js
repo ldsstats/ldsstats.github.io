@@ -1978,7 +1978,12 @@ function generarHome() {
 
      { id: "2026-12-08", label: "MAR 08/12", torneos: [
             { nombre: "SENIOR - CLAUSURA - FINAL", cat: "seniorclausura", torLink: "seniorclausura", noAutoResult: true, partidos: [
-            {l:"Libertad", v:"Pacífico (C)", hora:"18:00", gl:null, gv:null, claseL:"libertad", claseV:"pacificoc",nota:"en cancha de San Francisco"},
+            {l:"Libertad", v:"Pacífico (C)", hora:"18:00", gl:2, gv:2, pen_l:3, pen_v:4, claseL:"libertad", claseV:"pacificoc",nota:"en cancha de San Francisco"},
+            ]},
+       ]},
+     { id: "2026-12-11", label: "VIE 11/12", torneos: [
+            { nombre: "PROOCIÓN - PARTIDO DEFINITIVO", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
+            {l:"Comercial", v:"Sporting", hora:"18:30", gl:null, gv:null, claseL:"comercial", claseV:"sporting",nota:"El ganador jugará la Primera División A la temporada 2027 y el perdedor estará en el Promocional"},
             ]},
        ]},
     ];
@@ -16975,12 +16980,15 @@ const BD_H2H = {
         { fecha: "Fecha 12 - Torneo 2026 - 14 jun", torneo: "segundafemenino", l: "Olimpo", v: "Sansinena", gl: 0, gv: 0, goles_l: [], goles_v: []},
         { fecha: "Fecha 6 - Apertura 2026 - 19 abr 2026", torneo: "promocional", l: "Sansinena", v: "Olimpo", gl: 0, gv: 1, goles_l: [], goles_v: ["Marcos Acosta"] },
         { fecha: "Fecha 6 - Apertura 2026", torneo: "reserva_promocional", l: "Sansinena", v: "Olimpo", gl: 2, gv: 5 },
+        { fecha: "Fecha 6 - Clausura 2026", torneo: "reserva_promocional", l: "Sansinena", v: "Olimpo", gl: 2, gv: 0 },
         { fecha: "Fecha 13 - Apertura 2026 - 21 jun 2026", torneo: "promocional", l: "Olimpo", v: "Sansinena", gl: 2, gv: 3, goles_l: ["William Vidal","Felipe Santamarina"], goles_v: ["Manuel Stortini (2)","Santiago González"] },
         { fecha: "Fecha 13 - Apertura 2026", torneo: "reserva_promocional", l: "Olimpo", v: "Sansinena", gl: 1, gv: 0 },
         { fecha: "Fecha 21 - Torneo 2026 - 23 ago", torneo: "segundafemenino", l: "Olimpo", v: "Sansinena", gl: 1, gv: 1, goles_l: ["Iara Vasileff"], goles_v: ["Daniela Abello"]},
         { fecha: "Fecha 6 - Clausura 2026 - 06 sep 2026", torneo: "promocional", l: "Sansinena", v: "Olimpo", gl: 0, gv: 5, goles_l: [], goles_v: ["Joaquín Vidal (3)","Galo Fogel","Felipe Santamarina"] },
         { fecha: "Fecha 13 - Clausura 2026 - 24 oct", torneo: "promocional", l: "Olimpo", v: "Sansinena", gl: 2, gv: 0, goles_l: ["Nahuel Colmenares","Gastón Vega"], goles_v: [] },
         { fecha: "Fecha 13 - Clausura 2026", torneo: "reserva_promocional", l: "Olimpo", v: "Sansinena", gl: 2, gv: 1 },
+        { fecha: "Final - Clausura 2026", torneo: "reserva_promocional", l: "Olimpo", v: "Sansinena", gl: 1, gv: 2 },
+        { fecha: "Final Anual", torneo: "reserva_promocional", l: "Olimpo", v: "Sansinena", gl: 2, gv: 2, pen_l:4, pen_v:2 },
     ],
     "Estrella de Oro|Rosario PB": [
         { fecha: "Fecha 3 - Torneo 2026 - 05 abr", torneo: "segundafemenino", l: "Rosario PB", v: "Estrella de Oro", gl: 3, gv: 3, goles_l: ["Juliana Ruiz (2)","Bárbara Aguirre"], goles_v: ["Mariana González (2)","Constanza Franco"]},
@@ -17162,6 +17170,7 @@ const BD_H2H = {
         { fecha: "Apertura 2026 - Fecha 4", torneo: "senior", l: "Libertad", v: "Pacífico (C)", gl: 5, gv: 1, goles_l: ["Luis Kihn (2)","Mariano Moreno","Gustavo Peña","César Pascal"], goles_v: ["Nicolás Arroyo"] },
         { fecha: "Apertura 2026 - Octavos de Final", torneo: "senior", l: "Pacífico (C)", v: "Libertad", gl: 2, gv: 2, goles_l: ["Leandro Duelle","Esteban Angelini"], goles_v: ["Matías Vázquez","Pablo Cerra"] },
         { fecha: "Clausura 2026 - Fecha 4", torneo: "senior", l: "Libertad", v: "Pacífico (C)", gl: 3, gv: 0, goles_l: ["Mariano Orsi (3)","Armani"], goles_v: [] },
+        { fecha: "Clausura 2026 - Final", torneo: "senior", l: "Libertad", v: "Pacífico (C)", gl: 2, gv: 2, pen_l:3, pen_v:4, goles_l: ["Matías Vázquez","Cristian Pedraza"], goles_v: ["Lucas Arias","Leandro Duelle"] },
     ],
     "Comercial|San Francisco": [
         { fecha: "Apertura 2026 - Fecha 4", torneo: "senior", l: "San Francisco", v: "Comercial", gl: 1, gv: 2, goles_l: ["Marcos Ramos"], goles_v: ["Sebastián Racchi (2)"] },
@@ -19984,20 +19993,21 @@ const BD_GOLEADORES_SENIOR_CLAUSURA = [
     { nombre: "Maximiliano Delaudo", equipo: "Pacífico BB", goles: 6 },
     { nombre: "Emiliano Jofré", equipo: "Sansinena", goles: 6 },
     { nombre: "Juan Pablo Hipperdinger", equipo: "Huracán", goles: 6 },
+    { nombre: "Cristian Pedraza", equipo: "Libertad", goles: 5 },
+    { nombre: "Leandro Duelle", equipo: "Pacífico (C)", goles: 5 },
     { nombre: "Guillermo Pascual", equipo: "Pacífico BB", goles: 4 },
-    { nombre: "Leandro Duelle", equipo: "Pacífico (C)", goles: 4 },
-    { nombre: "Cristian Pedraza", equipo: "Libertad", goles: 4 },
+    { nombre: "Matías Vázquez", equipo: "Libertad", goles: 4 },
     { nombre: "Fernando Lucas", equipo: "Bella Vista", goles: 4 },
     { nombre: "Leandro Piérez", equipo: "Comercial", goles: 3 },
     { nombre: "Juan Manuel Diez", equipo: "Huracán", goles: 3 },
     { nombre: "Cristian Lucero", equipo: "Huracán", goles: 3 },
     { nombre: "Pablo Cerra", equipo: "Libertad", goles: 3 },
     { nombre: "Darío Dieser", equipo: "Libertad", goles: 3 },
-    { nombre: "Matías Vázquez", equipo: "Libertad", goles: 3 },
     { nombre: "César Pascal", equipo: "Libertad", goles: 3 },
     { nombre: "Mariano Moreno", equipo: "Libertad", goles: 3 },
     { nombre: "Cristian Negrín", equipo: "Pacífico (C)", goles: 3 },
     { nombre: "Esteban Angelini", equipo: "Pacífico (C)", goles: 3 },
+    { nombre: "Lucas Arias", equipo: "Pacífico (C)", goles: 3 },
     { nombre: "Paolo Quiroga", equipo: "Sporting", goles: 3 },
     { nombre: "Pablo Moggia", equipo: "Sansinena", goles: 3 },
     { nombre: "Sebastián Weidele", equipo: "Sansinena", goles: 3 },
@@ -20014,7 +20024,6 @@ const BD_GOLEADORES_SENIOR_CLAUSURA = [
     { nombre: "Gustavo Fernández", equipo: "Pacífico BB", goles: 2 },
     { nombre: "Ramón López", equipo: "Pacífico BB", goles: 2 },
     { nombre: "Claudio Ibáñez", equipo: "Pacífico BB", goles: 2 },
-    { nombre: "Lucas Arias", equipo: "Pacífico (C)", goles: 2 },
     { nombre: "Ignacio Salas", equipo: "Pacífico (C)", goles: 2 },
     { nombre: "Víctor Loyarte", equipo: "Tiro Federal", goles: 2 },
     { nombre: "Víctor Martínez", equipo: "San Francisco", goles: 2 },
@@ -26658,11 +26667,15 @@ const BD_SENIOR_CLAUSURA_PLAYOFFS = {
         { local: "Libertad", clL: "libertad", visitante: "San Francisco", clV: "sanfrancisco", gl: 4, gv: 1, goles_l: ["Mariano Moreno","César Pascal","Cristian Pedraza","Matías Vázquez"], goles_v: ["Juan Ignacio Nielsen"] },
         { local: "Pacífico (C)", clL: "pacificoc", visitante: "Huracán", clV: "huracan", gl: 3, gv: 2, goles_l: ["Esteban Angelini","Leandro Duelle","Ignacio Salas","Diego Romanelli (e/c)"], goles_v: ["Iván López"] }
     ],
-    final: { local: "Libertad", clL: "libertad", visitante: "Pacífico (C)", clV: "pacificoc", gl: null, gv: null, goles_l: [], goles_v: [] }
+    final: { local: "Libertad", clL: "libertad", visitante: "Pacífico (C)", clV: "pacificoc", gl: 2, gv: 2, pen_l:3, pen_v:4, goles_l: ["Cristian Pedraza","Matías Vázquez"], goles_v: ["Lucas Arias","Leandro Duelle"] }
 };
 
 function generarSeniorPlayoffsClausura() {
     let html = `<div class="header-t">SENIOR — PLAYOFFS CLAUSURA 2026</div>`;
+    html += `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+        <img src="PacíficoCabildo.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+        <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 PACÍFICO (C) — GANADOR DEL CLAUSURA Y CAMPEÓN DE LA TEMPORADA 2026</span>
+    </div>`;
 
     html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">OCTAVOS DE FINAL</div><table>`;
     BD_SENIOR_CLAUSURA_PLAYOFFS.octavos.forEach(p => { html += _renderPartidoPlayoff(p); });
@@ -26936,7 +26949,7 @@ function generarPromocion2026Fem() {
 
 /* ═══ RESERVA PROMOCIONAL — FINAL ANUAL ═══ */
 
-const BD_RESERVA_PROMOCIONAL_FINAL_ANUAL = { local: "Sansinena", clL: "sansinena", visitante: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] };
+const BD_RESERVA_PROMOCIONAL_FINAL_ANUAL = { local: "Sansinena", clL: "sansinena", visitante: "Olimpo", clV: "olimpo", gl: 2, gv: 2, pen_l:4, pen_v:2, goles_l: [], goles_v: [] };
 
 function generarReservaPromocionalFinalAnual() {
     let html = `<div class="header-t">RESERVA PROMOCIONAL — FINAL ANUAL</div>`;
