@@ -184,6 +184,19 @@ tr[onclick]:hover td { background-color: #e8f5e9 !important; }
 .somra { background: linear-gradient(90deg, white 50%, green 50%); }
 .gimnasiamza { background: linear-gradient(90deg, #000 20%, #fff 20%, #fff 40%, #000 40%, #000 60%, #fff 60%, #fff 80%, #000 80%); }
 .ferrocomodoro { background: linear-gradient(90deg, #34377A 20%, #fff 20%, #fff 40%, #34377A 40%, #34377A 60%, #fff 60%, #fff 80%, #34377A 80%); }
+.racingclub { background: linear-gradient(90deg, #0297D5 20%, #fff 20%, #fff 40%, #0297D5 40%, #0297D5 60%, #fff 60%, #fff 80%, #0297D5 80%); }
+.belgranocba { background-color: skyblue; display:inline-flex; align-items:center; justify-content:center; }
+.belgranocba::after { content: "B"; font-size: 9px; font-weight: bold; color: white; }
+.fortinclub { background: linear-gradient(90deg, #19651B 33%, #F9E200 33%, #F9E200 66%, #19651B 66%); }
+.ascasubi { background: linear-gradient(90deg, #1D98D3 20%, #fff 20%, #fff 40%, #1D98D3 40%, #1D98D3 60%, #fff 60%, #fff 80%, #1D98D3 80%); }
+.indepteriocolorado { background: linear-gradient(135deg, #F72D0F 30%, #3D0486 30%, #3D0486 70%, #F72D0F 70%); }
+.atlriocolorado { background-color: green; color: white; font-size: 9px; font-weight: bold; display: inline-flex !important; align-items: center; justify-content: center; }
+.atlriocolorado::before { content: "RC"; }
+.monumentalargentino { position: relative; background: linear-gradient(to right, #fd3b3b 0%, #fd3b3b 20%, #263b56 20%, #263b56 40%, #fd3b3b 40%, #fd3b3b 60%, #263b56 60%, #263b56 80%, #fd3b3b 80%, #fd3b3b 100%); } .monumentalargentino::before { content: ""; position: absolute; inset: 0; background: #ffffff; clip-path: polygon(0 53.5%, 100% 23.5%, 100% 47%, 0 76.5%); }
+.defbuenaparada { background: linear-gradient(90deg, #FE0000 20%, #fff 20%, #fff 40%, #FE0000 40%, #FE0000 60%, #fff 60%, #fff 80%, #FE0000 80%); }
+.barriounion { background: linear-gradient(45deg, #FE0000 30%, white 30%, white 70%, #003399 70%); }
+.yabrudense { background-color: #FFFFFF; display:inline-flex; align-items:center; justify-content:center; }
+.yabrudense::after { content: "🦅"; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); font-size: 9px; }
 
 
 /* MENÚ DESPLEGABLE */
@@ -620,4 +633,10 @@ function generarFutsalAscensoPampeana() {
         html += `</table>`;
     });
     return html;
+}
+
+.bloque .bloque-links a {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
 }

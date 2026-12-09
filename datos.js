@@ -25362,15 +25362,16 @@ function generarCampeonesHistoricos() {
 }
 
 /* ══════════════════════════════════════════════════════════
-   LOS CAMPEONES DESDE 2026
+   LOS CAMPEONES/ASCENSOS/DESCENSOS DESDE 2026
    ══════════════════════════════════════════════════════════ */
 const BD_CAMPEONES_2026 = {
     oficial:            [
     { anio: "2026", equipo: "Huracán", clase: "huracan", detalle: "Ganador del Clausura 2026 al vencer a Bella Vista por 3-2 el 02/12/2026 en la final extra y campeón anual", destacado: true },
+    { anio: "2026", equipo: "La Armonía", clase: "laarmonia", detalle: "Descenso al Promocional 2027 tras caer en el desempate ante Sporting el 15/11/2026", destacado: "rojo" },
     { anio: "2026", equipo: "Huracán", clase: "huracan", detalle: "Ganador del Apertura 2026 al vencer a Liniers por 2-0 el 26/7/2026 en la final extra jugada en cancha de Tiro Federal" }
 ],
     promocional:        [
-    { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Campeón 2026 al vencer a Comercial en la final anual por 5-1 el 28/11/2026", destacado: true },
+    { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Campeón 2026 y ascendido al Oficial 2027 al vencer a Comercial en la final anual por 5-1 el 28/11/2026", destacado: true },
     { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Ganador del Clausura 2026 al vencer a Tiro Federal por 2-0 en su cancha el 21/11/2026" },
     { anio: "2026", equipo: "Comercial", clase: "comercial", detalle: "Ganador del Apertura 2026 al vencer a Tiro Federal por penales (3-0) tras igualar 0-0 en los 90' el 11/7/2026" },
 ],
@@ -25380,16 +25381,18 @@ const BD_CAMPEONES_2026 = {
     { anio: "2026", equipo: "Sporting", clase: "sporting", detalle: "Ganador del Apertura 2026 al vencer a Villa Mitre por 2-1 el 19/7/2026" },
 ],
     reservapromocional: [
+    { anio: "2026", equipo: "Sansinena", clase: "sansinena", detalle: "Campeón de la Temporada 2026 al vencer Olimpo por penales tras un 2-2 el 05/12/2026", destacado: true },
     { anio: "2026", equipo: "Sansinena", clase: "sansinena", detalle: "Ganador del Clausura 2026 al vencer a Olimpo por 2-1 el 29/11/2026" },
     { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Ganador del Apertura 2026 al vencer a Rosario PB por 2-0 el 18/7/2026" }
 ],
     femenino:           [
     { anio: "2026", equipo: "Municipales", clase: "municipales", detalle: "Campeón 2026 al vencer a Villa Mitre por 3-1 el 29/11/2026", destacado: true },
+    { anio: "2026", equipo: "Libertad", clase: "libertad", detalle: "Descendió a la 2°Femenino", destacado: "rojo" },
     { anio: "2026", equipo: "Villa Mitre", clase: "villamitre", detalle: "Ganador del Clausura 2026 al vencer a Municipales por penales el 22/11/2026" },
     { anio: "2026", equipo: "Municipales", clase: "municipales", detalle: "Ganador del Apertura 2026 al vencer a Villa Mitre por 3-2 el 19/7/2026" }
 ],
     segundafemenino:    [
-    { anio: "2026", equipo: "Liniers", clase: "liniers", detalle: "Campeón de la temporada 2026 tras vencer a Petroquímicos por penales (5-3) tras igualar 2-2 en los 120' el 21/11/2026", destacado: true }
+    { anio: "2026", equipo: "Liniers", clase: "liniers", detalle: "Campeón de la temporada 2026 y ascendido a 1°Femenino tras vencer a Petroquímicos por penales (5-3) tras igualar 2-2 en los 120' el 21/11/2026", destacado: true }
 ],
     reservafemenino:    [
     { anio: "2026", equipo: "Tiro Federal", clase: "tirofederal", detalle: "Campeón 2026 al vencer a Municipales por 2-0 29/11/2026", destacado: true },
@@ -25412,21 +25415,44 @@ const BD_CAMPEONES_2026 = {
     { anio: "2026", equipo: "Los 3 Chiflados", clase: "los3chiflados", detalle: "Ganador del Apertura 2026 al vencer a Petroquímicos por 4-1 el 10/7/2026" },
 ],
     juveniles:          [
+    { anio: "2026", equipo: "San Francisco", clase: "sanfrancisco", detalle: "Juveniles/Menores Descendido a la Zona B 2027", destacado: "rojo" },
+    { anio: "2026", equipo: "Sporting", clase: "sporting", detalle: "Juveniles/Menores Descendido a la Zona B 2027", destacado: "rojo" },
+    { anio: "2026", equipo: "Bella Vista B", clase: "bellavistab", detalle: "Juveniles/Menores Ascendido a la Zona A 2027", destacado: "verde" },
+    { anio: "2026", equipo: "Olimpo B", clase: "olimpob", detalle: "Juveniles/Menores Ascendido a la Zona A 2027", destacado: "verde" },
+    { anio: "2026", equipo: "Comercial", clase: "comercial", detalle: "Campeón de la 6ta en la Zona B", destacado: true },
+    { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Campeón de la 6ta en la Zona A", destacado: true },
+    { anio: "2026", equipo: "Olimpo B", clase: "olimpob", detalle: "Campeón de la 5ta en la Zona B", destacado: true },
+    { anio: "2026", equipo: "Villa Mitre", clase: "villamitre", detalle: "Campeón de la 5ta en la Zona A", destacado: true },
+    { anio: "2026", equipo: "Libertad", clase: "libertad", detalle: "Campeón de la 4ta en la Zona B", destacado: true },
+    { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Campeón de la 4ta en la Zona A", destacado: true },
 ],
     menores:            [
-    { anio: "2026", equipo: "Bella Vista B", clase: "bellavistab", detalle: "Ascendió a la Zona A" },
-    { anio: "2026", equipo: "Olimpo B", clase: "olimpob", detalle: "Ascendió a la Zona A" },
-    { anio: "2026", equipo: "La Armonía B", clase: "laarmonia", detalle: "Ganador del Apertura 2026 en 7ma" },
-    { anio: "2026", equipo: "Libertad", clase: "libertad", detalle: "Ganador del Apertura 2026 en 8va" },
-    { anio: "2026", equipo: "Liniers", clase: "liniers", detalle: "Ganador del Apertura 2026 en 9na" },
+    { anio: "2026", equipo: "San Francisco", clase: "sanfrancisco", detalle: "Juveniles/Menores Descendido a la Zona B 2027", destacado: "rojo" },
+    { anio: "2026", equipo: "Sporting", clase: "sporting", detalle: "Juveniles/Menores Descendido a la Zona B 2027", destacado: "rojo" },
+    { anio: "2026", equipo: "Bella Vista B", clase: "bellavistab", detalle: "Juveniles/Menores Ascendido a la Zona A 2027", destacado: "verde" },
+    { anio: "2026", equipo: "Olimpo B", clase: "olimpob", detalle: "Juveniles/Menores Ascendido a la Zona A 2027", destacado: "verde" },
+    { anio: "2026", equipo: "Villa Mitre B", clase: "villamitreb", detalle: "Campeón de la 9na en la Zona C", destacado: true },
+    { anio: "2026", equipo: "Juventud Unida", clase: "juventudunida", detalle: "Campeón de la 9na en la Zona B", destacado: true },
+    { anio: "2026", equipo: "Liniers", clase: "liniers", detalle: "Campeón de la 9na en la Zona A", destacado: true },
+    { anio: "2026", equipo: "Libertad B", clase: "libertadb", detalle: "Campeón de la 8va en la Zona C", destacado: true },
+    { anio: "2026", equipo: "Libertad", clase: "libertad", detalle: "Campeón de la 8va en la Zona B", destacado: true },
+    { anio: "2026", equipo: "Olimpo", clase: "olimpo", detalle: "Campeón de la 8va en la Zona A", destacado: true },
+    { anio: "2026", equipo: "La Armonía B", clase: "laarmoniab", detalle: "Campeón de la 7ma en la Zona C", destacado: true },
+    { anio: "2026", equipo: "Bella Vista B", clase: "bellavistab", detalle: "Campeón de la 7ma en la Zona B", destacado: true },
+    { anio: "2026", equipo: "Tiro Federal", clase: "tirofederal", detalle: "Campeón de la 7ma en la Zona A", destacado: true },
 ],
     infantiles:         [
-    { anio: "2026", equipo: "Bella Vista B", clase: "bellavista", detalle: "Campeón de la Zona B de Infantiles 2026" }
+    { anio: "2026", equipo: "Villa Mitre B", clase: "villamitreb", detalle: "Campeón de la Zona C de Infantiles 2026", destacado: true },
+    { anio: "2026", equipo: "Bella Vista B", clase: "bellavista", detalle: "Campeón de la Zona B de Infantiles 2026", destacado: true },
+    { anio: "2026", equipo: "Bella Vista", clase: "bellavista", detalle: "Campeón de la Zona A de Infantiles 2026", destacado: true }
 ],
     senior:             [
+    { anio: "2026", equipo: "Pacífico (C)", clase: "pacificoc", detalle: "Ganador del Clausura y campeón del 2026 al vencer a Libertad por penales tras un 2-2 el 8/12/2026", destacado: true },
     { anio: "2026", equipo: "Pacífico (C)", clase: "pacificoc", detalle: "Ganador del Apertura 2026 al vencer a Sporting por 2-1 el 22/7/2026" }
 ],
-    otros:              []
+    otros:              [
+    { anio: "2026", equipo: "Huracán", clase: "huracan", detalle: "Ganador de la región Bonaerense Pampeana Sur tras vencer a Racing de Olavarría en el global el 22/11/2026" }
+]
 };
 
 /* Formato de cada entrada:
@@ -25452,7 +25478,7 @@ function generarCampeones2026() {
         { key: "otros",              label: "Otros" }
     ];
 
-    let html = `<div class="header-t">🏆 LOS CAMPEONES DESDE 2026</div>`;
+    let html = `<div class="header-t">🏆 LOS CAMPEONES/ASCENSOS/DESCENSOS DESDE 2026</div>`;
 
     secciones.forEach(s => {
         const datos = (BD_CAMPEONES_2026[s.key] || []).slice().reverse();
@@ -25470,7 +25496,9 @@ function generarCampeones2026() {
             html += `<div style="padding:10px 12px;font-size:11px;color:#bbb;font-style:italic;text-align:center;">Sin campeones registrados aún</div>`;
         } else {
             datos.forEach(item => {
-                html += `<div style="display:flex;align-items:center;gap:8px;padding:8px 14px;border-top:1px solid #f0f0f0;background:${item.destacado ? '#fff3b0' : '#fff'};">
+                const fondosDestacado = { true: '#fff3b0', amarillo: '#fff3b0', verde: '#d4f5d4', rojo: '#ffd6d6' };
+                const fondo = fondosDestacado[item.destacado] || '#fff';
+                html += `<div style="display:flex;align-items:center;gap:8px;padding:8px 14px;border-top:1px solid #f0f0f0;background:${fondo};">
                     <div style="min-width:36px;font-size:11px;font-weight:bold;color:#1a4a2e;">${item.anio}</div>
                     <div class="escudo ${item.clase}" style="display:inline-block;vertical-align:middle;flex-shrink:0;"></div>
                     <div>
@@ -27152,4 +27180,281 @@ function navegarPerfilGoleadoraPromocion(jugadora, equipo, origen, totalOverride
     }
     document.getElementById('contenido').innerHTML = html;
     document.documentElement.scrollTop = 0;
+}
+
+
+/* ═══ JUV. EN LA ZONA — COPA LAUTARO MARTÍNEZ ═══ */
+
+const BD_COPA_LAUTARO = {
+    c2010: {
+        A: [
+            { fecha: 1, partidos: [
+                { l: "Liniers", clL: "liniers", v: "Sporting", clV: "sporting", gl: 4, gv: 1, goles_l: [], goles_v: [] },
+                { l: "Juventud Unida", clL: "juventudunida", v: "Olimpo C", clV: "olimpoc", gl: 0, gv: 6, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "Liniers", clL: "liniers", v: "Juventud Unida", clV: "juventudunida", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Sporting", clL: "sporting", v: "Olimpo C", clV: "olimpoc", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "Sporting", clL: "sporting", v: "Juventud Unida", clV: "juventudunida", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Liniers", clL: "liniers", v: "Olimpo C", clV: "olimpoc", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ],
+        B: [
+            { fecha: 1, partidos: [
+                { l: "San Francisco", clL: "sanfrancisco", v: "Bella Vista", clV: "bellavista", gl: 1, gv: 0, goles_l: [], goles_v: [] },
+                { l: "Racing de Avellaneda", clL: "racingclub", v: "Tiro Federal", clV: "tirofederal", gl: 6, gv: 0, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "Racing de Avellaneda", clL: "racingclub", v: "San Francisco", clV: "sanfrancisco", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Tiro Federal", clL: "tirofederal", v: "Bella Vista", clV: "bellavista", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "San Francisco", clL: "sanfrancisco", v: "Tiro Federal", clV: "tirofederal", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Racing de Avellaneda", clL: "racingclub", v: "Bella Vista", clV: "bellavista", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ],
+        C: [
+            { fecha: 1, partidos: [
+                { l: "Liniers C", clL: "liniersc", v: "Olimpo B", clV: "olimpob", gl: 3, gv: 1, goles_l: [], goles_v: [] },
+                { l: "Villa Mitre", clL: "villamitre", v: "Tiro Federal B", clV: "tirofederalb", gl: 0, gv: 1, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "Villa Mitre", clL: "villamitre", v: "Olimpo B", clV: "olimpob", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Liniers C", clL: "liniersc", v: "Tiro Federal B", clV: "tirofederalb", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "Olimpo B", clL: "olimpob", v: "Tiro Federal B", clV: "tirofederalb", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Liniers C", clL: "liniersc", v: "Villa Mitre", clV: "villamitre", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ],
+        D: [
+            { fecha: 1, partidos: [
+                { l: "Olimpo", clL: "olimpo", v: "Rosario PB", clV: "rosariopb", gl: 1, gv: 1, goles_l: [], goles_v: [] },
+                { l: "Liniers B", clL: "liniersb", v: "Belgrano de Córdoba", clV: "belgranocba", gl: 0, gv: 2, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "Belgrano de Córdoba", clL: "belgranocba", v: "Rosario PB", clV: "rosariopb", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Liniers B", clL: "liniersb", v: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "Belgrano de Córdoba", clL: "belgranocba", v: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Liniers B", clL: "liniersb", v: "Rosario PB", clV: "rosariopb", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ]
+    },
+    c2012: {
+        A: [
+            { fecha: 1, partidos: [
+                { l: "Liniers", clL: "liniers", v: "Fortín Club de Pedro Luro", clV: "fortinclub", gl: 2, gv: 1, goles_l: [], goles_v: [] },
+                { l: "Liniers D", clL: "liniersd", v: "Sporting", clV: "sporting", gl: 1, gv: 3, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "Liniers D", clL: "liniersd", v: "Fortín Club de Pedro Luro", clV: "fortinclub", gl: 0, gv: 5, goles_l: [], goles_v: [] },
+                { l: "Liniers", clL: "liniers", v: "Sporting", clV: "sporting", gl: 2, gv: 0, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "Liniers", clL: "liniers", v: "Liniers D", clV: "liniersd", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Fortín Club de Pedro Luro", clL: "fortinclub", v: "Sporting", clV: "sporting", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ],
+        B: [
+            { fecha: 1, partidos: [
+                { l: "Tiro Federal", clL: "tirofederal", v: "San Francisco", clV: "sanfrancisco", gl: 1, gv: 0, goles_l: [], goles_v: [] },
+                { l: "Racing de Avellaneda", clL: "racingclub", v: "Social Ascasubi", clV: "ascasubi", gl: 3, gv: 0, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "San Francisco", clL: "sanfrancisco", v: "Social Ascasubi", clV: "ascasubi", gl: 2, gv: 0, goles_l: [], goles_v: [] },
+                { l: "Racing de Avellaneda", clL: "racingclub", v: "Tiro Federal", clV: "tirofederal", gl: 2, gv: 0, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "Social Ascasubi", clL: "ascasubi", v: "Tiro Federal", clV: "tirofederal", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Racing de Avellaneda", clL: "racingclub", v: "San Francisco", clV: "sanfrancisco", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ],
+        C: [
+            { fecha: 1, partidos: [
+                { l: "Liniers B", clL: "liniersb", v: "Villa Mitre", clV: "villamitre", gl: 1, gv: 3, goles_l: [], goles_v: [] },
+                { l: "Olimpo B", clL: "olimpob", v: "Tiro Federal B", clV: "tirofederalb", gl: 2, gv: 1, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "Villa Mitre", clL: "villamitre", v: "Tiro Federal B", clV: "tirofederalb", gl: 4, gv: 1, goles_l: [], goles_v: [] },
+                { l: "Liniers B", clL: "liniersb", v: "Olimpo B", clV: "olimpob", gl: 3, gv: 2, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "Liniers B", clL: "liniersb", v: "Tiro Federal B", clV: "tirofederalb", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Olimpo B", clL: "olimpob", v: "Villa Mitre", clV: "villamitre", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ],
+        D: [
+            { fecha: 1, partidos: [
+                { l: "Liniers C", clL: "liniersc", v: "Belgrano de Córdoba", clV: "belgranocba", gl: 0, gv: 14, goles_l: [], goles_v: [] },
+                { l: "Olimpo", clL: "olimpo", v: "Rosario PB", clV: "rosariopb", gl: 1, gv: 0, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 2, partidos: [
+                { l: "Belgrano de Córdoba", clL: "belgranocba", v: "Rosario PB", clV: "rosariopb", gl: 3, gv: 0, goles_l: [], goles_v: [] },
+                { l: "Liniers C", clL: "liniersc", v: "Olimpo", clV: "olimpo", gl: 1, gv: 2, goles_l: [], goles_v: [] }
+            ]},
+            { fecha: 3, partidos: [
+                { l: "Liniers C", clL: "liniersc", v: "Rosario PB", clV: "rosariopb", gl: null, gv: null, goles_l: [], goles_v: [] },
+                { l: "Belgrano de Córdoba", clL: "belgranocba", v: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] }
+            ]}
+        ]
+    }
+};
+
+
+let catCopaLautaro = 'c2010';
+let zonaCopaLautaro = 'A';
+
+function _tablaPosCopaJuv(zonaFechas) {
+    const posiciones = calcularPosicionesSabalito(zonaFechas);
+    let h = `<table>
+        <thead><tr><th style="width:25px;">#</th><th style="text-align:left;padding-left:8px;">Equipo</th><th class="c-stat">PJ</th><th class="c-stat">PG</th><th class="c-stat">PE</th><th class="c-stat">PP</th><th class="c-stat">GF</th><th class="c-stat">GC</th><th class="c-stat">Dif</th><th class="c-stat">Pts</th></tr></thead><tbody>`;
+    posiciones.forEach((e, i) => {
+        h += `<tr>
+            <td class="c-pos">${i + 1}</td>
+            <td class="c-equipo"><div class="escudo ${e.escudo}" style="display:inline-block;vertical-align:middle;margin-right:4px;"></div>${e.nombre}</td>
+            <td class="c-stat">${e.pj}</td><td class="c-stat">${e.pg}</td><td class="c-stat">${e.pe}</td><td class="c-stat">${e.pp}</td>
+            <td class="c-stat">${e.gf}</td><td class="c-stat">${e.gc}</td><td class="c-stat">${e.gf - e.gc}</td>
+            <td class="c-stat"><b>${e.pts}</b></td>
+        </tr>`;
+    });
+    return h + `</tbody></table>`;
+}
+
+function _fixtureCopaJuv(zonaFechas) {
+    let h = `<div class="header-t" style="background:#1a4a2e;font-size:11px;margin-top:10px;">FIXTURE</div>`;
+    zonaFechas.forEach(f => {
+        h += `<div style="font-size:10px;font-weight:bold;background:#eee;padding:4px 8px;">FECHA ${f.fecha}</div><table>`;
+        f.partidos.forEach(p => {
+            const res = p.gl !== null ? `${p.gl} - ${p.gv}` : 'vs';
+            h += `<tr>
+                <td class="c-loc"><span style="direction:ltr;display:inline-flex;align-items:center;justify-content:flex-end;width:100%;">${p.l} <div class="escudo ${p.clL}" style="display:inline-block;vertical-align:middle;margin-left:4px;"></div></span></td>
+                <td class="c-res">${res}</td>
+                <td class="c-vis"><div class="escudo ${p.clV}" style="display:inline-block;vertical-align:middle;margin-right:4px;"></div> ${p.v}</td>
+            </tr>`;
+            if (p.gl !== null && ((p.goles_l && p.goles_l.length) || (p.goles_v && p.goles_v.length))) {
+                h += `<tr style="background:#f9f9f9;"><td colspan="3" style="font-size:9px;color:#666;padding:2px 8px 6px;font-style:italic;text-align:center;">`;
+                if (p.goles_l && p.goles_l.length) h += `⚽ ${p.l}: ${p.goles_l.join(', ')}`;
+                if (p.goles_l?.length && p.goles_v?.length) h += ` &nbsp;|&nbsp; `;
+                if (p.goles_v && p.goles_v.length) h += `⚽ ${p.v}: ${p.goles_v.join(', ')}`;
+                h += `</td></tr>`;
+            }
+        });
+        h += `</table>`;
+    });
+    return h;
+}
+
+function generarCopaLautaro() {
+    const pill = (activo, grande) => `font-size:${grande ? 10 : 9}px;padding:${grande ? '4px 12px' : '3px 10px'};border:1px solid #1a4a2e;border-radius:${grande ? 12 : 10}px;cursor:pointer;${grande ? 'font-weight:bold;' : ''}background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};`;
+    let html = `<div class="header-t" style="font-size:14px;text-align:center;padding:12px;background:#1a4a2e;color:#fff;">🏆 COPA LAUTARO MARTÍNEZ</div>`;
+    html += `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">
+        <button onclick="catCopaLautaro='c2010';document.getElementById('contenido').innerHTML=generarCopaLautaro()" style="${pill(catCopaLautaro === 'c2010', true)}">Categoría 2010</button>
+        <button onclick="catCopaLautaro='c2012';document.getElementById('contenido').innerHTML=generarCopaLautaro()" style="${pill(catCopaLautaro === 'c2012', true)}">Categoría 2012</button>
+    </div>`;
+    html += `<div style="display:flex;gap:6px;padding:8px 8px 4px;">`;
+    ['A', 'B', 'C', 'D'].forEach(z => {
+        html += `<button onclick="zonaCopaLautaro='${z}';document.getElementById('contenido').innerHTML=generarCopaLautaro()" style="${pill(zonaCopaLautaro === z, false)}">Zona ${z}</button>`;
+    });
+    html += `</div>`;
+    const zona = BD_COPA_LAUTARO[catCopaLautaro][zonaCopaLautaro];
+    html += `<div class="header-t">ZONA ${zonaCopaLautaro} — ${catCopaLautaro === 'c2010' ? 'CATEGORÍA 2010' : 'CATEGORÍA 2012'}</div>`;
+    html += _tablaPosCopaJuv(zona);
+    html += _fixtureCopaJuv(zona);
+    return html;
+}
+
+/* ═══ JUV. EN LA ZONA — PREMUNDIALITO RÍO COLORADO 2015 ═══ */
+
+let vistaPremundialito = 'zona';
+
+const BD_PREMUNDIALITO = {
+    zonaA: [
+        { fecha: 1, partidos: [
+            { l: "Bella Vista", clL: "bellavista", v: "Independiente de Río Colorado", clV: "indepteriocolorado", gl: 1, gv: 0, goles_l: ["Gennaro Batalla"], goles_v: [] },
+            { l: "Atlético Río Colorado", clL: "atlriocolorado", v: "Monumental Argentino de Gral. Conesa", clV: "monumentalargentino", gl: 1, gv: 1, goles_l: [], goles_v: [] }
+        ]},
+        { fecha: 2, partidos: [
+            { l: "Atlético Río Colorado", clL: "atlriocolorado", v: "Bella Vista", clV: "bellavista", gl: 1, gv: 7, goles_l: [], goles_v: ["Gennaro Batalla", "Gennaro Batalla", "Alexia Acevedo", "Alexia Acevedo", "Benjamín Carvajal", "Santiago Martínez", "Bruno Lagos"] },
+            { l: "Independiente de Río Colorado", clL: "indepteriocolorado", v: "Monumental Argentino de Gral. Conesa", clV: "monumentalargentino", gl: 2, gv: 0, goles_l: [], goles_v: [] }
+        ]},
+        { fecha: 3, partidos: [
+            { l: "Bella Vista", clL: "bellavista", v: "Monumental Argentino de Gral. Conesa", clV: "monumentalargentino", gl: 4, gv: 1, goles_l: [], goles_v: [] },
+            { l: "Independiente de Río Colorado", clL: "indepteriocolorado", v: "Atlético Río Colorado", clV: "atlriocolorado", gl: 2, gv: 0, goles_l: [], goles_v: [] }
+        ]}
+    ],
+    cuartos: [
+        { local: "Bella Vista", clL: "bellavista", visitante: "Defensores de Buena Parada", clV: "defbuenaparada", gl: 5, gv: 0, goles_l: [], goles_v: [] },
+        { local: "Independiente de Río Colorado", clL: "indepteriocolorado", visitante: "Barrio Unión de Río Colorado", clV: "barriounion", gl: 4, gv: 0, goles_l: [], goles_v: [] },
+        { local: "Monumental Argentino de Gral. Conesa", clL: "monumentalargentino", visitante: "Social Ascasubi", clV: "ascasubi", gl: 3, gv: 0, goles_l: [], goles_v: [] },
+        { local: "Atlético Río Colorado", clL: "atlriocolorado", visitante: "Asociación Yabrudense", clV: "yabrudense", gl: 0, gv: 4, goles_l: [], goles_v: [] }
+    ],
+    semis: [
+        { local: "Bella Vista", clL: "bellavista", visitante: "Monumental Argentino de Gral. Conesa", clV: "monumentalargentino", gl: 3, gv: 1, goles_l: [], goles_v: [] },
+        { local: "Asociación Yabrudense", clL: "yabrudense", visitante: "Independiente de Río Colorado", clV: "indepteriocolorado", gl: 3, gv: 1, goles_l: [], goles_v: [] }
+    ],
+    tercerPuesto: { local: "Monumental Argentino de Gral. Conesa", clL: "monumentalargentino", visitante: "Independiente de Río Colorado", clV: "indepteriocolorado", gl: 2, gv: 1, goles_l: [], goles_v: [] },
+    final: { local: "Bella Vista", clL: "bellavista", visitante: "Asociación Yabrudense", clV: "yabrudense", gl: 0, gv: 0, pen_l: 4, pen_v: 2, goles_l: [], goles_v: [] }
+};
+
+function generarPremundialito() {
+    const pill = activo => `font-size:9px;padding:3px 10px;border:1px solid #1a4a2e;border-radius:10px;cursor:pointer;background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};`;
+    const sep = `<div style="height:8px;background:#f0f0f0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;"></div>`;
+    let html = `<div style="background:#111;color:#ffd700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:10px;border-bottom:2px solid #ffd700;">
+        <img src="Bella_Vista.png" style="width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;">
+        <span style="font-size:13px;font-weight:bold;letter-spacing:0.5px;">🏆 BELLA VISTA — CAMPEÓN PREMUNDIALITO</span>
+    </div>`;
+    html += `<div class="header-t" style="font-size:14px;text-align:center;padding:12px;background:#1a4a2e;color:#fff;">PREMUNDIALITO - RÍO COLORADO - CATEGORÍA 2015</div>`;
+    html += `<div style="display:flex;gap:6px;padding:8px 8px 4px;">
+        <button onclick="vistaPremundialito='zona';document.getElementById('contenido').innerHTML=generarPremundialito()" style="${pill(vistaPremundialito === 'zona')}">Zona A</button>
+        <button onclick="vistaPremundialito='playoffs';document.getElementById('contenido').innerHTML=generarPremundialito()" style="${pill(vistaPremundialito === 'playoffs')}">Playoffs</button>
+    </div>`;
+    if (vistaPremundialito === 'zona') {
+        html += `<div class="header-t">ZONA A</div>`;
+        html += _tablaPosCopaJuv(BD_PREMUNDIALITO.zonaA);
+        html += _fixtureCopaJuv(BD_PREMUNDIALITO.zonaA);
+    } else {
+        html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">CUARTOS DE FINAL</div><table>`;
+        BD_PREMUNDIALITO.cuartos.forEach(p => { html += _renderPartidoPlayoff(p); });
+        html += `</table>` + sep;
+        html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">SEMIFINALES</div><table>`;
+        BD_PREMUNDIALITO.semis.forEach(p => { html += _renderPartidoPlayoff(p); });
+        html += `</table>` + sep;
+        html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">TERCER PUESTO</div><table>`;
+        html += _renderPartidoPlayoff(BD_PREMUNDIALITO.tercerPuesto);
+        html += `</table>` + sep;
+        html += `<div class="header-t" style="font-size:11px;background:#7b1a1a;">🏆 FINAL</div><table>`;
+        html += _renderPartidoPlayoff(BD_PREMUNDIALITO.final);
+        html += `</table>`;
+    }
+    return html;
+}
+
+/* ═══ JUV. EN LA ZONA — SUR CUP INTERNACIONAL ═══ */
+
+const BD_SURCUP_EQUIPOS = [
+    { nombre: "Bella Vista", cl: "bellavista" },
+    { nombre: "Liniers", cl: "liniers" },
+    { nombre: "Villa Mitre", cl: "villamitre" },
+    { nombre: "Rosario PB", cl: "rosariopb" },
+    { nombre: "La Armonía", cl: "laarmonia" },
+    { nombre: "Juventud Unida", cl: "juventudunida" }
+];
+
+function generarSurCup() {
+    let html = `<div class="header-t" style="font-size:14px;text-align:center;padding:12px;background:#1a4a2e;color:#fff;">🏆 SUR CUP INTERNACIONAL</div>`;
+    html += `<div class="msg-prox">PRÓXIMAMENTE</div>`;
+    html += `<div class="header-t" style="font-size:11px;background:#333;">EQUIPOS PARTICIPANTES</div>`;
+    html += `<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:14px 10px;">`;
+    BD_SURCUP_EQUIPOS.forEach(e => {
+        html += `<div style="width:30%;min-width:90px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px;border:1px solid #eee;border-radius:8px;background:#fafafa;">
+            <div class="escudo ${e.cl}"></div>
+            <div style="font-size:11px;font-weight:bold;text-align:center;">${e.nombre}</div>
+        </div>`;
+    });
+    html += `</div>`;
+    return html;
 }
