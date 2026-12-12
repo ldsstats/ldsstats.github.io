@@ -1988,24 +1988,24 @@ function generarHome() {
        ]},
      { id: "2026-12-12", label: "SÁB 12/12", torneos: [
             { nombre: "COPA LAUTARO MARTÍNEZ - FINALES - CATEGORÍA 2012", cat: "copalautaro", torLink: "copalautaro", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Olimpo", hora:"08:00", gl:null, gv:null, claseL:"liniers", claseV:"olimpo",nota:"3° Puesto - Copa Oro"},
-            {l:"Fortín Club", v:"Villa Mitre", hora:"08:00", gl:null, gv:null, claseL:"fortinclub", claseV:"villamitre",nota:"Final - Copa Plata"},
-            {l:"Sporting", v:"Liniers C", hora:"08:00", gl:null, gv:null, claseL:"sporting", claseV:"liniersc",nota:"Final - Copa Estímulo"},
-            {l:"Liniers D", v:"Tiro Federal B", hora:"08:00", gl:null, gv:null, claseL:"liniersd", claseV:"tirofederal",nota:"3° Puesto - Copa Estímulo"},
-            {l:"Racing Club", v:"Belgrano", hora:"09:30", gl:null, gv:null, claseL:"racingclub", claseV:"belgranocba",nota:"Final - Copa Oro"},
-            {l:"Tiro Federal", v:"Liniers B", hora:"09:30", gl:null, gv:null, claseL:"tirofederal", claseV:"liniersb",nota:"3° Puesto - Copa Plata"},
-            {l:"Ascasubi", v:"Olimpo B", hora:"11:00", gl:null, gv:null, claseL:"ascasubi", claseV:"olimpob",nota:"Final - Copa Bronce"},
-            {l:"San Francisco", v:"Rosario PB", hora:"11:00", gl:null, gv:null, claseL:"sanfrancisco", claseV:"rosariopb",nota:"3° Puesto - Copa Bronce"},
+            {l:"Liniers", v:"Olimpo", hora:"08:00", gl:2, gv:2, pen_l:3, pen_v:5, claseL:"liniers", claseV:"olimpo",nota:"3° Puesto - Copa Oro"},
+            {l:"Fortín Club", v:"Villa Mitre", hora:"08:00", gl:0, gv:1, claseL:"fortinclub", claseV:"villamitre",nota:"Final - Copa Plata"},
+            {l:"Sporting", v:"Liniers C", hora:"08:00", gl:5, gv:1, claseL:"sporting", claseV:"liniersc",nota:"Final - Copa Estímulo"},
+            {l:"Liniers D", v:"Tiro Federal B", hora:"08:00", gl:0, gv:2, claseL:"liniersd", claseV:"tirofederal",nota:"3° Puesto - Copa Estímulo"},
+            {l:"Racing Club", v:"Belgrano", hora:"09:30", gl:2, gv:2, pen_l:3, pen_v:2, claseL:"racingclub", claseV:"belgranocba",nota:"Final - Copa Oro"},
+            {l:"Tiro Federal", v:"Liniers B", hora:"09:30", gl:2, gv:2, pen_l:4, pen_v:2, claseL:"tirofederal", claseV:"liniersb",nota:"3° Puesto - Copa Plata"},
+            {l:"Ascasubi", v:"Olimpo B", hora:"11:00", gl:1, gv:1, pen_l:4, pen_v:3, claseL:"ascasubi", claseV:"olimpob",nota:"Final - Copa Bronce"},
+            {l:"San Francisco", v:"Rosario PB", hora:"11:00", gl:2, gv:2, pen_l:5, pen_v:3, claseL:"sanfrancisco", claseV:"rosariopb",nota:"3° Puesto - Copa Bronce"},
             ]},
             { nombre: "COPA LAUTARO MARTÍNEZ - FINALES - CATEGORÍA 2010", cat: "copalautaro", torLink: "copalautaro", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Villa Mitre", hora:"08:00", gl:null, gv:null, claseL:"liniers", claseV:"villamitre",nota:"3° Puesto - Copa Oro"},
-            {l:"Olimpo C", v:"Olimpo", hora:"09:30", gl:null, gv:null, claseL:"olimpoc", claseV:"olimpo",nota:"3° Puesto - Copa Plata"},
-            {l:"Juventud Unida", v:"Olimpo B", hora:"09:30", gl:null, gv:null, claseL:"juventudunida", claseV:"olimpob",nota:"Final - Copa Estímulo"},
-            {l:"Sporting", v:"Liniers C", hora:"09:30", gl:null, gv:null, claseL:"sporting", claseV:"liniersc",nota:"3° Puesto- Copa Estímulo"},
-            {l:"Racing Club", v:"Tiro Federal B", hora:"11:00", gl:null, gv:null, claseL:"racingclub", claseV:"tirofederalb",nota:"Final - Copa Oro"},
-            {l:"Bella Vista", v:"Rosario PB", hora:"11:00", gl:null, gv:null, claseL:"bellavista", claseV:"rosariopb",nota:"Final - Copa Bronce"},
-            {l:"Tiro Federal", v:"Liniers B", hora:"11:00", gl:null, gv:null, claseL:"tirofederal", claseV:"liniersb",nota:"3° Puesto - Copa Bronce"},
-            {l:"San Francisco", v:"Belgrano", hora:"12:30", gl:null, gv:null, claseL:"sanfrancisco", claseV:"belgranocba",nota:"Final - Copa Plata"},
+            {l:"Liniers", v:"Villa Mitre", hora:"08:00", gl:0, gv:0, pen_l:0, pen_v:2, claseL:"liniers", claseV:"villamitre",nota:"3° Puesto - Copa Oro"},
+            {l:"Olimpo C", v:"Olimpo", hora:"09:30", gl:4, gv:2, claseL:"olimpoc", claseV:"olimpo",nota:"3° Puesto - Copa Plata"},
+            {l:"Juventud Unida", v:"Olimpo B", hora:"09:30", gl:1, gv:4, claseL:"juventudunida", claseV:"olimpob",nota:"Final - Copa Estímulo"},
+            {l:"Sporting", v:"Liniers C", hora:"09:30", gl:0, gv:2, claseL:"sporting", claseV:"liniersc",nota:"3° Puesto- Copa Estímulo"},
+            {l:"Racing Club", v:"Tiro Federal B", hora:"11:00", gl:2, gv:0, claseL:"racingclub", claseV:"tirofederalb",nota:"Final - Copa Oro"},
+            {l:"Bella Vista", v:"Rosario PB", hora:"11:00", gl:1, gv:1, pen_l:6, pen_v:7, claseL:"bellavista", claseV:"rosariopb",nota:"Final - Copa Bronce"},
+            {l:"Tiro Federal", v:"Liniers B", hora:"11:00", gl:2, gv:2, pen_l:2, pen_v:4, claseL:"tirofederal", claseV:"liniersb",nota:"3° Puesto - Copa Bronce"},
+            {l:"San Francisco", v:"Belgrano", hora:"12:30", gl:0, gv:1, claseL:"sanfrancisco", claseV:"belgranocba",nota:"Final - Copa Plata"},
             ]},
        ]},
      { id: "2026-12-13", label: "DOM 13/12", torneos: [
@@ -3159,6 +3159,7 @@ const BD_EQUIPOS_FUERA = [
     { anio: 2024,      equipo: "Olimpo", clase: "olimpo", torneo: "Copa Argentina",                       instancia: "32vos de final" },
     { anio: 2025,      equipo: "Olimpo", clase: "olimpo", torneo: "Federal A",                            instancia: "Reválida — 4° Etapa" },
     { anio: 2026,      equipo: "Olimpo", clase: "olimpo", torneo: "Copa Argentina",                            instancia: "32vos de final" },
+    { anio: 2026,      equipo: "Olimpo", clase: "olimpo", torneo: "Federal A",                            instancia: "Final - Reválida" },
     // Villa Mitre
     { anio: 1944,      equipo: "Villa Mitre", clase: "villamitre", torneo: "Copa de la República",         instancia: "Cuartos de final" },
     { anio: "1992-93", equipo: "Villa Mitre", clase: "villamitre", torneo: "Torneo del Interior",          instancia: "2da ronda Subzona 2" },
@@ -3209,6 +3210,7 @@ const BD_EQUIPOS_FUERA = [
     { anio: 2024,      equipo: "Villa Mitre", clase: "villamitre", torneo: "Copa Argentina",                    instancia: "32vos de final" },
     { anio: 2025,      equipo: "Villa Mitre", clase: "villamitre", torneo: "Federal A",                    instancia: "2da etapa de la Reválida" },
     { anio: 2025,      equipo: "Villa Mitre", clase: "villamitre", torneo: "Copa Argentina",                    instancia: "32vos de final" },
+    { anio: 2026,      equipo: "Villa Mitre", clase: "villamitre", torneo: "Federal A",                    instancia: "3da etapa de la Reválida" },
     // Huracán
     { anio: 1968,      equipo: "Huracán", clase: "huracan", torneo: "Torneo Regional",            instancia: "Ascenso al Torneo Nacional" },
     { anio: 1968,      equipo: "Huracán", clase: "huracan", torneo: "Torneo Nacional",            instancia: "16°/16°" },
@@ -3222,6 +3224,7 @@ const BD_EQUIPOS_FUERA = [
     { anio: "2022-23", equipo: "Huracán", clase: "huracan", torneo: "Torneo Regional Amateur",    instancia: "Pampeana Sur 2° Ronda" },
     { anio: "2023-24", equipo: "Huracán", clase: "huracan", torneo: "Torneo Regional Amateur",    instancia: "Pampeana Sur 2° Ronda" },
     { anio: "2024-25", equipo: "Huracán", clase: "huracan", torneo: "Torneo Regional Amateur",    instancia: "Pampeana Sur 3° Ronda" },
+    { anio: "2026", equipo: "Huracán", clase: "huracan", torneo: "Torneo Regional Amateur",    instancia: "Final por el ascenso" },
     // Puerto Comercial
     { anio: 1943,      equipo: "Puerto Comercial", clase: "puertocomercial", torneo: "Torneo Provincial de Buenos Aires",        instancia: "Ganador" },
     { anio: 1943,      equipo: "Puerto Comercial", clase: "puertocomercial", torneo: "Copa de la República",                    instancia: "Cuartos de final" },
@@ -7522,6 +7525,69 @@ const BD_DETALLES_FUERA = {
                     }
                 ]
             }
+        ]
+    },
+    "Huracán|2026|Torneo Regional Amateur": {
+        fases: [
+            {
+                nombre: "1ra Ronda — Región Pampeana Sur — Zona 3",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Huracán de White",             clase: "",   pj:4, pg:3, pe:0, pp:1, gf:6, gc:2, pts:9 },
+                            { nombre: "Ferro de Olavarría",                  clase: "",pj:4, pg:2, pe:1, pp:1, gf:6, gc:6, pts:7  },
+                            { nombre: "Sarmiento de Pigué",   clase: "",          pj:4, pg:0, pe:1, pp:3, gf:4, gc:8, pts:1  },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Huracán de White",           visitante: "Sarmiento de Pigué",               gl: 1, gv: 0 },
+                            { condicion: "2° Fecha", local: "Ferro de Olavarría", visitante: "Huracán de White",          gl: 1, gv: 0 },
+                            { condicion: "4° Fecha", local: "Sarmiento de Pigué",                visitante: "Huracán de White",          gl: 1, gv: 2 },
+                            { condicion: "6° Fecha", local: "Huracán de White",           visitante: "Sarmiento de Pigué",gl: 2, gv: 0 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "8vos de Final — Región Pampeana Sur",
+                nota: "Global: 3-1 Huracán",
+                partidos: [
+                    { condicion: "Ida",    local: "Independiente de San Cayetano",          visitante: "Huracán de White", gl: 1, gv: 2, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Huracán de White",  visitante: "Independiente de San Cayetano",         gl: 1, gv: 0, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "4vos de Final — Región Pampeana Sur",
+                nota: "Global: 3-2 Huracán",
+                partidos: [
+                    { condicion: "Ida",    local: "Huracán de White",          visitante: "Santa Rita", gl: 3, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Santa Rita",  visitante: "Huracán de White",         gl: 2, gv: 0, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Semifinales — Región Pampeana Sur",
+                nota: "Global: 5-4 Huracán",
+                partidos: [
+                    { condicion: "Ida",    local: "Ferro de Pico",          visitante: "Huracán de White", gl: 3, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Huracán de White",  visitante: "Ferro de Pico",         gl: 5, gv: 1, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Final — Región Pampeana Sur",
+                nota: "Global: 3-2 Huracán",
+                partidos: [
+                    { condicion: "Ida",    local: "Huracán de White",          visitante: "Racing de Olavarría", gl: 3, gv: 1, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Racing de Olavarría",  visitante: "Huracán de White",         gl: 1, gv: 0, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Final",
+                partidos: [
+                    { condicion: "Final",    local: "Huracán de White",          visitante: "Alianza de Cutral Có", gl: 3, gv: 1, goles_local: [], goles_visitante: [] }
+                ]
+            },
         ]
     },
     "Tiro Federal|2005|Argentino C": {
@@ -12591,21 +12657,122 @@ const BD_DETALLES_FUERA = {
             }
         ]
     },
-    "Villa Mitre|1944|Copa de la República": {
+    "Olimpo|2026|Federal A": {
         fases: [
             {
-                nombre: "Grupo D — Provincia de Buenos Aires",
+                nombre: "1° Fase — Zona 1",
+                solo_puntos: true,
+                clasificados: 4,
+                zonas: [{
+                    nombre: "",
+                    equipos: [
+                        { nombre: "Olimpo",          clase: "", pj:16, pts:31 },
+                        { nombre: "Alvarado",         clase: "villamitre", pj:16, pts:27 },
+                        { nombre: "Kimberley",              clase: "olimpo", pj:16, pts:25 },
+                        { nombre: "Villa Mitre",     clase: "", pj:16, pts:23 },
+                        { nombre: "Germinal",              clase: "", pj:16, pts:18},
+                        { nombre: "Sol de Mayo",    clase: "", pj:16, pts:18 },
+                        { nombre: "Guillermo Brown", clase: "", pj:16, pts:17 },
+                        { nombre: "Santamarina",     clase: "", pj:16, pts:13 },
+                        { nombre: "Círculo Deportivo",         clase: "", pj:16, pts:13 },
+                    ],
+                    partidos: [
+                        { condicion: "1° Fecha",  local: "Olimpo",              visitante: "Alvarado",          gl: 2, gv: 0 },
+                        { condicion: "3° Fecha",  local: "Guillermo Brown",              visitante: "Olimpo",          gl: 0, gv: 2 },
+                        { condicion: "4° Fecha",  local: "Olimpo",   visitante: "Sol de Mayo",               gl: 1, gv: 0 },
+                        { condicion: "5° Fecha",  local: "Kimberley",              visitante: "Olimpo",            gl: 0, gv: 1 },
+                        { condicion: "6° Fecha",  local: "Olimpo",         visitante: "Círculo Dep.",               gl: 1, gv: 0 },
+                        { condicion: "7° Fecha",  local: "Villa Mitre",              visitante: "Olimpo",             gl: 0, gv: 0 },
+                        { condicion: "8° Fecha",  local: "Olimpo",              visitante: "Germinal",               gl: 1, gv: 0 },
+                        { condicion: "9° Fecha",  local: "Santamarina",          visitante: "Olimpo",               gl: 0, gv: 0 },
+                        { condicion: "10° Fecha", local: "Alvarado",         visitante: "Olimpo",               gl: 2, gv: 0 },
+                        { condicion: "12° Fecha", local: "Olimpo",         visitante: "Guillermo Brown",               gl: 0, gv: 0 },
+                        { condicion: "13° Fecha", local: "Sol de Mayo",              visitante: "Olimpo",    gl: 1, gv: 1 },
+                        { condicion: "14° Fecha", local: "Olimpo",           visitante: "Kimberley",               gl: 0, gv: 0 },
+                        { condicion: "15° Fecha", local: "Círculo Dep.",              visitante: "Olimpo",          gl: 1, gv: 1 },
+                        { condicion: "16° Fecha", local: "Olimpo",            visitante: "Villa Mitre",               gl: 0, gv: 0 },
+                        { condicion: "17° Fecha", local: "Germinal",              visitante: "Olimpo",               gl: 0, gv: 1 },
+                        { condicion: "18° Fecha", local: "Olimpo",              visitante: "Santamarina",           gl: 2, gv: 0 }
+                    ]
+                }]
+            },
+            {
+                nombre: "Nonagonal — Zona A",
+                solo_puntos: true,
+                clasificados: 4,
+                clasificados_secundarios_azul: 6,
+                zonas: [{
+                    nombre: "",
+                    equipos: [
+                        { nombre: "Alvarado",                clase: "", pj:8, pts:15 },
+                        { nombre: "Cipolletti", clase: "", pj:8, pts:15 },
+                        { nombre: "Olimpo",                 clase: "", pj:8, pts:13 },
+                        { nombre: "Atenas (Río Cuarto)",                 clase: "", pj:8, pts:13 },
+                        { nombre: "Kimberley",    clase: "", pj:8, pts:11 },
+                        { nombre: "Argentino (Monte Maíz)",            clase: "", pj:8, pts:11 },
+                        { nombre: "Villa Mitre",            clase: "", pj:8, pts:10 },
+                        { nombre: "Huracán Las Heras",             clase: "", pj:8, pts:7 },
+                        { nombre: "Juventud Antoniana",        clase: "", pj:8, pts:2 },
+                        { nombre: "Gimansia de Chivilcoy",        clase: "", pj:8, pts:0 }
+                    ],
+                    partidos: [
+                        { condicion: "1° Fecha",  local: "Olimpo",              visitante: "Juventud Antoniana",gl: 0, gv: 0 },
+                        { condicion: "2° Fecha",  local: "Huracán Las Heras",           visitante: "Olimpo",                gl: 0, gv: 1 },
+                        { condicion: "3° Fecha",  local: "Olimpo",              visitante: "Villa Mitre",                gl: 2, gv: 0 },
+                        { condicion: "4° Fecha",  local: "Argentino (Monte Maíz)",         visitante: "Olimpo",                gl: 1, gv: 1 },
+                        { condicion: "5° Fecha",  local: "Olimpo",              visitante: "Kimberley",           gl: 1, gv: 0 },
+                        { condicion: "6° Fecha",  local: "Atenas (Río Cuarto)",             visitante: "Olimpo",                gl: 1, gv: 0 },
+                        { condicion: "7° Fecha",  local: "Cipolletti",              visitante: "Olimpo",   gl: 1, gv: 1 },
+                        { condicion: "9° Fecha",  local: "Alvarado",          visitante: "Olimpo",                gl: 1, gv: 1 }
+                    ]
+                }]
+            },
+            {
+                nombre: "Playoffs — Cuartos de Final",
+                nota: "Global: 4-2 Olimpo",
                 partidos: [
-                    { condicion: "1° Fecha", local: "— Fecha Libre —",                        visitante: "",                                      gl: null, gv: null },
-                    { condicion: "2° Fecha", local: "Villa Mitre",                             visitante: "Boca (Tres Arroyos)",                    gl: 5, gv: 2 },
-                    { condicion: "3° Fecha", local: "Villa Mitre",                             visitante: "Sportivo Gral. Urquiza (Mar del Plata)", gl: 6, gv: 2 },
-                    { condicion: "4° Fecha", local: "Deportivo Colón (Chivilcoy)",             visitante: "Villa Mitre",                            gl: 0, gv: 3 }
+                    { condicion: "Ida",    local: "Olimpo",               visitante: "Gimnasia de Chivilcoy", gl: 2, gv: 1 },
+                    { condicion: "Vuelta", local: "Gimnasia de Chivilcoy",     visitante: "Olimpo",           gl: 1, gv: 2 }
                 ]
             },
             {
-                nombre: "Cuartos de Final — Fase Final",
+                nombre: "Playoffs — Semifinal",
+                nota: "Global: 3-1 San Martín de Formosa",
                 partidos: [
-                    { condicion: "Partido Único", local: "Villa Mitre", visitante: "Newell's Old Boys", gl: 0, gv: 5 }
+                    { condicion: "Ida",    local: "Olimpo",               visitante: "San Martín de Formosa", gl: 1, gv: 1 },
+                    { condicion: "Vuelta", local: "San Martín de Formosa",     visitante: "Olimpo",           gl: 2, gv: 0 }
+                ]
+            },
+            {
+                nombre: "Reválida — 3° Etapa",
+                nota: "Global: 1-0 Olimpo",
+                partidos: [
+                    { condicion: "Ida",    local: "Gimnasia (CdU)",       visitante: "Olimpo",           gl: 0, gv: 0 },
+                    { condicion: "Vuelta", local: "Olimpo",               visitante: "Gimnasia (CdU)",   gl: 1, gv: 0 }
+                ]
+            },
+            {
+                nombre: "Reválida — 4° Etapa",
+                nota: "Global: 1-1. Pasa Olimpo por ventaja deportiva.",
+                partidos: [
+                    { condicion: "Ida",    local: "Kimberley",       visitante: "Olimpo",           gl: 1, gv: 1 },
+                    { condicion: "Vuelta", local: "Olimpo",               visitante: "Kimberley",   gl: 1, gv: 1 }
+                ]
+            },
+            {
+                nombre: "Reválida — 5° Etapa",
+                nota: "Global: 3-2 Olimpo",
+                partidos: [
+                    { condicion: "Ida",    local: "Douglas Haig",       visitante: "Olimpo",           gl: 2, gv: 2 },
+                    { condicion: "Vuelta", local: "Olimpo",               visitante: "Douglas Haig",   gl: 1, gv: 0 }
+                ]
+            },
+            {
+                nombre: "Reválida — Final",
+                nota: "Global: x-x",
+                partidos: [
+                    { condicion: "Ida",    local: "Olimpo",       visitante: "Cipolletti",           gl: 0, gv: 1 },
+                    { condicion: "Vuelta", local: "Cipolletti",               visitante: "Olimpo",   gl: 1, gv: 3 }
                 ]
             }
         ]
@@ -15845,6 +16012,110 @@ const BD_DETALLES_FUERA = {
             }
         ]
     },
+    "Villa Mitre|2026|Federal A": {
+        fases: [
+            {
+                nombre: "1° Fase — Zona 1",
+                solo_puntos: true,
+                clasificados: 4,
+                zonas: [{
+                    nombre: "",
+                    equipos: [
+                        { nombre: "Olimpo",          clase: "", pj:16, pts:31 },
+                        { nombre: "Alvarado",         clase: "villamitre", pj:16, pts:27 },
+                        { nombre: "Kimberley",              clase: "olimpo", pj:16, pts:25 },
+                        { nombre: "Villa Mitre",     clase: "", pj:16, pts:23 },
+                        { nombre: "Germinal",              clase: "", pj:16, pts:18},
+                        { nombre: "Sol de Mayo",    clase: "", pj:16, pts:18 },
+                        { nombre: "Guillermo Brown", clase: "", pj:16, pts:17 },
+                        { nombre: "Santamarina",     clase: "", pj:16, pts:13 },
+                        { nombre: "Círculo Deportivo",         clase: "", pj:16, pts:13 },
+                    ],
+                    partidos: [
+                        { condicion: "1° Fecha",  local: "Kimberley",   visitante: "Villa Mitre",       gl: 1, gv: 0 },
+                        { condicion: "2° Fecha",  local: "Villa Mitre",   visitante: "Círculo Dep.",       gl: 2, gv: 0 },
+                        { condicion: "4° Fecha",  local: "Germinal",   visitante: "Villa Mitre",       gl: 1, gv: 0 },
+                        { condicion: "5° Fecha",  local: "Villa Mitre",   visitante: "Santamarina",       gl: 0, gv: 0 },
+                        { condicion: "6° Fecha",  local: "Alvarado",   visitante: "Villa Mitre",       gl: 1, gv: 1 },
+                        { condicion: "7° Fecha",  local: "Villa Mitre",   visitante: "Olimpo",       gl: 0, gv: 0 },
+                        { condicion: "8° Fecha",  local: "Guillermo Brown",   visitante: "Villa Mitre",       gl: 1, gv: 0 },
+                        { condicion: "9° Fecha",  local: "Villa Mitre",   visitante: "Sol de Mayo",       gl: 2, gv: 1 },
+                        { condicion: "10° Fecha",  local: "Villa Mitre",   visitante: "Germinal",       gl: 0, gv: 0 },
+                        { condicion: "11° Fecha",  local: "Círculo Dep.",   visitante: "Villa Mitre",       gl: 0, gv: 0 },
+                        { condicion: "13° Fecha",  local: "Villa Mitre",   visitante: "Germinal",       gl: 0, gv: 0 },
+                        { condicion: "14° Fecha",  local: "Santamarina",   visitante: "Villa Mitre",       gl: 0, gv: 2 },
+                        { condicion: "15° Fecha",  local: "Villa Mitre",   visitante: "Alvarado",       gl: 1, gv: 0 },
+                        { condicion: "16° Fecha",  local: "Olimpo",   visitante: "Villa Mitre",       gl: 0, gv: 0 },
+                        { condicion: "17° Fecha",  local: "Villa Mitre",   visitante: "Guillermo Brown",       gl: 3, gv: 0 },
+                        { condicion: "18° Fecha",  local: "Sol de Mayo",   visitante: "Villa Mitre",       gl: 3, gv: 3 }
+                    ]
+                }]
+            },
+            {
+                nombre: "Nonagonal — Zona A",
+                solo_puntos: true,
+                clasificados: 4,
+                clasificados_secundarios_azul: 6,
+                zonas: [{
+                    nombre: "",
+                    equipos: [
+                        { nombre: "Alvarado",                clase: "", pj:8, pts:15 },
+                        { nombre: "Cipolletti", clase: "", pj:8, pts:15 },
+                        { nombre: "Olimpo",                 clase: "", pj:8, pts:13 },
+                        { nombre: "Atenas (Río Cuarto)",                 clase: "", pj:8, pts:13 },
+                        { nombre: "Kimberley",    clase: "", pj:8, pts:11 },
+                        { nombre: "Argentino (Monte Maíz)",            clase: "", pj:8, pts:11 },
+                        { nombre: "Villa Mitre",            clase: "", pj:8, pts:10 },
+                        { nombre: "Huracán Las Heras",             clase: "", pj:8, pts:7 },
+                        { nombre: "Juventud Antoniana",        clase: "", pj:8, pts:2 },
+                        { nombre: "Gimansia de Chivilcoy",        clase: "", pj:8, pts:0 }
+                    ],
+                    partidos: [
+                        { condicion: "1° Fecha", local: "Atenas (Río Cuarto)",            visitante: "Villa Mitre",              gl: 0, gv: 1 },
+                        { condicion: "2° Fecha", local: "Villa Mitre",            visitante: "Cipolletti",              gl: 1, gv: 1 },
+                        { condicion: "3° Fecha", local: "Olimpo",            visitante: "Villa Mitre",              gl: 2, gv: 0 },
+                        { condicion: "4° Fecha", local: "Villa Mitre",            visitante: "Alvarado",              gl: 0, gv: 0 },
+                        { condicion: "5° Fecha", local: "Juventud Antoniana",            visitante: "Villa Mitre",              gl: 0, gv: 0 },
+                        { condicion: "6° Fecha", local: "Villa Mitre",            visitante: "Huracán Las Heras",              gl: 3, gv: 0 },
+                        { condicion: "8° Fecha", local: "Argentino (Monte Maiz)",            visitante: "Villa Mitre",              gl: 1, gv: 0 },
+                        { condicion: "9° Fecha", local: "Villa Mitre",            visitante: "Kimberley",              gl: 0, gv: 0 }
+                    ]
+                }]
+            },
+            {
+                nombre: "Reválida — Segunda Etapa",
+                nota: "Global: 3-1 Villa Mitre.",
+                partidos: [
+                    { condicion: "Ida",    local: "Costa Brava", visitante: "Villa Mitre",          gl: 1, gv: 1 },
+                    { condicion: "Vuelta", local: "Villa Mitre",         visitante: "Costa Brava",  gl: 2, gv: 0 }
+                ]
+            },
+            {
+                nombre: "Reválida — Tercera Etapa",
+                nota: "Global: 3-1 Douglas Haig.",
+                partidos: [
+                    { condicion: "Ida",    local: "Villa Mitre", visitante: "Douglas Haig",          gl: 1, gv: 0 },
+                    { condicion: "Vuelta", local: "Douglas Haig",         visitante: "Villa Mitre",  gl: 3, gv: 0 }
+                ]
+            }
+        ]
+    },
+    "Villa Mitre|2011-12|Copa Argentina": {
+        fases: [
+            {
+                nombre: "Segunda Eliminatoria — Zona Interior",
+                partidos: [
+                    { condicion: "Partido Único", local: "Villa Mitre", visitante: "Alvear FBC (La Pampa)", gl: 1, gv: 0 }
+                ]
+            },
+            {
+                nombre: "Tercera Eliminatoria",
+                partidos: [
+                    { condicion: "Partido Único", local: "Santamarina", visitante: "Villa Mitre", gl: 1, gv: 0 }
+                ]
+            }
+        ]
+    },
     "Villa Mitre|2025|Federal A": {
         fases: [
             {
@@ -15924,22 +16195,6 @@ const BD_DETALLES_FUERA = {
                 partidos: [
                     { condicion: "Ida",    local: "Guillermo Brown", visitante: "Villa Mitre",          gl: 3, gv: 0 },
                     { condicion: "Vuelta", local: "Villa Mitre",         visitante: "Guillermo Brown",  gl: 2, gv: 1 }
-                ]
-            }
-        ]
-    },
-    "Villa Mitre|2011-12|Copa Argentina": {
-        fases: [
-            {
-                nombre: "Segunda Eliminatoria — Zona Interior",
-                partidos: [
-                    { condicion: "Partido Único", local: "Villa Mitre", visitante: "Alvear FBC (La Pampa)", gl: 1, gv: 0 }
-                ]
-            },
-            {
-                nombre: "Tercera Eliminatoria",
-                partidos: [
-                    { condicion: "Partido Único", local: "Santamarina", visitante: "Villa Mitre", gl: 1, gv: 0 }
                 ]
             }
         ]
@@ -27438,16 +27693,16 @@ const BD_COPA_LAUTARO_PLAYOFFS = {
                 { local: "Liniers", clL: "liniers", visitante: "Racing de Avellaneda", clV: "racingclub", gl: 0, gv: 1, goles_l: [], goles_v: [] },
                 { local: "Tiro Federal B", clL: "tirofederalb", visitante: "Villa Mitre", clV: "villamitre", gl: 1, gv: 1, pen_l: 4, pen_v: 2, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "Liniers", clL: "liniers", visitante: "Villa Mitre", clV: "villamitre", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "Racing de Avellaneda", clL: "racingclub", visitante: "Tiro Federal B", clV: "tirofederalb", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "Liniers", clL: "liniers", visitante: "Villa Mitre", clV: "villamitre", gl: 0, gv: 0, pen_l:0, pen_v:2, goles_l: [], goles_v: [] },
+            final: { local: "Racing de Avellaneda", clL: "racingclub", visitante: "Tiro Federal B", clV: "tirofederalb", gl: 2, gv: 0, goles_l: [], goles_v: [] }
         },
         plata: {
             semis: [
                 { local: "San Francisco", clL: "sanfrancisco", visitante: "Olimpo C", clV: "olimpoc", gl: 4, gv: 0, goles_l: [], goles_v: [] },
                 { local: "Olimpo", clL: "olimpo", visitante: "Belgrano de Córdoba", clV: "belgranocba", gl: 0, gv: 3, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "Olimpo", clL: "olimpo", visitante: "Olimpo C", clV: "olimpoc", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "San Francisco", clL: "sanfrancisco", visitante: "Belgrano de Córdoba", clV: "belgranocba", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "Olimpo", clL: "olimpo", visitante: "Olimpo C", clV: "olimpoc", gl: 2, gv: 4, goles_l: [], goles_v: [] },
+            final: { local: "San Francisco", clL: "sanfrancisco", visitante: "Belgrano de Córdoba", clV: "belgranocba", gl: 0, gv: 1, goles_l: [], goles_v: [] }
         },
         bronce: {
             cuartos: [
@@ -27460,16 +27715,16 @@ const BD_COPA_LAUTARO_PLAYOFFS = {
                 { local: "Tiro Federal", clL: "tirofederal", visitante: "Bella Vista", clV: "bellavista", gl: 1, gv: 4, goles_l: [], goles_v: [] },
                 { local: "Liniers B", clL: "liniersb", visitante: "Rosario PB", clV: "rosariopb", gl: 2, gv: 2, pen_l: 4, pen_v: 5, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "Tiro Federal", clL: "tirofederal", visitante: "Liniers B", clV: "liniersb", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "Bella Vista", clL: "bellavista", visitante: "Rosario PB", clV: "rosariopb", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "Tiro Federal", clL: "tirofederal", visitante: "Liniers B", clV: "liniersb", gl: 2, gv: 2, pen_l:2, pen_v:4, goles_l: [], goles_v: [] },
+            final: { local: "Bella Vista", clL: "bellavista", visitante: "Rosario PB", clV: "rosariopb", gl: 1, gv: 1, pen_l:6, pen_v:7, goles_l: [], goles_v: [] }
         },
         estimulo: {
             semis: [
                 { local: "Juventud Unida", clL: "juventudunida", visitante: "Sporting", clV: "sporting", gl: 1, gv: 1, pen_l: 4, pen_v: 3, goles_l: [], goles_v: [] },
                 { local: "Olimpo B", clL: "olimpob", visitante: "Liniers C", clV: "liniersc", gl: 2, gv: 0, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "Sporting", clL: "sporting", visitante: "Liniers C", clV: "liniersc", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "Juventud Unida", clL: "juventudunida", visitante: "Olimpo B", clV: "olimpob", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "Sporting", clL: "sporting", visitante: "Liniers C", clV: "liniersc", gl: 0, gv: 2, goles_l: [], goles_v: [] },
+            final: { local: "Juventud Unida", clL: "juventudunida", visitante: "Olimpo B", clV: "olimpob", gl: 1, gv: 4, goles_l: [], goles_v: [] }
         }
     },
     c2012: {
@@ -27484,16 +27739,16 @@ const BD_COPA_LAUTARO_PLAYOFFS = {
                 { local: "Racing de Avellaneda", clL: "racingclub", visitante: "Liniers", clV: "liniers", gl: 1, gv: 1, pen_l: 7, pen_v: 6, goles_l: [], goles_v: [] },
                 { local: "Olimpo", clL: "olimpo", visitante: "Belgrano de Córdoba", clV: "belgranocba", gl: 1, gv: 4, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "Liniers", clL: "liniers", visitante: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "Racing de Avellaneda", clL: "racingclub", visitante: "Belgrano de Córdoba", clV: "belgranocba", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "Liniers", clL: "liniers", visitante: "Olimpo", clV: "olimpo", gl: 2, gv: 3, pen_l:3, pen_v:5, goles_l: [], goles_v: [] },
+            final: { local: "Racing de Avellaneda", clL: "racingclub", visitante: "Belgrano de Córdoba", clV: "belgranocba", gl: 2, gv: 2, pen_l:3, pen_v:2, goles_l: [], goles_v: [] }
         },
         plata: {
             semis: [
                 { local: "Fortín Club de Pedro Luro", clL: "fortinclub", visitante: "Tiro Federal", clV: "tirofederal", gl: 1, gv: 0, goles_l: [], goles_v: [] },
                 { local: "Villa Mitre", clL: "villamitre", visitante: "Liniers B", clV: "liniersb", gl: 1, gv: 1, pen_l: 3, pen_v: 1, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "Tiro Federal", clL: "tirofederal", visitante: "Liniers B", clV: "liniersb", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "Fortín Club de Pedro Luro", clL: "fortinclub", visitante: "Villa Mitre", clV: "villamitre", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "Tiro Federal", clL: "tirofederal", visitante: "Liniers B", clV: "liniersb", gl: 2, gv: 2, pen_l:4, pen_v:2, goles_l: [], goles_v: [] },
+            final: { local: "Fortín Club de Pedro Luro", clL: "fortinclub", visitante: "Villa Mitre", clV: "villamitre", gl: 0, gv: 1, goles_l: [], goles_v: [] }
         },
         bronce: {
             cuartos: [
@@ -27506,16 +27761,16 @@ const BD_COPA_LAUTARO_PLAYOFFS = {
                 { local: "Social Ascasubi", clL: "ascasubi", visitante: "San Francisco", clV: "sanfrancisco", gl: 1, gv: 0, goles_l: [], goles_v: [] },
                 { local: "Olimpo B", clL: "olimpob", visitante: "Rosario PB", clV: "rosariopb", gl: 0, gv: 0, pen_l: 4, pen_v: 2, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "San Francisco", clL: "sanfrancisco", visitante: "Rosario PB", clV: "rosariopb", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "Social Ascasubi", clL: "ascasubi", visitante: "Olimpo B", clV: "olimpob", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "San Francisco", clL: "sanfrancisco", visitante: "Rosario PB", clV: "rosariopb", gl: 2, gv: 2, pen_l:5, pen_v:3, goles_l: [], goles_v: [] },
+            final: { local: "Social Ascasubi", clL: "ascasubi", visitante: "Olimpo B", clV: "olimpob", gl: 1, gv: 1, pen_l:4, pen_v:3, goles_l: [], goles_v: [] }
         },
         estimulo: {
             semis: [
                 { local: "Sporting", clL: "sporting", visitante: "Liniers D", clV: "liniersd", gl: 4, gv: 1, goles_l: [], goles_v: [] },
                 { local: "Liniers C", clL: "liniersc", visitante: "Tiro Federal B", clV: "tirofederalb", gl: 0, gv: 0, pen_l: 4, pen_v: 1, goles_l: [], goles_v: [] }
             ],
-            tercerPuesto: { local: "Liniers D", clL: "liniersd", visitante: "Tiro Federal B", clV: "tirofederalb", gl: null, gv: null, goles_l: [], goles_v: [] },
-            final: { local: "Liniers C", clL: "liniersc", visitante: "Sporting", clV: "sporting", gl: null, gv: null, goles_l: [], goles_v: [] }
+            tercerPuesto: { local: "Liniers D", clL: "liniersd", visitante: "Tiro Federal B", clV: "tirofederalb", gl: 0, gv: 2, goles_l: [], goles_v: [] },
+            final: { local: "Liniers C", clL: "liniersc", visitante: "Sporting", clV: "sporting", gl: 1, gv: 5, goles_l: [], goles_v: [] }
         }
     }
 };
