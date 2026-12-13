@@ -1948,7 +1948,7 @@ BD_FIXTURES.segundafemenino.reserva.find(f => f.fecha === 27).partidos.forEach(p
 });
 
 
-let diaSeleccionadoHome = "2026-12-12"; 
+let diaSeleccionadoHome = "2026-12-13"; 
 let mercadoPasesAbierto = false;
 
 function toggleMercadoPasesHome() {
