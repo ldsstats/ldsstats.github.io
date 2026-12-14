@@ -2010,10 +2010,10 @@ function generarHome() {
        ]},
      { id: "2026-12-13", label: "DOM 13/12", torneos: [
             { nombre: "FEDERAL A - REVÁLIDA - FINAL VUELTA", cat: "federala", torLink: "federala", noAutoResult: true, partidos: [
-            {l:"Cipolletti", v:"Olimpo", hora:"17:00", gl:null, gv:null, claseL:"cipolletti", claseV:"olimpo",nota:"Ida: 1-0"},
+            {l:"Cipolletti", v:"Olimpo", hora:"17:00", gl:2, gv:0, claseL:"cipolletti", claseV:"olimpo",nota:"Ida: 1-0"},
             ]},
             { nombre: "REGIONAL FEDERAL AMATEUR - REGIÓN PATAGÓNICA - VUELTA (HURACÁN)", cat: "regamateurtemporada", torLink: "regamateurtemporada", noAutoResult: true, partidos: [
-            {l:"Alianza Cutral Có", v:"Escorpión de Río Gallegos", hora:"17:00", gl:null, gv:null, claseL:"aconfirmar", claseV:"aconfirmar",nota:"Ida: 3-0 - El ganador jugará la final por el ascenso ante Huracán de White"},
+            {l:"Alianza Cutral Có", v:"Escorpión de Río Gallegos", hora:"17:00", gl:4, gv:0, claseL:"aconfirmar", claseV:"aconfirmar",nota:"Ida: 3-0 - El ganador jugará la final por el ascenso ante Huracán de White"},
             ]},
        ]},
     ];
@@ -2278,7 +2278,7 @@ const BD_FEDERAL_REVALIDA = {
     sextaRonda: [
         {
             ida:    { local: "Olimpo", clL: "olimpo", visitante: "Cipolletti", clV: "cipolletti", gl: 0, gv: 1, goles_l: [], goles_v: [] },
-            vuelta: { local: "Cipolletti", clL: "cipolletti", visitante: "Olimpo", clV: "olimpo", gl: null, gv: null, goles_l: [], goles_v: [] }
+            vuelta: { local: "Cipolletti", clL: "cipolletti", visitante: "Olimpo", clV: "olimpo", gl: 2, gv: 0, goles_l: [], goles_v: [] }
         }
     ]
 };
@@ -17808,8 +17808,9 @@ const BD_H2H = {
         { fecha: "Fecha 1 - Nonagonal - 02 ago 2026", torneo: "federala", l: "Olimpo", v: "Juventud Antoniana", gl: 0, gv: 0, goles_l: [], goles_v: [] },
     ],
     "Cipolletti|Olimpo": [
-        { fecha: "Fecha 7 - Nonagonal - 06 sep 2026", torneo: "federala", l: "Olimpo", v: "Cipoletti", gl: 1, gv: 1, goles_l: ["Brian Guille"], goles_v: ["Andrés Almirón"] },
-        { fecha: "Final - Reválida - Ida - 06 dic 2026", torneo: "federala", l: "Olimpo", v: "Cipoletti", gl: 0, gv: 1, goles_l: [], goles_v: ["Andrés Almirón"] },
+        { fecha: "Fecha 7 - Nonagonal - 06 sep 2026", torneo: "federala", l: "Olimpo", v: "Cipolletti", gl: 1, gv: 1, goles_l: ["Brian Guille"], goles_v: ["Andrés Almirón"] },
+        { fecha: "Final - Reválida - Ida - 06 dic 2026", torneo: "federala", l: "Olimpo", v: "Cipolletti", gl: 0, gv: 1, goles_l: [], goles_v: ["Andrés Almirón"] },
+        { fecha: "Final - Reválida - Vuelta - 13 dic 2026", torneo: "federala", l: "Cipolletti", v: "Olimpo", gl: 2, gv: 0, goles_l: ["Martín Peralta","Enzo Vallejos"], goles_v: [] },
     ],
     "Atenas de Río Cuarto|Olimpo": [
         { fecha: "Fecha 6 - Nonagonal - 30 ago 2026", torneo: "federala", l: "Atenas de Río Cuarto", v: "Olimpo", gl: 1, gv: 0, goles_l: ["Facundo Quiroga"], goles_v: [] },
@@ -27925,21 +27926,6 @@ const BD_SURCUP_EQUIPOS = [
     { nombre: "Juventud Unida", cl: "juventudunida" }
 ];
 
-function generarSurCup() {
-    let html = `<div class="header-t" style="font-size:14px;text-align:center;padding:12px;background:#1a4a2e;color:#fff;">🏆 SUR CUP INTERNACIONAL</div>`;
-    html += `<div class="msg-prox">PRÓXIMAMENTE</div>`;
-    html += `<div class="header-t" style="font-size:11px;background:#333;">EQUIPOS PARTICIPANTES</div>`;
-    html += `<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:14px 10px;">`;
-    BD_SURCUP_EQUIPOS.forEach(e => {
-        html += `<div style="width:30%;min-width:90px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px;border:1px solid #eee;border-radius:8px;background:#fafafa;">
-            <div class="escudo ${e.cl}"></div>
-            <div style="font-size:11px;font-weight:bold;text-align:center;">${e.nombre}</div>
-        </div>`;
-    });
-    html += `</div>`;
-    return html;
-}
-
 
 /* ═══ PROMOCIÓN 2026 — PARTIDO 2, GOLEADORES OFICIAL Y VALLAS INVICTAS ═══ */
 
@@ -28030,4 +28016,246 @@ function navegarPerfilGoleadorPromocion(cat, jugador, equipo, origen, totalOverr
     }
     document.getElementById('contenido').innerHTML = html;
     document.documentElement.scrollTop = 0;
+}
+
+
+/* ═══ SUR CUP INTERNACIONAL — FÚTBOL 11 Y FÚTBOL 9 ═══ */
+
+const BD_SURCUP_CATEGORIAS = {
+    c2010: { nombre: "2010", grupos: [
+        { id: "D", equipos: [["La Armonía", "laarmonia"], ["Gimnasia de Necochea", ""], ["Acarsur de Perú", ""]],
+          fechas: [
+            [ _scp("Acarsur de Perú", "La Armonía", "15/12", "15:20hs"), _scp("Unión Deportiva de Tres Lomas", "Gimnasia de Necochea", "15/12", "16:25hs") ],
+            [ _scp("La Armonía", "Gimnasia de Necochea", "16/12", "15:20hs"), _scp("Chocontá de Colombia", "Acarsur de Perú", "16/12", "17hs") ],
+            [ _scp("La Armonía", "Club Villa del Parque", "17/12", "15:25hs"), _scp("Acarsur de Perú", "Gimnasia de Necochea", "17/12", "16:35hs") ]
+          ]
+        }
+    ]},
+    c2011: { nombre: "2011", grupos: [
+        { id: "A", equipos: [["Bella Vista", "bellavista"], ["Vélez Sarsfield", ""], ["Huracán de Necochea", ""], ["Ministerio", ""]],
+          fechas: [
+            [ _scp("Ministerio", "Huracán de Necochea", "15/12", "13:10hs"), _scp("Bella Vista", "Vélez Sarsfield", "15/12", "16:25hs") ],
+            [ _scp("Bella Vista", "Ministerio", "16/12", "10:15hs"), _scp("Vélez Sarsfield", "Huracán de Necochea", "16/12", "12:25hs") ],
+            [ _scp("Bella Vista", "Huracán de Necochea", "17/12", "13:30hs"), _scp("Ministerio", "Vélez Sarsfield", "17/12", "15:20hs") ]
+          ]
+        }
+    ]},
+    c2012: { nombre: "2012", grupos: [
+        { id: "C", equipos: [["Liniers", "liniers"], ["Gimnasia de Necochea", ""], ["Club del Valle", ""], ["Unión Güemes", ""]],
+          fechas: [
+            [ _scp("Liniers", "Club del Valle", "15/12", "13:10hs"), _scp("Gimnasia de Necochea", "Unión Güemes", "15/12", "14:15hs") ],
+            [ _scp("Club del Valle", "Gimnasia de Necochea", "16/12", "9:10hs"), _scp("Liniers", "Unión Güemes", "16/12", "10:15hs") ],
+            [ _scp("Liniers", "Gimnasia de Necochea", "17/12", "10hs"), _scp("Club del Valle", "Unión Güemes", "17/12", "11hs") ]
+          ]
+        },
+        { id: "D", equipos: [["La Armonía", "laarmonia"], ["Unión de Arroyo Seco", ""], ["Patagonia", ""], ["Deportivo Tobal", ""]],
+          fechas: [
+            [ _scp("La Armonía", "Unión de Arroyo Seco", "15/12", "12:05hs"), _scp("Patagonia", "Deportivo Tobal", "15/12", "13:10hs") ],
+            [ _scp("Unión de Arroyo Seco", "Deportivo Tobal", "16/12", "9:10hs"), _scp("La Armonía", "Patagonia", "16/12", "10:15hs") ],
+            [ _scp("La Armonía", "Deportivo Tobal", "17/12", "11:05hs"), _scp("Unión de Arroyo Seco", "Patagonia", "17/12", "12:05hs") ]
+          ]
+        },
+        { id: "E", equipos: [["Juventud Unida", "juventudunida"], ["Huracán de Necochea Rojo", ""], ["Mataderos", ""], ["Guillermo Brown", ""]],
+          fechas: [
+            [ _scp("Juventud Unida", "Mataderos", "15/12", "9:55hs"), _scp("Guillermo Brown", "Huracán de Necochea Rojo", "15/12", "11hs") ],
+            [ _scp("Juventud Unida", "Huracán de Necochea Rojo", "16/12", "9:10hs"), _scp("Guillermo Brown", "Mataderos", "16/12", "9:10hs") ],
+            [ _scp("Mataderos", "Huracán de Necochea Rojo", "17/12", "10:05hs"), _scp("Juventud Unida", "Guillermo Brown", "17/12", "11:10hs") ]
+          ]
+        },
+        { id: "F", equipos: [["Rosario PB", "rosariopb"], ["Club Villa del Parque", ""], ["Fútbol Tenis Club", ""]],
+          fechas: [
+            [ _scp("Rosario PB", "Fútbol Tenis Club", "15/12", "12:05hs"), _scp("Club Villa del Parque", "Villa Díaz Vélez", "15/12", "13:10hs") ],
+            [ _scp("Fútbol Tenis Club", "Defensores de Viedma", "16/12", "8:05hs"), _scp("Rosario PB", "Club Villa del Parque", "16/12", "10:15hs") ],
+            [ _scp("Fútbol Tenis Club", "Club Villa del Parque", "17/12", "12:15hs"), _scp("Rosario PB", "Santamarina", "17/12", "13:20hs") ]
+          ]
+        }
+    ]},
+    c2013: { nombre: "2013", grupos: [
+        { id: "A", equipos: [["Bella Vista", "bellavista"], ["Beto Ávalos Blanco", ""], ["Esporte Clube de Brasil", ""], ["Proyección de Venezuela", ""]],
+          fechas: [
+            [ _scp("Esporte Clube de Brasil", "Bella Vista", "15/12", "11:00hs"), _scp("Proyección de Venezuela", "Beto Ávalos Blanco", "15/12", "12:05hs") ],
+            [ _scp("Bella Vista", "Proyección de Venezuela", "16/12", "7:00hs"), _scp("Esporte Clube de Brasil", "Beto Ávalos Blanco", "16/12", "10:15hs") ],
+            [ _scp("Bella Vista", "Beto Ávalos Blanco", "17/12", "11:20hs"), _scp("Esporte Clube de Brasil", "Proyección de Venezuela", "17/12", "13:10hs") ]
+          ]
+        },
+        { id: "D", equipos: [["Liniers", "liniers"], ["Ministerio", ""], ["Club Villa del Parque A", ""], ["Unión Deportiva de Tres Lomas", ""]],
+          fechas: [
+            [ _scp("Club Villa del Parque A", "Ministerio", "15/12", "9:55hs"), _scp("Liniers", "Unión Deportiva de Tres Lomas", "15/12", "11:00hs") ],
+            [ _scp("Liniers", "Club Villa del Parque A", "16/12", "7hs"), _scp("Unión Deportiva de Tres Lomas", "Ministerio", "16/12", "8:05hs") ],
+            [ _scp("Liniers", "Ministerio", "17/12", "13:15hs"), _scp("Club Villa del Parque A", "Unión Deportiva de Tres Lomas", "17/12", "14:15hs") ]
+          ]
+        },
+        { id: "E", equipos: [["La Armonía", "laarmonia"], ["Rivadavia", ""], ["Club Villa del Parque B", ""], ["Academia Maracanazo Chocontá de Colombia", ""]],
+          fechas: [
+            [ _scp("Academia Maracanazo Chocontá de Colombia", "Rivadavia", "15/12", "9:55hs"), _scp("La Armonía", "Club Villa del Parque B", "15/12", "11hs") ],
+            [ _scp("La Armonía", "Academia Maracanazo Chocontá de Colombia", "16/12", "7hs"), _scp("Club Villa del Parque B", "Rivadavia", "16/12", "8:05hs") ],
+            [ _scp("La Armonía", "Rivadavia", "17/12", "12:15hs"), _scp("Academia Maracanazo Chocontá de Colombia", "Club Villa del Parque B", "17/12", "13:20hs") ]
+          ]
+        }
+    ]},
+    c2014: { nombre: "2014", grupos: [
+        { id: "A", equipos: [["Bella Vista A", "bellavista"], ["Ministerio", ""], ["Figuritas de Chile", ""], ["Beto Ávalos", ""]],
+          fechas: [
+            [ _scp("Bella Vista A", "Ministerio", "15/12", "9:55hs"), _scp("Figuritas de Chile", "Beto Ávalos", "15/12", "9:55hs") ],
+            [ _scp("Bella Vista A", "Figuritas de Chile", "16/12", "14:25hs"), _scp("Ministerio", "Beto Ávalos", "16/12", "12:25hs") ],
+            [ _scp("Bella Vista A", "Beto Ávalos", "17/12", "7hs"), _scp("Ministerio", "Figuritas de Chile", "17/12", "7hs") ]
+          ]
+        },
+        { id: "B", equipos: [["Bella Vista B", "bellavistab"], ["Sao Caetano de Brasil", ""], ["Rivadavia", ""], ["Proyección de Venezuela", ""]],
+          fechas: [
+            [ _scp("Bella Vista B", "Proyección de Venezuela", "15/12", "8:50hs"), _scp("Sao Caetano de Brasil", "Rivadavia", "15/12", "8:50hs") ],
+            [ _scp("Bella Vista B", "Sao Caetano de Brasil", "16/12", "8:05hs"), _scp("Proyección de Venezuela", "Rivadavia", "16/12", "11:20hs") ],
+            [ _scp("Bella Vista B", "Rivadavia", "17/12", "8:05hs"), _scp("Sao Caetano de Brasil", "Proyección de Venezuela", "17/12", "8:05hs") ]
+          ]
+        },
+        { id: "C", equipos: [["Villa Mitre Tricolor", "villamitre"], ["Club del Valle A", ""], ["Deportivo Huergo", ""], ["Gimnasia de Necochea", ""]],
+          fechas: [
+            [ _scp("Club del Valle A", "Gimnasia de Necochea", "15/12", "8:50hs"), _scp("Villa Mitre Tricolor", "Deportivo Huergo", "15/12", "9:55hs") ],
+            [ _scp("Villa Mitre Tricolor", "Club del Valle A", "16/12", "11:20hs"), _scp("Deportivo Huergo", "Gimnasia de Necochea", "16/12", "12:25hs") ],
+            [ _scp("Villa Mitre Tricolor", "Gimnasia de Necochea", "17/12", "7hs"), _scp("Club del Valle A", "Deportivo Huergo", "17/12", "7hs") ]
+          ]
+        },
+        { id: "D", equipos: [["Villa Mitre Fortín", "villamitre"], ["Unión de Arroyo Seco", ""], ["Los Santos de Mendoza", ""]],
+          fechas: [
+            [ _scp("Unión de Arroyo Seco", "Los Santos de Mendoza", "15/12", "8:50hs"), _scp("Villa Mitre Fortín", "Club Villa del Parque", "15/12", "14:15hs") ],
+            [ _scp("Villa Mitre Fortín", "Los Santos de Mendoza", "16/12", "11:20hs"), _scp("Unión de Arroyo Seco", "Huracán de Necochea", "16/12", "15:50hs") ],
+            [ _scp("Villa Mitre Fortín", "Unión de Arroyo Seco", "17/12", "8:05hs"), _scp("Los Santos de Mendoza", "Villa Díaz Vélez", "17/12", "14:25hs") ]
+          ]
+        }
+    ]},
+    c2015: { nombre: "2015", grupos: [
+        { id: "A", equipos: [["Bella Vista", "bellavista"], ["River", ""], ["Beto Ávalos Granate", ""], ["Unión FC Totoras", ""]],
+          fechas: [
+            [ _scp("Beto Ávalos Granate", "Unión FC Totoras", "15/12", "7hs"), _scp("Bella Vista", "River", "15/12", "7:55hs") ],
+            [ _scp("Bella Vista", "Beto Ávalos Granate", "16/12", "13:30hs"), _scp("River", "Unión FC Totoras", "16/12", "15:30hs") ],
+            [ _scp("Bella Vista", "Unión FC Totoras", "17/12", "9:10hs"), _scp("River", "Beto Ávalos Granate", "17/12", "9:10hs") ]
+          ]
+        },
+        { id: "C", equipos: [["Villa Mitre Tricolor", "villamitre"], ["Los Pulpitos", ""], ["Dep. Huergo", ""], ["San Martín de Carhué Blanco", ""]],
+          fechas: [
+            [ _scp("Villa Mitre Tricolor", "Dep. Huergo", "15/12", "7:00hs"), _scp("Los Pulpitos", "San Martín de Carhué Blanco", "15/12", "7:55hs") ],
+            [ _scp("Villa Mitre Tricolor", "Los Pulpitos", "16/12", "14:25hs"), _scp("Dep. Huergo", "San Martín de Carhué Blanco", "16/12", "13:30hs") ],
+            [ _scp("Villa Mitre Tricolor", "San Martín de Carhué Blanco", "17/12", "8hs"), _scp("Los Pulpitos", "Dep. Huergo", "17/12", "9:10hs") ]
+          ]
+        },
+        { id: "D", equipos: [["Villa Mitre Fortín", "villamitre"], ["San Martín de Carhué Rojo", ""], ["Club del Valle", ""], ["Gimnasia de Necochea", ""]],
+          fechas: [
+            [ _scp("San Martín de Carhué Rojo", "Gimnasia de Necochea", "15/12", "7hs"), _scp("Villa Mitre Fortín", "Club del Valle", "15/12", "7:55hs") ],
+            [ _scp("Villa Mitre Fortín", "San Martín de Carhué Rojo", "16/12", "12:25hs"), _scp("Club del Valle", "Gimnasia de Necochea", "16/12", "13:30hs") ],
+            [ _scp("Villa Mitre Fortín", "Gimnasia de Necochea", "17/12", "9hs"), _scp("San Martín de Carhué Rojo", "Club del Valle", "17/12", "10:05hs") ]
+          ]
+        },
+        { id: "G", equipos: [["La Armonía", "laarmonia"], ["Independiente de Lobería", ""], ["Mataderos", ""]],
+          fechas: [
+            [ _scp("La Armonía", "Mataderos", "15/12", "7:55hs"), _scp("Independiente de Lobería", "Ministerio", "15/12", "12:05hs") ],
+            [ _scp("La Armonía", "Villa Díaz Vélez Naranja", "16/12", "11:20hs"), _scp("Independiente de Lobería", "Mataderos", "16/12", "13:10hs") ],
+            [ _scp("La Armonía", "Independiente de Lobería", "17/12", "9hs"), _scp("Cipolletti", "Mataderos", "17/12", "14:25hs") ]
+          ]
+        }
+    ]},
+    c2016: { nombre: "2016", grupos: [
+        { id: "A", equipos: [["Bella Vista", "bellavista"], ["Argentinos Jrs. de Neuquén", ""], ["Selectivo Moreno", ""], ["Beto Ávalos Granate", ""]],
+          fechas: [
+            [ _scp("Selectivo Moreno", "Beto Ávalos Granate", "15/12", "15hs"), _scp("Bella Vista", "Argentinos Jrs. de Neuquén", "15/12", "16hs") ],
+            [ _scp("Bella Vista", "Selectivo Moreno", "16/12", "7hs"), _scp("Argentinos Jrs. de Neuquén", "Beto Ávalos Granate", "16/12", "10hs") ],
+            [ _scp("Bella Vista", "Beto Ávalos Granate", "17/12", "15hs"), _scp("Selectivo Moreno", "Argentinos Jrs. de Neuquén", "17/12", "15hs") ]
+          ]
+        }
+    ]}
+};
+
+
+let formatoSurCup = 'f11';
+let catSurCup = 'c2010';
+let vistaSurCup = 'grupos';
+
+function _scp(l, v, dia, hora, gl, gv) {
+    return { l, v, dia, hora, gl: gl === undefined ? null : gl, gv: gv === undefined ? null : gv, goles_l: [], goles_v: [] };
+}
+
+// Los grupos y partidos son los mismos para Fútbol 11 y Fútbol 9.
+// Si más adelante difieren, reemplazá una de las dos referencias por sus propios datos.
+const BD_SURCUP = { f11: BD_SURCUP_CATEGORIAS, f9: BD_SURCUP_CATEGORIAS };
+
+function _posSurCup(grupo) {
+    const filas = grupo.equipos.map(([n, cl], i) => ({ n, cl, i, pj: 0, pg: 0, pe: 0, pp: 0, gf: 0, gc: 0, pts: 0 }));
+    const buscar = n => filas.find(f => f.n === n);
+    const sumar = (f, gf, gc) => {
+        f.pj++; f.gf += gf; f.gc += gc;
+        if (gf > gc) { f.pg++; f.pts += 3; } else if (gf === gc) { f.pe++; f.pts += 1; } else { f.pp++; }
+    };
+    grupo.fechas.forEach(fecha => fecha.forEach(p => {
+        if (p.gl === null || p.gv === null) return;
+        const a = buscar(p.l), b = buscar(p.v);
+        if (a) sumar(a, p.gl, p.gv);
+        if (b) sumar(b, p.gv, p.gl);
+    }));
+    return filas.sort((x, y) => y.pts - x.pts || (y.gf - y.gc) - (x.gf - x.gc) || y.gf - x.gf || x.i - y.i);
+}
+
+function _grupoSurCup(grupo) {
+    const claseDe = n => (grupo.equipos.find(e => e[0] === n) || [])[1] || '';
+    const escudo = (cl, lado) => cl ? `<div class="escudo ${cl}" style="display:inline-block;vertical-align:middle;margin-${lado}:4px;"></div>` : '';
+    let h = `<div class="header-t">GRUPO ${grupo.id}</div>`;
+    h += `<table><thead><tr><th style="width:25px;">#</th><th style="text-align:left;padding-left:8px;">Equipo</th><th class="c-stat">PJ</th><th class="c-stat">PG</th><th class="c-stat">PE</th><th class="c-stat">PP</th><th class="c-stat">GF</th><th class="c-stat">GC</th><th class="c-stat">Dif</th><th class="c-stat">Pts</th></tr></thead><tbody>`;
+    _posSurCup(grupo).forEach((e, i) => {
+        h += `<tr class="${i < 2 ? 'p-playoff' : ''}">
+            <td class="c-pos">${i + 1}</td>
+            <td class="c-equipo">${escudo(e.cl, 'right')}${e.n}</td>
+            <td class="c-stat">${e.pj}</td><td class="c-stat">${e.pg}</td><td class="c-stat">${e.pe}</td><td class="c-stat">${e.pp}</td>
+            <td class="c-stat">${e.gf}</td><td class="c-stat">${e.gc}</td><td class="c-stat">${e.gf - e.gc}</td>
+            <td class="c-stat"><b>${e.pts}</b></td>
+        </tr>`;
+    });
+    h += `</tbody></table>`;
+    h += `<div class="header-t" style="background:#1a4a2e;font-size:11px;margin-top:10px;">FIXTURE</div>`;
+    grupo.fechas.forEach((fecha, k) => {
+        h += `<div style="font-size:10px;font-weight:bold;background:#eee;padding:4px 8px;">FECHA ${k + 1}</div><table>`;
+        fecha.forEach(p => {
+            const jugado = p.gl !== null && p.gv !== null;
+            const centro = jugado ? `${p.gl} - ${p.gv}` : `<span style="font-size:9px;color:#888;font-weight:normal;">${p.dia}<br>${p.hora}</span>`;
+            h += `<tr>
+                <td class="c-loc"><span style="direction:ltr;display:inline-flex;align-items:center;justify-content:flex-end;width:100%;">${p.l} ${escudo(claseDe(p.l), 'left')}</span></td>
+                <td class="c-res">${centro}</td>
+                <td class="c-vis">${escudo(claseDe(p.v), 'right')} ${p.v}</td>
+            </tr>`;
+        });
+        h += `</table>`;
+    });
+    return h;
+}
+
+function generarSurCup() {
+    const pill = (activo, grande) => `font-size:${grande ? 10 : 9}px;padding:${grande ? '4px 12px' : '3px 10px'};border:1px solid #1a4a2e;border-radius:${grande ? 12 : 10}px;cursor:pointer;${grande ? 'font-weight:bold;' : ''}background:${activo ? '#1a4a2e' : '#fff'};color:${activo ? '#fff' : '#1a4a2e'};`;
+    const cats = BD_SURCUP[formatoSurCup];
+    if (!cats[catSurCup]) catSurCup = Object.keys(cats)[0];
+    const rerender = `document.getElementById('contenido').innerHTML=generarSurCup()`;
+
+    let html = `<div class="header-t" style="font-size:14px;text-align:center;padding:12px;background:#1a4a2e;color:#fff;">🏆 SUR CUP INTERNACIONAL</div>`;
+
+    html += `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">
+        <button onclick="formatoSurCup='f11';${rerender}" style="${pill(formatoSurCup === 'f11', true)}">Fútbol 11</button>
+        <button onclick="formatoSurCup='f9';${rerender}" style="${pill(formatoSurCup === 'f9', true)}">Fútbol 9</button>
+    </div>`;
+
+    html += `<div style="display:flex;flex-wrap:wrap;gap:6px;padding:8px 8px 4px;">`;
+    Object.keys(cats).forEach(k => {
+        html += `<button onclick="catSurCup='${k}';${rerender}" style="${pill(catSurCup === k, false)}">${cats[k].nombre}</button>`;
+    });
+    html += `</div>`;
+
+    html += `<div style="display:flex;gap:6px;padding:4px 8px 8px;border-bottom:1px solid #eee;">
+        <button onclick="vistaSurCup='grupos';${rerender}" style="${pill(vistaSurCup === 'grupos', false)}">Fase de Grupos</button>
+        <button onclick="vistaSurCup='playoffs';${rerender}" style="${pill(vistaSurCup === 'playoffs', false)}">Playoffs</button>
+    </div>`;
+
+    const nombreFormato = formatoSurCup === 'f11' ? 'FÚTBOL 11' : 'FÚTBOL 9';
+    if (vistaSurCup === 'playoffs') {
+        html += `<div class="header-t">PLAYOFFS — ${nombreFormato} — ${cats[catSurCup].nombre}</div>`;
+        html += `<div class="msg-prox">PRÓXIMAMENTE</div>`;
+        return html;
+    }
+    html += `<div class="header-t" style="background:#333;">FASE DE GRUPOS — ${nombreFormato} — ${cats[catSurCup].nombre}</div>`;
+    cats[catSurCup].grupos.forEach(g => { html += _grupoSurCup(g); });
+    return html;
 }
