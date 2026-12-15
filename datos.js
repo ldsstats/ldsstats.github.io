@@ -1948,7 +1948,7 @@ BD_FIXTURES.segundafemenino.reserva.find(f => f.fecha === 27).partidos.forEach(p
 });
 
 
-let diaSeleccionadoHome = "2026-12-13"; 
+let diaSeleccionadoHome = "2026-12-15"; 
 let mercadoPasesAbierto = false;
 
 function toggleMercadoPasesHome() {
@@ -1976,44 +1976,111 @@ function generarHome() {
     const agenda = [
 
 
-     { id: "2026-12-08", label: "MAR 08/12", torneos: [
-            { nombre: "SENIOR - CLAUSURA - FINAL", cat: "seniorclausura", torLink: "seniorclausura", noAutoResult: true, partidos: [
-            {l:"Libertad", v:"Pacífico (C)", hora:"18:00", gl:2, gv:2, pen_l:3, pen_v:4, claseL:"libertad", claseV:"pacificoc",nota:"en cancha de San Francisco"},
+     { id: "2026-12-15", label: "MAR 15/12", torneos: [
+            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2010", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Acarsur de Perú", hora:"15:20", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Vélez Sarsfield", hora:"16:25", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Juventud Unida", v:"Mataderos", hora:"09:55", gl:null, gv:null, claseL:"juventudunida", claseV:"aconfirmar"},
+            {l:"Rosario PB", v:"Fútbol Tenis Club", hora:"12:05", gl:null, gv:null, claseL:"rosariopb", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Unión de Arroyo Seco", hora:"12:05", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Club del Valle", hora:"13:10", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Esporte Clube de Brasil", hora:"11:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Club Villa del Parque B", hora:"11:00", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Unión Deportiva de Tres Lomas", hora:"11:00", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista B", v:"Proyección de Venezuela", hora:"08:50", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Ministerio", hora:"09:55", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Villa Mitre Tricolor", v:"Dep. Huergo", hora:"09:55", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Club Villa del Parque", hora:"14:15", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Villa Mitre Tricolor", v:"Dep. Huergo", hora:"07:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"River Plate", hora:"07:55", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Club del Valle", hora:"07:55", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Mataderos", hora:"07:55", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Argentinos de Juniors de Neuquén", hora:"16:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
-     { id: "2026-12-11", label: "VIE 11/12", torneos: [
-            { nombre: "PROMOCIÓN - PARTIDO DEFINITIVO", cat: "oficial", torLink: "oficial", noAutoResult: true, partidos: [
-            {l:"Comercial", v:"Sporting", hora:"18:30", gl:0, gv:2, claseL:"comercial", claseV:"sporting",nota:"El ganador jugará la Primera División A la temporada 2027 y el perdedor estará en el Promocional"},
+     { id: "2026-12-16", label: "MIÉ 16/12", torneos: [
+            { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2010", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Gimnasia de Necochea", hora:"15:20", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Ministerio", hora:"10:15", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Juventud Unida", v:"Huracán de Necochea Rojo", hora:"09:10", gl:null, gv:null, claseL:"juventudunida", claseV:"aconfirmar"},
+            {l:"Rosario PB", v:"Club Villa del Parque", hora:"10:15", gl:null, gv:null, claseL:"rosariopb", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Patagonia", hora:"10:15", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Unión Güemes", hora:"10:15", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Proyección de Venezuela", hora:"07:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Academia Maracanazo Chocontá", hora:"07:00", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Club Villa del Parque A", hora:"07:00", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista B", v:"Sao Caetano de Brasil", hora:"08:05", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
+            {l:"Villa Mitre Tricolor", v:"Club del Valle A", hora:"11:20", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Los Santos de Mendoza", hora:"11:20", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Figuritas de Chile", hora:"14:25", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Villa Díaz Vélez Naranja", hora:"11:20", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"San Martín de Carhué Rojo", hora:"12:25", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Beto Ávalos Granate", hora:"13:30", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Villa Mitre Tricolor", v:"Los Pulpitos", hora:"14:25", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Selectivo Moreno", hora:"07:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
-     { id: "2026-12-12", label: "SÁB 12/12", torneos: [
-            { nombre: "COPA LAUTARO MARTÍNEZ - FINALES - CATEGORÍA 2012", cat: "copalautaro", torLink: "copalautaro", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Olimpo", hora:"08:00", gl:2, gv:2, pen_l:3, pen_v:5, claseL:"liniers", claseV:"olimpo",nota:"3° Puesto - Copa Oro"},
-            {l:"Fortín Club", v:"Villa Mitre", hora:"08:00", gl:0, gv:1, claseL:"fortinclub", claseV:"villamitre",nota:"Final - Copa Plata"},
-            {l:"Sporting", v:"Liniers C", hora:"08:00", gl:5, gv:1, claseL:"sporting", claseV:"liniersc",nota:"Final - Copa Estímulo"},
-            {l:"Liniers D", v:"Tiro Federal B", hora:"08:00", gl:0, gv:2, claseL:"liniersd", claseV:"tirofederal",nota:"3° Puesto - Copa Estímulo"},
-            {l:"Racing Club", v:"Belgrano", hora:"09:30", gl:2, gv:2, pen_l:3, pen_v:2, claseL:"racingclub", claseV:"belgranocba",nota:"Final - Copa Oro"},
-            {l:"Tiro Federal", v:"Liniers B", hora:"09:30", gl:2, gv:2, pen_l:4, pen_v:2, claseL:"tirofederal", claseV:"liniersb",nota:"3° Puesto - Copa Plata"},
-            {l:"Ascasubi", v:"Olimpo B", hora:"11:00", gl:1, gv:1, pen_l:4, pen_v:3, claseL:"ascasubi", claseV:"olimpob",nota:"Final - Copa Bronce"},
-            {l:"San Francisco", v:"Rosario PB", hora:"11:00", gl:2, gv:2, pen_l:5, pen_v:3, claseL:"sanfrancisco", claseV:"rosariopb",nota:"3° Puesto - Copa Bronce"},
+     { id: "2026-12-17", label: "JUE 17/12", torneos: [
+            { nombre: "SUR CUP - FECHA 3 - CATEGORÍA 2010", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Club Villa del Parque", hora:"15:25", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
             ]},
-            { nombre: "COPA LAUTARO MARTÍNEZ - FINALES - CATEGORÍA 2010", cat: "copalautaro", torLink: "copalautaro", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Villa Mitre", hora:"08:00", gl:0, gv:0, pen_l:0, pen_v:2, claseL:"liniers", claseV:"villamitre",nota:"3° Puesto - Copa Oro"},
-            {l:"Olimpo C", v:"Olimpo", hora:"09:30", gl:4, gv:2, claseL:"olimpoc", claseV:"olimpo",nota:"3° Puesto - Copa Plata"},
-            {l:"Juventud Unida", v:"Olimpo B", hora:"09:30", gl:1, gv:4, claseL:"juventudunida", claseV:"olimpob",nota:"Final - Copa Estímulo"},
-            {l:"Sporting", v:"Liniers C", hora:"09:30", gl:0, gv:2, claseL:"sporting", claseV:"liniersc",nota:"3° Puesto- Copa Estímulo"},
-            {l:"Racing Club", v:"Tiro Federal B", hora:"11:00", gl:2, gv:0, claseL:"racingclub", claseV:"tirofederalb",nota:"Final - Copa Oro"},
-            {l:"Bella Vista", v:"Rosario PB", hora:"11:00", gl:1, gv:1, pen_l:6, pen_v:7, claseL:"bellavista", claseV:"rosariopb",nota:"Final - Copa Bronce"},
-            {l:"Tiro Federal", v:"Liniers B", hora:"11:00", gl:2, gv:2, pen_l:2, pen_v:4, claseL:"tirofederal", claseV:"liniersb",nota:"3° Puesto - Copa Bronce"},
-            {l:"San Francisco", v:"Belgrano", hora:"12:30", gl:0, gv:1, claseL:"sanfrancisco", claseV:"belgranocba",nota:"Final - Copa Plata"},
+            { nombre: "SUR CUP - FECHA 3 - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Huracán de Necochea", hora:"13:30", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 3 - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Liniers", v:"Gimnasia de Necochea", hora:"10:00", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Dep. Tobal", hora:"11:05", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Juventud Unida", v:"Guillermo Brown", hora:"11:10", gl:null, gv:null, claseL:"juventudunida", claseV:"aconfirmar"},
+            {l:"Rosario PB", v:"Santamarina", hora:"13:20", gl:null, gv:null, claseL:"rosariopb", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 3 - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Beto Ávalos Blanco", hora:"11:20", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Rivadavia", hora:"12:15", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Ministerio", hora:"13:15", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 3 - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Villa Mitre Tricolor", v:"Gimnasia de Necochea", hora:"07:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Beto Ávalos", hora:"07:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista B", v:"Rivadavia", hora:"08:05", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Unión de Arroyo Seco", hora:"08:05", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 3 - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+           {l:"Villa Mitre Tricolor", v:"San Martín de Carhué Blanco", hora:"08:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Independiente de Lobería", hora:"09:00", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Gimnasia de Necochea", hora:"09:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Unión FC Totoras", hora:"09:10", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - FECHA 3- CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Beto Ávalos Granate", hora:"15:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
-     { id: "2026-12-13", label: "DOM 13/12", torneos: [
-            { nombre: "FEDERAL A - REVÁLIDA - FINAL VUELTA", cat: "federala", torLink: "federala", noAutoResult: true, partidos: [
-            {l:"Cipolletti", v:"Olimpo", hora:"17:00", gl:2, gv:0, claseL:"cipolletti", claseV:"olimpo",nota:"Ida: 1-0"},
-            ]},
-            { nombre: "REGIONAL FEDERAL AMATEUR - REGIÓN PATAGÓNICA - VUELTA (HURACÁN)", cat: "regamateurtemporada", torLink: "regamateurtemporada", noAutoResult: true, partidos: [
-            {l:"Alianza Cutral Có", v:"Escorpión de Río Gallegos", hora:"17:00", gl:4, gv:0, claseL:"aconfirmar", claseV:"aconfirmar",nota:"Ida: 3-0 - El ganador jugará la final por el ascenso ante Huracán de White"},
+     { id: "2026-12-20", label: "DOM 20/12", torneos: [
+            { nombre: "REGIONAL FEDERAL AMATEUR - FINAL - PARTIDO ÚNICO", cat: "regamateurtemporada", torLink: "regamateurtemporada", noAutoResult: true, partidos: [
+            {l:"Huracán", v:"Alianza Cutral Có", hora:"17:00", gl:null, gv:null, claseL:"huracan", claseV:"alianzacc",nota:"Ida: 3-0 - El ganador jugará la final por el ascenso ante Huracán de White"},
             ]},
        ]},
     ];

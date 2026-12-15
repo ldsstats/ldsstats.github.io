@@ -197,6 +197,8 @@ tr[onclick]:hover td { background-color: #e8f5e9 !important; }
 .barriounion { background: linear-gradient(45deg, #FE0000 30%, white 30%, white 70%, #003399 70%); }
 .yabrudense { background-color: #FFFFFF; display:inline-flex; align-items:center; justify-content:center; }
 .yabrudense::after { content: "🦅"; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); font-size: 9px; }
+.alianzacc { background-color: #11b1bd; display:inline-flex; align-items:center; justify-content:center; }
+.alianzacc::after { content: "🐔"; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); font-size: 9px; }
 
 
 /* MENÚ DESPLEGABLE */
