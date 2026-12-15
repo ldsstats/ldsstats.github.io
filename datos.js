@@ -1978,36 +1978,33 @@ function generarHome() {
 
      { id: "2026-12-15", label: "MAR 15/12", torneos: [
             { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2010", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"La Armonía", v:"Acarsur de Perú", hora:"15:20", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
-            ]},
-            { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Vélez Sarsfield", hora:"16:25", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Acarsur de Perú", hora:"15:20", gl:2, gv:0, claseL:"laarmonia", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Juventud Unida", v:"Mataderos", hora:"09:55", gl:null, gv:null, claseL:"juventudunida", claseV:"aconfirmar"},
-            {l:"Rosario PB", v:"Fútbol Tenis Club", hora:"12:05", gl:null, gv:null, claseL:"rosariopb", claseV:"aconfirmar"},
-            {l:"La Armonía", v:"Unión de Arroyo Seco", hora:"12:05", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
-            {l:"Liniers", v:"Club del Valle", hora:"13:10", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            {l:"Juventud Unida", v:"Mataderos", hora:"09:55", gl:0, gv:3, claseL:"juventudunida", claseV:"aconfirmar"},
+            {l:"Rosario PB", v:"Fútbol Tenis Club", hora:"12:05", gl:3, gv:1, claseL:"rosariopb", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Unión de Arroyo Seco", hora:"12:05", gl:0, gv:4, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Club del Valle", hora:"13:10", gl:4, gv:0, claseL:"liniers", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Esporte Clube de Brasil", hora:"11:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
-            {l:"La Armonía", v:"Club Villa del Parque B", hora:"11:00", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
-            {l:"Liniers", v:"Unión Deportiva de Tres Lomas", hora:"11:00", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Esporte Clube de Brasil", hora:"11:00", gl:0, gv:2, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Club Villa del Parque B", hora:"11:00", gl:3, gv:0, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Unión Deportiva de Tres Lomas", hora:"11:00", gl:4, gv:0, claseL:"liniers", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista B", v:"Proyección de Venezuela", hora:"08:50", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
-            {l:"Bella Vista", v:"Ministerio", hora:"09:55", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
-            {l:"Villa Mitre Tricolor", v:"Dep. Huergo", hora:"09:55", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
-            {l:"Villa Mitre Fortín", v:"Club Villa del Parque", hora:"14:15", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista B", v:"Proyección de Venezuela", hora:"08:50", gl:1, gv:2, claseL:"bellavistab", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Ministerio", hora:"09:55", gl:5, gv:0, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Villa Mitre Tricolor", v:"Dep. Huergo", hora:"09:55", gl:0, gv:4, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Club Villa del Parque", hora:"14:15", gl:2, gv:0, claseL:"villamitre", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Villa Mitre Tricolor", v:"Dep. Huergo", hora:"07:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
-            {l:"Bella Vista", v:"River Plate", hora:"07:55", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
-            {l:"Villa Mitre Fortín", v:"Club del Valle", hora:"07:55", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
-            {l:"La Armonía", v:"Mataderos", hora:"07:55", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Villa Mitre Tricolor", v:"Dep. Huergo", hora:"07:00", gl:0, gv:6, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"River Plate", hora:"07:55", gl:0, gv:6, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Club del Valle", hora:"07:55", gl:3, gv:1, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Mataderos", hora:"07:55", gl:0, gv:5, claseL:"laarmonia", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FECHA 1 - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Argentinos de Juniors de Neuquén", hora:"16:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Argentinos de Juniors de Neuquén", hora:"16:00", gl:1, gv:0, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
      { id: "2026-12-16", label: "MIÉ 16/12", torneos: [
@@ -2016,6 +2013,7 @@ function generarHome() {
             ]},
             { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Bella Vista", v:"Ministerio", hora:"10:15", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Vélez Sarsfield", hora:"16:25", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar",nota:"<b>Válido por la fecha 1</b>"},
             ]},
             { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Juventud Unida", v:"Huracán de Necochea Rojo", hora:"09:10", gl:null, gv:null, claseL:"juventudunida", claseV:"aconfirmar"},
@@ -28092,7 +28090,7 @@ const BD_SURCUP_CATEGORIAS = {
     c2010: { nombre: "2010", grupos: [
         { id: "D", equipos: [["La Armonía", "laarmonia"], ["Gimnasia de Necochea", ""], ["Acarsur de Perú", ""]],
           fechas: [
-            [ _scp("Acarsur de Perú", "La Armonía", "15/12", "15:20hs"), _scp("Unión Deportiva de Tres Lomas", "Gimnasia de Necochea", "15/12", "16:25hs") ],
+            [ _scp("Acarsur de Perú", "La Armonía", "15/12", "15:20hs", 0,2), _scp("Unión Deportiva de Tres Lomas", "Gimnasia de Necochea", "15/12", "16:25hs", 0,3) ],
             [ _scp("La Armonía", "Gimnasia de Necochea", "16/12", "15:20hs"), _scp("Chocontá de Colombia", "Acarsur de Perú", "16/12", "17hs") ],
             [ _scp("La Armonía", "Club Villa del Parque", "17/12", "15:25hs"), _scp("Acarsur de Perú", "Gimnasia de Necochea", "17/12", "16:35hs") ]
           ]
@@ -28101,7 +28099,7 @@ const BD_SURCUP_CATEGORIAS = {
     c2011: { nombre: "2011", grupos: [
         { id: "A", equipos: [["Bella Vista", "bellavista"], ["Vélez Sarsfield", ""], ["Huracán de Necochea", ""], ["Ministerio", ""]],
           fechas: [
-            [ _scp("Ministerio", "Huracán de Necochea", "15/12", "13:10hs"), _scp("Bella Vista", "Vélez Sarsfield", "15/12", "16:25hs") ],
+            [ _scp("Ministerio", "Huracán de Necochea", "15/12", "13:10hs", 1,0), _scp("Bella Vista", "Vélez Sarsfield", "16/12", "17:00hs") ],
             [ _scp("Bella Vista", "Ministerio", "16/12", "10:15hs"), _scp("Vélez Sarsfield", "Huracán de Necochea", "16/12", "12:25hs") ],
             [ _scp("Bella Vista", "Huracán de Necochea", "17/12", "13:30hs"), _scp("Ministerio", "Vélez Sarsfield", "17/12", "15:20hs") ]
           ]
@@ -28110,28 +28108,28 @@ const BD_SURCUP_CATEGORIAS = {
     c2012: { nombre: "2012", grupos: [
         { id: "C", equipos: [["Liniers", "liniers"], ["Gimnasia de Necochea", ""], ["Club del Valle", ""], ["Unión Güemes", ""]],
           fechas: [
-            [ _scp("Liniers", "Club del Valle", "15/12", "13:10hs"), _scp("Gimnasia de Necochea", "Unión Güemes", "15/12", "14:15hs") ],
+            [ _scp("Liniers", "Club del Valle", "15/12", "13:10hs", 4,0), _scp("Gimnasia de Necochea", "Unión Güemes", "15/12", "14:15hs", 0,3) ],
             [ _scp("Club del Valle", "Gimnasia de Necochea", "16/12", "9:10hs"), _scp("Liniers", "Unión Güemes", "16/12", "10:15hs") ],
             [ _scp("Liniers", "Gimnasia de Necochea", "17/12", "10hs"), _scp("Club del Valle", "Unión Güemes", "17/12", "11hs") ]
           ]
         },
         { id: "D", equipos: [["La Armonía", "laarmonia"], ["Unión de Arroyo Seco", ""], ["Patagonia", ""], ["Deportivo Tobal", ""]],
           fechas: [
-            [ _scp("La Armonía", "Unión de Arroyo Seco", "15/12", "12:05hs"), _scp("Patagonia", "Deportivo Tobal", "15/12", "13:10hs") ],
+            [ _scp("La Armonía", "Unión de Arroyo Seco", "15/12", "12:05hs", 0,4), _scp("Patagonia", "Deportivo Tobal", "15/12", "13:10hs", 0,1) ],
             [ _scp("Unión de Arroyo Seco", "Deportivo Tobal", "16/12", "9:10hs"), _scp("La Armonía", "Patagonia", "16/12", "10:15hs") ],
             [ _scp("La Armonía", "Deportivo Tobal", "17/12", "11:05hs"), _scp("Unión de Arroyo Seco", "Patagonia", "17/12", "12:05hs") ]
           ]
         },
         { id: "E", equipos: [["Juventud Unida", "juventudunida"], ["Huracán de Necochea Rojo", ""], ["Mataderos", ""], ["Guillermo Brown", ""]],
           fechas: [
-            [ _scp("Juventud Unida", "Mataderos", "15/12", "9:55hs"), _scp("Guillermo Brown", "Huracán de Necochea Rojo", "15/12", "11hs") ],
+            [ _scp("Juventud Unida", "Mataderos", "15/12", "9:55hs", 0,3), _scp("Guillermo Brown", "Huracán de Necochea Rojo", "15/12", "11hs", 2,1) ],
             [ _scp("Juventud Unida", "Huracán de Necochea Rojo", "16/12", "9:10hs"), _scp("Guillermo Brown", "Mataderos", "16/12", "9:10hs") ],
             [ _scp("Mataderos", "Huracán de Necochea Rojo", "17/12", "10:05hs"), _scp("Juventud Unida", "Guillermo Brown", "17/12", "11:10hs") ]
           ]
         },
         { id: "F", equipos: [["Rosario PB", "rosariopb"], ["Club Villa del Parque", ""], ["Fútbol Tenis Club", ""]],
           fechas: [
-            [ _scp("Rosario PB", "Fútbol Tenis Club", "15/12", "12:05hs"), _scp("Club Villa del Parque", "Villa Díaz Vélez", "15/12", "13:10hs") ],
+            [ _scp("Rosario PB", "Fútbol Tenis Club", "15/12", "12:05hs", 3,1), _scp("Club Villa del Parque", "Villa Díaz Vélez", "15/12", "13:10hs", 0,1) ],
             [ _scp("Fútbol Tenis Club", "Defensores de Viedma", "16/12", "8:05hs"), _scp("Rosario PB", "Club Villa del Parque", "16/12", "10:15hs") ],
             [ _scp("Fútbol Tenis Club", "Club Villa del Parque", "17/12", "12:15hs"), _scp("Rosario PB", "Santamarina", "17/12", "13:20hs") ]
           ]
@@ -28140,21 +28138,21 @@ const BD_SURCUP_CATEGORIAS = {
     c2013: { nombre: "2013", grupos: [
         { id: "A", equipos: [["Bella Vista", "bellavista"], ["Beto Ávalos Blanco", ""], ["Esporte Clube de Brasil", ""], ["Proyección de Venezuela", ""]],
           fechas: [
-            [ _scp("Esporte Clube de Brasil", "Bella Vista", "15/12", "11:00hs"), _scp("Proyección de Venezuela", "Beto Ávalos Blanco", "15/12", "12:05hs") ],
+            [ _scp("Esporte Clube de Brasil", "Bella Vista", "15/12", "11:00hs", 2,0), _scp("Proyección de Venezuela", "Beto Ávalos Blanco", "15/12", "12:05hs", 3,0) ],
             [ _scp("Bella Vista", "Proyección de Venezuela", "16/12", "7:00hs"), _scp("Esporte Clube de Brasil", "Beto Ávalos Blanco", "16/12", "10:15hs") ],
             [ _scp("Bella Vista", "Beto Ávalos Blanco", "17/12", "11:20hs"), _scp("Esporte Clube de Brasil", "Proyección de Venezuela", "17/12", "13:10hs") ]
           ]
         },
         { id: "D", equipos: [["Liniers", "liniers"], ["Ministerio", ""], ["Club Villa del Parque A", ""], ["Unión Deportiva de Tres Lomas", ""]],
           fechas: [
-            [ _scp("Club Villa del Parque A", "Ministerio", "15/12", "9:55hs"), _scp("Liniers", "Unión Deportiva de Tres Lomas", "15/12", "11:00hs") ],
+            [ _scp("Club Villa del Parque A", "Ministerio", "15/12", "9:55hs", 0,1), _scp("Liniers", "Unión Deportiva de Tres Lomas", "15/12", "11:00hs", 4,0) ],
             [ _scp("Liniers", "Club Villa del Parque A", "16/12", "7hs"), _scp("Unión Deportiva de Tres Lomas", "Ministerio", "16/12", "8:05hs") ],
             [ _scp("Liniers", "Ministerio", "17/12", "13:15hs"), _scp("Club Villa del Parque A", "Unión Deportiva de Tres Lomas", "17/12", "14:15hs") ]
           ]
         },
         { id: "E", equipos: [["La Armonía", "laarmonia"], ["Rivadavia", ""], ["Club Villa del Parque B", ""], ["Academia Maracanazo Chocontá de Colombia", ""]],
           fechas: [
-            [ _scp("Academia Maracanazo Chocontá de Colombia", "Rivadavia", "15/12", "9:55hs"), _scp("La Armonía", "Club Villa del Parque B", "15/12", "11hs") ],
+            [ _scp("Academia Maracanazo Chocontá de Colombia", "Rivadavia", "15/12", "9:55hs", 1,5), _scp("La Armonía", "Club Villa del Parque B", "15/12", "11hs", 3,0) ],
             [ _scp("La Armonía", "Academia Maracanazo Chocontá de Colombia", "16/12", "7hs"), _scp("Club Villa del Parque B", "Rivadavia", "16/12", "8:05hs") ],
             [ _scp("La Armonía", "Rivadavia", "17/12", "12:15hs"), _scp("Academia Maracanazo Chocontá de Colombia", "Club Villa del Parque B", "17/12", "13:20hs") ]
           ]
@@ -28163,28 +28161,28 @@ const BD_SURCUP_CATEGORIAS = {
     c2014: { nombre: "2014", grupos: [
         { id: "A", equipos: [["Bella Vista A", "bellavista"], ["Ministerio", ""], ["Figuritas de Chile", ""], ["Beto Ávalos", ""]],
           fechas: [
-            [ _scp("Bella Vista A", "Ministerio", "15/12", "9:55hs"), _scp("Figuritas de Chile", "Beto Ávalos", "15/12", "9:55hs") ],
+            [ _scp("Bella Vista A", "Ministerio", "15/12", "9:55hs", 5,0), _scp("Figuritas de Chile", "Beto Ávalos", "15/12", "9:55hs", 2,0) ],
             [ _scp("Bella Vista A", "Figuritas de Chile", "16/12", "14:25hs"), _scp("Ministerio", "Beto Ávalos", "16/12", "12:25hs") ],
             [ _scp("Bella Vista A", "Beto Ávalos", "17/12", "7hs"), _scp("Ministerio", "Figuritas de Chile", "17/12", "7hs") ]
           ]
         },
         { id: "B", equipos: [["Bella Vista B", "bellavistab"], ["Sao Caetano de Brasil", ""], ["Rivadavia", ""], ["Proyección de Venezuela", ""]],
           fechas: [
-            [ _scp("Bella Vista B", "Proyección de Venezuela", "15/12", "8:50hs"), _scp("Sao Caetano de Brasil", "Rivadavia", "15/12", "8:50hs") ],
+            [ _scp("Bella Vista B", "Proyección de Venezuela", "15/12", "8:50hs", 1,2), _scp("Sao Caetano de Brasil", "Rivadavia", "15/12", "8:50hs", 0,4) ],
             [ _scp("Bella Vista B", "Sao Caetano de Brasil", "16/12", "8:05hs"), _scp("Proyección de Venezuela", "Rivadavia", "16/12", "11:20hs") ],
             [ _scp("Bella Vista B", "Rivadavia", "17/12", "8:05hs"), _scp("Sao Caetano de Brasil", "Proyección de Venezuela", "17/12", "8:05hs") ]
           ]
         },
         { id: "C", equipos: [["Villa Mitre Tricolor", "villamitre"], ["Club del Valle A", ""], ["Deportivo Huergo", ""], ["Gimnasia de Necochea", ""]],
           fechas: [
-            [ _scp("Club del Valle A", "Gimnasia de Necochea", "15/12", "8:50hs"), _scp("Villa Mitre Tricolor", "Deportivo Huergo", "15/12", "9:55hs") ],
+            [ _scp("Club del Valle A", "Gimnasia de Necochea", "15/12", "8:50hs", 1,1), _scp("Villa Mitre Tricolor", "Deportivo Huergo", "15/12", "9:55hs", 0,4) ],
             [ _scp("Villa Mitre Tricolor", "Club del Valle A", "16/12", "11:20hs"), _scp("Deportivo Huergo", "Gimnasia de Necochea", "16/12", "12:25hs") ],
             [ _scp("Villa Mitre Tricolor", "Gimnasia de Necochea", "17/12", "7hs"), _scp("Club del Valle A", "Deportivo Huergo", "17/12", "7hs") ]
           ]
         },
         { id: "D", equipos: [["Villa Mitre Fortín", "villamitre"], ["Unión de Arroyo Seco", ""], ["Los Santos de Mendoza", ""]],
           fechas: [
-            [ _scp("Unión de Arroyo Seco", "Los Santos de Mendoza", "15/12", "8:50hs"), _scp("Villa Mitre Fortín", "Club Villa del Parque", "15/12", "14:15hs") ],
+            [ _scp("Unión de Arroyo Seco", "Los Santos de Mendoza", "15/12", "8:50hs", 2,0), _scp("Villa Mitre Fortín", "Club Villa del Parque", "15/12", "14:15hs", 2,0) ],
             [ _scp("Villa Mitre Fortín", "Los Santos de Mendoza", "16/12", "11:20hs"), _scp("Unión de Arroyo Seco", "Huracán de Necochea", "16/12", "15:50hs") ],
             [ _scp("Villa Mitre Fortín", "Unión de Arroyo Seco", "17/12", "8:05hs"), _scp("Los Santos de Mendoza", "Villa Díaz Vélez", "17/12", "14:25hs") ]
           ]
@@ -28193,28 +28191,28 @@ const BD_SURCUP_CATEGORIAS = {
     c2015: { nombre: "2015", grupos: [
         { id: "A", equipos: [["Bella Vista", "bellavista"], ["River", ""], ["Beto Ávalos Granate", ""], ["Unión FC Totoras", ""]],
           fechas: [
-            [ _scp("Beto Ávalos Granate", "Unión FC Totoras", "15/12", "7hs"), _scp("Bella Vista", "River", "15/12", "7:55hs") ],
+            [ _scp("Beto Ávalos Granate", "Unión FC Totoras", "15/12", "7hs", 3,1), _scp("Bella Vista", "River", "15/12", "7:55hs", 0,6) ],
             [ _scp("Bella Vista", "Beto Ávalos Granate", "16/12", "13:30hs"), _scp("River", "Unión FC Totoras", "16/12", "15:30hs") ],
             [ _scp("Bella Vista", "Unión FC Totoras", "17/12", "9:10hs"), _scp("River", "Beto Ávalos Granate", "17/12", "9:10hs") ]
           ]
         },
         { id: "C", equipos: [["Villa Mitre Tricolor", "villamitre"], ["Los Pulpitos", ""], ["Dep. Huergo", ""], ["San Martín de Carhué Blanco", ""]],
           fechas: [
-            [ _scp("Villa Mitre Tricolor", "Dep. Huergo", "15/12", "7:00hs"), _scp("Los Pulpitos", "San Martín de Carhué Blanco", "15/12", "7:55hs") ],
+            [ _scp("Villa Mitre Tricolor", "Dep. Huergo", "15/12", "7:00hs", 0,6), _scp("Los Pulpitos", "San Martín de Carhué Blanco", "15/12", "7:55hs", 1,7) ],
             [ _scp("Villa Mitre Tricolor", "Los Pulpitos", "16/12", "14:25hs"), _scp("Dep. Huergo", "San Martín de Carhué Blanco", "16/12", "13:30hs") ],
             [ _scp("Villa Mitre Tricolor", "San Martín de Carhué Blanco", "17/12", "8hs"), _scp("Los Pulpitos", "Dep. Huergo", "17/12", "9:10hs") ]
           ]
         },
         { id: "D", equipos: [["Villa Mitre Fortín", "villamitre"], ["San Martín de Carhué Rojo", ""], ["Club del Valle", ""], ["Gimnasia de Necochea", ""]],
           fechas: [
-            [ _scp("San Martín de Carhué Rojo", "Gimnasia de Necochea", "15/12", "7hs"), _scp("Villa Mitre Fortín", "Club del Valle", "15/12", "7:55hs") ],
+            [ _scp("San Martín de Carhué Rojo", "Gimnasia de Necochea", "15/12", "7hs", 3,1), _scp("Villa Mitre Fortín", "Club del Valle", "15/12", "7:55hs", 3,1) ],
             [ _scp("Villa Mitre Fortín", "San Martín de Carhué Rojo", "16/12", "12:25hs"), _scp("Club del Valle", "Gimnasia de Necochea", "16/12", "13:30hs") ],
             [ _scp("Villa Mitre Fortín", "Gimnasia de Necochea", "17/12", "9hs"), _scp("San Martín de Carhué Rojo", "Club del Valle", "17/12", "10:05hs") ]
           ]
         },
         { id: "G", equipos: [["La Armonía", "laarmonia"], ["Independiente de Lobería", ""], ["Mataderos", ""]],
           fechas: [
-            [ _scp("La Armonía", "Mataderos", "15/12", "7:55hs"), _scp("Independiente de Lobería", "Ministerio", "15/12", "12:05hs") ],
+            [ _scp("La Armonía", "Mataderos", "15/12", "7:55hs", 0,5), _scp("Independiente de Lobería", "Ministerio", "15/12", "12:05hs", 0,1) ],
             [ _scp("La Armonía", "Villa Díaz Vélez Naranja", "16/12", "11:20hs"), _scp("Independiente de Lobería", "Mataderos", "16/12", "13:10hs") ],
             [ _scp("La Armonía", "Independiente de Lobería", "17/12", "9hs"), _scp("Cipolletti", "Mataderos", "17/12", "14:25hs") ]
           ]
@@ -28223,7 +28221,7 @@ const BD_SURCUP_CATEGORIAS = {
     c2016: { nombre: "2016", grupos: [
         { id: "A", equipos: [["Bella Vista", "bellavista"], ["Argentinos Jrs. de Neuquén", ""], ["Selectivo Moreno", ""], ["Beto Ávalos Granate", ""]],
           fechas: [
-            [ _scp("Selectivo Moreno", "Beto Ávalos Granate", "15/12", "15hs"), _scp("Bella Vista", "Argentinos Jrs. de Neuquén", "15/12", "16hs") ],
+            [ _scp("Selectivo Moreno", "Beto Ávalos Granate", "15/12", "15hs", 0,1), _scp("Bella Vista", "Argentinos Jrs. de Neuquén", "15/12", "16hs", 1,0) ],
             [ _scp("Bella Vista", "Selectivo Moreno", "16/12", "7hs"), _scp("Argentinos Jrs. de Neuquén", "Beto Ávalos Granate", "16/12", "10hs") ],
             [ _scp("Bella Vista", "Beto Ávalos Granate", "17/12", "15hs"), _scp("Selectivo Moreno", "Argentinos Jrs. de Neuquén", "17/12", "15hs") ]
           ]
