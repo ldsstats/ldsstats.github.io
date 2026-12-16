@@ -2013,7 +2013,7 @@ function generarHome() {
             ]},
             { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Bella Vista", v:"Ministerio", hora:"10:15", gl:0, gv:1, claseL:"bellavista", claseV:"aconfirmar"},
-            {l:"Bella Vista", v:"Vélez Sarsfield", hora:"16:25", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar",nota:"<b>Válido por la fecha 1</b>"},
+            {l:"Bella Vista", v:"Vélez Sarsfield", hora:"16:25", gl:0, gv:1, claseL:"bellavista", claseV:"aconfirmar",nota:"<b>Válido por la fecha 1</b>"},
             ]},
             { nombre: "SUR CUP - FECHA 2 - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Juventud Unida", v:"Huracán de Necochea Rojo", hora:"09:10", gl:2, gv:2, claseL:"juventudunida", claseV:"aconfirmar"},
@@ -28091,7 +28091,7 @@ const BD_SURCUP_CATEGORIAS = {
         { id: "D", equipos: [["La Armonía", "laarmonia"], ["Gimnasia de Necochea", ""], ["Acarsur de Perú", ""]],
           fechas: [
             [ _scp("Acarsur de Perú", "La Armonía", "15/12", "15:20hs", 0,2), _scp("Unión Deportiva de Tres Lomas", "Gimnasia de Necochea", "15/12", "16:25hs", 0,3) ],
-            [ _scp("La Armonía", "Gimnasia de Necochea", "16/12", "15:20hs", 0,1), _scp("Chocontá de Colombia", "Acarsur de Perú", "16/12", "17hs") ],
+            [ _scp("La Armonía", "Gimnasia de Necochea", "16/12", "15:20hs", 0,1), _scp("Chocontá de Colombia", "Acarsur de Perú", "16/12", "17hs", 2,2) ],
             [ _scp("La Armonía", "Club Villa del Parque", "17/12", "15:25hs"), _scp("Acarsur de Perú", "Gimnasia de Necochea", "17/12", "16:35hs") ]
           ]
         }
@@ -28099,7 +28099,7 @@ const BD_SURCUP_CATEGORIAS = {
     c2011: { nombre: "2011", grupos: [
         { id: "A", equipos: [["Bella Vista", "bellavista"], ["Vélez Sarsfield", ""], ["Huracán de Necochea", ""], ["Ministerio", ""]],
           fechas: [
-            [ _scp("Ministerio", "Huracán de Necochea", "15/12", "13:10hs", 1,0), _scp("Bella Vista", "Vélez Sarsfield", "16/12", "17:00hs") ],
+            [ _scp("Ministerio", "Huracán de Necochea", "15/12", "13:10hs", 1,0), _scp("Bella Vista", "Vélez Sarsfield", "16/12", "17:00hs", 0,1) ],
             [ _scp("Bella Vista", "Ministerio", "16/12", "10:15hs", 0,1), _scp("Vélez Sarsfield", "Huracán de Necochea", "16/12", "12:25hs", 4,1) ],
             [ _scp("Bella Vista", "Huracán de Necochea", "17/12", "13:30hs"), _scp("Ministerio", "Vélez Sarsfield", "17/12", "15:20hs") ]
           ]
