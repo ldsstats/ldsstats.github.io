@@ -2101,7 +2101,7 @@ function generarHome() {
             { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Villa Mitre Fortín", v:"La Armonía", hora:"11:20", gl:null, gv:null, claseL:"villamitre", claseV:"laarmonia"},
             ]},
-            { nombre: "SUR CUP - 1/8 COPA PLATA - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            { nombre: "SUR CUP - 1/8 COPA OLIVER - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Bella Vista", v:"Gimnasia de Necochea", hora:"07:30", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
@@ -2109,7 +2109,7 @@ function generarHome() {
             ]},
        ]},
      { id: "2026-12-19", label: "SÁB 19/12", torneos: [
-            { nombre: "SUR CUP - SEMIS COPA PLATA - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            { nombre: "SUR CUP - SEMIS COPA OLIVER - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Bella Vista", v:"San Martín de Carhué", hora:"18:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
@@ -28277,7 +28277,7 @@ function _scp(l, v, dia, hora, gl, gv) {
 
 // Los grupos y partidos son los mismos para Fútbol 11 y Fútbol 9.
 // Si más adelante difieren, reemplazá una de las dos referencias por sus propios datos.
-const BD_SURCUP = { f11: BD_SURCUP_CATEGORIAS, f9: BD_SURCUP_CATEGORIAS };
+const BD_SURCUP = { f11: BD_SURCUP_CATEGORIAS };
 
 function _posSurCup(grupo) {
     const filas = grupo.equipos.map(([n, cl], i) => ({ n, cl, i, pj: 0, pg: 0, pe: 0, pp: 0, gf: 0, gc: 0, pts: 0 }));
@@ -28335,11 +28335,6 @@ function generarSurCup() {
 
     let html = `<div class="header-t" style="font-size:14px;text-align:center;padding:12px;background:#1a4a2e;color:#fff;">🏆 SUR CUP INTERNACIONAL</div>`;
 
-    html += `<div style="display:flex;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">
-        <button onclick="formatoSurCup='f11';${rerender}" style="${pill(formatoSurCup === 'f11', true)}">Fútbol 11</button>
-        <button onclick="formatoSurCup='f9';${rerender}" style="${pill(formatoSurCup === 'f9', true)}">Fútbol 9</button>
-    </div>`;
-
     html += `<div style="display:flex;flex-wrap:wrap;gap:6px;padding:8px 8px 4px;">`;
     Object.keys(cats).forEach(k => {
         html += `<button onclick="catSurCup='${k}';${rerender}" style="${pill(catSurCup === k, false)}">${cats[k].nombre}</button>`;
@@ -28356,7 +28351,7 @@ function generarSurCup() {
         const dataPO = (BD_SURCUP_PLAYOFFS[formatoSurCup] || {})[catSurCup] || {};
         const copasDisp = ['oro', 'plata'].filter(c => dataPO[c]);
         if (copasDisp.length && !copasDisp.includes(copaSurCup)) copaSurCup = copasDisp[0];
-        const nombresCopa = { oro: '🥇 Copa Oro', plata: '🥈 Copa Plata' };
+        const nombresCopa = { oro: '🥇 Copa Oro', plata: ['c2012', 'c2013', 'c2015'].includes(catSurCup) ? '🥉 Copa Oliver' : '🥈 Copa Plata' };
         if (copasDisp.length) {
             html += `<div style="display:flex;gap:6px;padding:4px 8px 8px;border-bottom:1px solid #eee;">`;
             copasDisp.forEach(c => {
@@ -28442,7 +28437,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
         }
     }
 };
-const BD_SURCUP_PLAYOFFS = { f11: BD_SURCUP_PLAYOFFS_CAT, f9: BD_SURCUP_PLAYOFFS_CAT };
+const BD_SURCUP_PLAYOFFS = { f11: BD_SURCUP_PLAYOFFS_CAT };
 
 function _claseEquipoSurCup(nombre) {
     for (const formato of Object.values(BD_SURCUP)) {
@@ -28461,7 +28456,8 @@ function _playoffsCopaSurCup(copa, bracket) {
     const colorFase = esOro ? '#b8860b' : '#6c7a89';
     const escudo = (cl, lado) => cl ? `<div class="escudo ${cl}" style="display:inline-block;vertical-align:middle;margin-${lado}:4px;"></div>` : '';
     const fases = [['octavos', 'OCTAVOS DE FINAL'], ['cuartos', 'CUARTOS DE FINAL'], ['semis', 'SEMIFINALES'], ['tercero', 'TERCER PUESTO'], ['final', '🏆 FINAL']];
-    let h = `<div class="header-t" style="font-size:13px;text-align:center;padding:10px;background:${colorFase};color:#fff;">${esOro ? '🥇 COPA DE ORO' : '🥈 COPA DE PLATA'}</div>`;
+    const esOliver = ['c2012', 'c2013', 'c2015'].includes(catSurCup);
+    let h = `<div class="header-t" style="font-size:13px;text-align:center;padding:10px;background:${colorFase};color:#fff;">${esOro ? '🥇 COPA DE ORO' : (esOliver ? '🥉 COPA OLIVER' : '🥈 COPA DE PLATA')}</div>`;
     fases.forEach(([k, titulo]) => {
         if (!bracket[k] || bracket[k].length === 0) return;
         h += `<div class="header-t" style="font-size:11px;background:${k === 'final' ? '#7b1a1a' : '#2c6e49'};">${titulo}</div><table>`;
