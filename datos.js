@@ -2078,44 +2078,90 @@ function generarHome() {
        ]},
      { id: "2026-12-18", label: "VIE 18/12", torneos: [
             { nombre: "SUR CUP - 1/4 COPA ORO - CATEGORÍA 2010", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"La Armonía", v:"Alumni Orense", hora:"14:15", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Alumni Orense", hora:"14:15", gl:1, gv:0, claseL:"laarmonia", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - SEMIFINALES COPA PLATA - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Club Atlético Villa del Parque", hora:"07:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Club Atlético Villa del Parque", hora:"07:00", gl:1, gv:1, pen_l:5, pen_v:3, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"La Armonía", v:"Santamarina", hora:"07:00", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
-            {l:"Rosario PB", v:"Brown PM", hora:"08:05", gl:null, gv:null, claseL:"rosariopb", claseV:"aconfirmar"},
-            {l:"Liniers", v:"Vélez Sarsfield", hora:"09:10", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Santamarina", hora:"07:00", gl:0, gv:0, pen_l:8, pen_v:7, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Rosario PB", v:"Brown PM", hora:"08:05", gl:1, gv:1, pen_l:4, pen_v:5, claseL:"rosariopb", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Vélez Sarsfield", hora:"09:10", gl:1, gv:0, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA OLIVER - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Juventud Unida", v:"Fútbol Tenis Club", hora:"17:10", gl:0, gv:1, claseL:"juventudunida", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Maracanazo Chocontá de Colombia", hora:"08:05", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
-            {l:"La Armonía", v:"Ministerio", hora:"10:15", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Maracanazo Chocontá de Colombia", hora:"08:05", gl:6, gv:0, claseL:"liniers", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Ministerio", hora:"10:15", gl:0, gv:3, claseL:"laarmonia", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Villa Mitre Fortín", v:"Club Villa del Parque", hora:"11:20", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
-            {l:"Villa Mitre Tricolor", v:"Club del Valle", hora:"14:35", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
-            {l:"Bella Vista A", v:"Dep. Huergo", hora:"15:40", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
-            {l:"Bella Vista B", v:"Gimnasia de Necochea", hora:"16:45", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Club Villa del Parque", hora:"11:20", gl:2, gv:1, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Villa Mitre Tricolor", v:"Club del Valle", hora:"14:35", gl:1, gv:2, claseL:"villamitre", claseV:"aconfirmar"},
+            {l:"Bella Vista A", v:"Dep. Huergo", hora:"15:40", gl:1, gv:0, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista B", v:"Gimnasia de Necochea", hora:"16:45", gl:2, gv:0, claseL:"bellavistab", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Villa Mitre Fortín", v:"La Armonía", hora:"11:20", gl:null, gv:null, claseL:"villamitre", claseV:"laarmonia"},
+            {l:"Villa Mitre Fortín", v:"La Armonía", hora:"11:20", gl:6, gv:0, claseL:"villamitre", claseV:"laarmonia"},
             ]},
             { nombre: "SUR CUP - 1/8 COPA OLIVER - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Gimnasia de Necochea", hora:"07:30", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Gimnasia de Necochea", hora:"07:30", gl:3, gv:0, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA OLIVER - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Unión FC Totoras", hora:"14:00", gl:0, gv:0, pen_l:5, pen_v:4, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Villa Mitre Tricolor", v:"Proyección de Venezuela", hora:"15:00", gl:0, gv:4, claseL:"villamitre", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Beto Ávalos Blanco", hora:"11:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Beto Ávalos Blanco", hora:"11:00", gl:4, gv:1, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
      { id: "2026-12-19", label: "SÁB 19/12", torneos: [
+            { nombre: "SUR CUP - SEMIS COPA ORO - CATEGORÍA 2010", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Gimnasia de Necochea", hora:"11:10", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA ORO - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Mataderos", hora:"09:00", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Beto Ávalos", hora:"09:00", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA PUERTO QQN - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Rosario PB", v:"Esporte Clube de Brasil", hora:"08:05", gl:null, gv:null, claseL:"rosariopb", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA ORO - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Liniers", v:"Ministerio", hora:"10:05", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            ]},
             { nombre: "SUR CUP - SEMIS COPA OLIVER - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Bella Vista", v:"San Martín de Carhué", hora:"18:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA PUERTO QQN - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"La Armonía", v:"Academia Maracanazo Chocontá", hora:"12:05", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA ORO - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista A", v:"Proyección de Venezuela", hora:"07:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista B", v:"Villa Díaz Vélez", hora:"07:00", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
+            {l:"Villa Mitre Fortín", v:"Unión de Arroyo Seco", hora:"07:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA PUERTO QQN - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Villa Mitre Tricolor", v:"Rivadavia", hora:"07:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - SEMIS COPA ORO - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Villa Mitre Fortín", v:"Guillermo Brown", hora:"08:05", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - SEMIS COPA OLIVER - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Los Pulpitos", hora:"15:30", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/4 COPA PUERTO QQN - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"´La Armonía", v:"Cipolletti", hora:"09:10", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            ]},
+            { nombre: "SUR CUP - 1/8 COPA ORO - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Ministerio Azul", hora:"07:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
      { id: "2026-12-20", label: "DOM 20/12", torneos: [
             { nombre: "REGIONAL FEDERAL AMATEUR - FINAL - PARTIDO ÚNICO", cat: "regamateurtemporada", torLink: "regamateurtemporada", noAutoResult: true, partidos: [
             {l:"Huracán", v:"Alianza Cutral Có", hora:"17:00", gl:null, gv:null, claseL:"huracan", claseV:"alianzacc",nota:"Ida: 3-0 - El ganador jugará la final por el ascenso ante Huracán de White"},
+            ]},
+            { nombre: "SUR CUP - FINAL COPA PLATA - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
+            {l:"Bella Vista", v:"Club Villa del Parque", hora:"11:05", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
     ];
@@ -28349,9 +28395,9 @@ function generarSurCup() {
     const nombreFormato = formatoSurCup === 'f11' ? 'FÚTBOL 11' : 'FÚTBOL 9';
     if (vistaSurCup === 'playoffs') {
         const dataPO = (BD_SURCUP_PLAYOFFS[formatoSurCup] || {})[catSurCup] || {};
-        const copasDisp = ['oro', 'plata'].filter(c => dataPO[c]);
+        const copasDisp = ['oro', 'plata', 'qqn'].filter(c => dataPO[c]);
         if (copasDisp.length && !copasDisp.includes(copaSurCup)) copaSurCup = copasDisp[0];
-        const nombresCopa = { oro: '🥇 Copa Oro', plata: ['c2012', 'c2013', 'c2015'].includes(catSurCup) ? '🥉 Copa Oliver' : '🥈 Copa Plata' };
+        const nombresCopa = { oro: '🥇 Copa Oro', plata: ['c2012', 'c2013', 'c2015'].includes(catSurCup) ? '🥉 Copa Oliver' : '🥈 Copa Plata', qqn: '🏅 Copa Puerto QQN' };
         if (copasDisp.length) {
             html += `<div style="display:flex;gap:6px;padding:4px 8px 8px;border-bottom:1px solid #eee;">`;
             copasDisp.forEach(c => {
@@ -28381,59 +28427,90 @@ function _scpo(l, v, dia, hora, gl, gv, pen_l, pen_v) {
 const BD_SURCUP_PLAYOFFS_CAT = {
     c2010: {
         oro: {
-            cuartos: [ _scpo("La Armonía", "Alumni Orense", "18/12", "14:15hs") ]
+            cuartos: [ _scpo("La Armonía", "Alumni Orense", "18/12", "14:15hs", 1,0) ],
+            semis: [ _scpo("La Armonía", "Gimnasia de Necochea", "19/12", "11:10hs") ]
         }
     },
     c2011: {
         plata: {
-            semis: [ _scpo("Bella Vista", "Club Atlético Villa del Parque", "18/12", "7hs") ]
+            semis: [ _scpo("Bella Vista", "Club Atlético Villa del Parque", "18/12", "7hs", 1,1,5,3) ],
+            final: [ _scpo("Bella Vista", "Club Villa del Parque", "20/12", "11:05hs") ]
         }
     },
     c2012: {
         oro: {
             octavos: [
-                _scpo("La Armonía", "Santamarina", "18/12", "7hs"),
-                _scpo("Rosario PB", "Guillermo Brown", "18/12", "08:05hs"),
-                _scpo("Liniers", "Vélez Sarsfield", "18/12", "9:10hs")
+                _scpo("La Armonía", "Santamarina", "18/12", "7hs", 0,0,8,7),
+                _scpo("Rosario PB", "Guillermo Brown", "18/12", "08:05hs", 1,1,4,5),
+                _scpo("Liniers", "Vélez Sarsfield", "18/12", "9:10hs", 1,0)
+            ],
+            cuartos: [
+                _scpo("La Armonía", "Mataderos", "19/12", "09:00hs"),
+                _scpo("Liniers", "Beto Ávalos", "19/12", "09:00hs")
             ]
         },
         plata: {
-            cuartos: [ _scpo("Juventud Unida", "A confirmar", "A confirmar", "") ]
+            cuartos: [ _scpo("Juventud Unida", "Fútbol Tenis Club", "18/12", "17:10hs", 0,1) ]
+        },
+        qqn: {
+            cuartos: [ _scpo("Rosario PB", "Esporte Clube de Brasil", "19/12", "08:05hs") ]
         }
     },
     c2013: {
         oro: {
             octavos: [
-                _scpo("Liniers", "Academia Maracanazo Chocontá de Colombia", "18/12", "8:05hs"),
-                _scpo("La Armonía", "Ministerio", "18/12", "10:15hs")
+                _scpo("Liniers", "Academia Maracanazo Chocontá de Colombia", "18/12", "8:05hs", 6,0),
+                _scpo("La Armonía", "Ministerio", "18/12", "10:15hs", 0,3)
+            ],
+            cuartos: [
+                _scpo("Liniers", "Ministerio", "19/12", "10:05hs")
             ]
         },
         plata: {
             semis: [ _scpo("Bella Vista", "San Martín de Carhué", "19/12", "18hs") ]
+        },
+        qqn: {
+            cuartos: [ _scpo("La Armonía", "Academia Maracanazo Chocontá de Colombia", "19/12", "12:05hs") ]
         }
     },
     c2014: {
         oro: {
             octavos: [
-                _scpo("Villa Mitre Fortín", "Club Villa del Parque", "18/12", "11:20hs"),
-                _scpo("Villa Mitre Tricolor", "Club del Valle", "18/12", "14:35hs"),
-                _scpo("Bella Vista A", "Dep. Huergo", "18/12", "15:40hs"),
-                _scpo("Bella Vista B", "Gimnasia de Necochea", "18/12", "16:45hs")
+                _scpo("Villa Mitre Fortín", "Club Villa del Parque", "18/12", "11:20hs", 2,1),
+                _scpo("Villa Mitre Tricolor", "Club del Valle", "18/12", "14:35hs", 1,2),
+                _scpo("Bella Vista A", "Dep. Huergo", "18/12", "15:40hs", 1,0),
+                _scpo("Bella Vista B", "Gimnasia de Necochea", "18/12", "16:45hs", 2,0)
+            ],
+            cuartos: [
+                _scpo("Bella Vista A", "Proyección de Venezuela", "19/12", "07:00hs"),
+                _scpo("Bella Vista B", "Villa Díaz Vélez", "19/12", "07:00hs"),
+                _scpo("Villa Mitre Fortín", "Unión de Arroyo Seco", "19/12", "07:00hs"),
             ]
-        }
+        },
+        qqn: {
+            cuartos: [ _scpo("Villa Mitre Tricolor", "Rivadavia", "19/12", "07:00hs") ]
+        },
     },
     c2015: {
         oro: {
-            octavos: [ _scpo("Villa Mitre Fortín", "La Armonía", "18/12", "11:20hs") ],
+            octavos: [ _scpo("Villa Mitre Fortín", "La Armonía", "18/12", "11:20hs", 6,0) ],
+            cuartos: [ _scpo("Villa Mitre Fortín", "Guillermo Brown", "19/12", "08:05hs") ]
         },
         plata: {
-            octavos: [ _scpo("Bella Vista", "Gimnasia de Necochea", "18/12", "07:30hs") ],
-            cuartos: [ _scpo("Villa Mitre Tricolor", "A confirmar", "A confirmar", "") ]
-        }
+            octavos: [ _scpo("Bella Vista", "Gimnasia de Necochea", "18/12", "07:30hs", 3,0) ],
+            cuartos: [
+                _scpo("Bella Vista", "Unión FC Totoras", "18/12", "14:00hs", 0,0,5,4),
+                _scpo("Villa Mitre Tricolor", "Proyección de Venezuela", "18/12", "15:00hs", 0,4) ],
+            semis: [ _scpo("Bella Vista", "Los Pulpitos", "19/12", "15:30hs") ],
+        },
+        qqn: {
+            cuartos: [ _scpo("La Armonía", "Cipolletti", "19/12", "09:10hs") ]
+        },
     },
     c2016: {
         oro: {
-            octavos: [ _scpo("Bella Vista", "Beto Ávalos Blanco", "18/12", "11:00hs") ]
+            octavos: [ _scpo("Bella Vista", "Beto Ávalos Blanco", "18/12", "11:00hs", 4,1) ],
+            cuartos: [ _scpo("Bella Vista", "Ministerio Azul", "19/12", "07:00hs") ]
         }
     }
 };
@@ -28453,11 +28530,12 @@ function _claseEquipoSurCup(nombre) {
 
 function _playoffsCopaSurCup(copa, bracket) {
     const esOro = copa === 'oro';
-    const colorFase = esOro ? '#b8860b' : '#6c7a89';
+    const esQQN = copa === 'qqn';
+    const esOliver = ['c2012', 'c2013', 'c2015'].includes(catSurCup);
+    const colorFase = esOro ? '#b8860b' : (esQQN ? '#1f6f8b' : '#6c7a89');
     const escudo = (cl, lado) => cl ? `<div class="escudo ${cl}" style="display:inline-block;vertical-align:middle;margin-${lado}:4px;"></div>` : '';
     const fases = [['octavos', 'OCTAVOS DE FINAL'], ['cuartos', 'CUARTOS DE FINAL'], ['semis', 'SEMIFINALES'], ['tercero', 'TERCER PUESTO'], ['final', '🏆 FINAL']];
-    const esOliver = ['c2012', 'c2013', 'c2015'].includes(catSurCup);
-    let h = `<div class="header-t" style="font-size:13px;text-align:center;padding:10px;background:${colorFase};color:#fff;">${esOro ? '🥇 COPA DE ORO' : (esOliver ? '🥉 COPA OLIVER' : '🥈 COPA DE PLATA')}</div>`;
+    let h = `<div class="header-t" style="font-size:13px;text-align:center;padding:10px;background:${colorFase};color:#fff;">${esOro ? '🥇 COPA DE ORO' : (esQQN ? '🏅 COPA PUERTO QQN' : (esOliver ? '🥉 COPA OLIVER' : '🥈 COPA DE PLATA'))}</div>`;
     fases.forEach(([k, titulo]) => {
         if (!bracket[k] || bracket[k].length === 0) return;
         h += `<div class="header-t" style="font-size:11px;background:${k === 'final' ? '#7b1a1a' : '#2c6e49'};">${titulo}</div><table>`;
