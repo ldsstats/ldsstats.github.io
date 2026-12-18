@@ -28430,10 +28430,10 @@ const BD_SURCUP_PLAYOFFS_CAT = {
     c2015: {
         oro: {
             octavos: [ _scpo("Villa Mitre Fortín", "La Armonía", "18/12", "11:20hs") ],
-            cuartos: [ _scpo("Villa Mitre Tricolor", "A confirmar", "A confirmar", "") ]
         },
         plata: {
-            octavos: [ _scpo("Bella Vista", "Gimnasia de Necochea", "18/12", "07:30hs") ]
+            octavos: [ _scpo("Bella Vista", "Gimnasia de Necochea", "18/12", "07:30hs") ],
+            cuartos: [ _scpo("Villa Mitre Tricolor", "A confirmar", "A confirmar", "") ]
         }
     },
     c2016: {
