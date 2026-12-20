@@ -89,29 +89,32 @@ const MERCADO_PASES_CATEGORIAS = {
 
 // Estructura de datos: por categoría, por equipo (clase), sus altas y bajas.
 // Cada movimiento: { jugador: "Nombre Apellido", club: "Club de origen/destino", fecha: "opcional" }
-// Se auto-completa con todos los equipos de cada categoría, arrancando vacío.
+// Equipos de cada categoría para este mercado (se arma por clase, independiente de BD_EQUIPOS).
+const MERCADO_PASES_EQUIPOS = {
+    oficial:         ["libertad", "bellavista", "liniers", "huracan", "sanfrancisco", "villamitre", "olimpo", "sporting"],
+    promocional:     ["dublin", "rosario", "sansinena", "comercial", "tirofederal", "pacificobb", "pacificoc", "laarmonia"],
+    femenino:        ["sporting", "municipales", "bellavista", "liniers", "laarmonia", "villamitre", "empleados", "tirofederal"],
+    segundafemenino: ["libertad", "huracan", "estrellaoro", "olimpo", "rosariopb", "pacificoc", "petroquimicos", "sanfrancisco", "sansinena"],
+    federala:        ["villamitre", "olimpo", "huracan"]
+};
+
 const BD_MERCADO_PASES = {};
 Object.keys(MERCADO_PASES_CATEGORIAS).forEach(cat => {
     BD_MERCADO_PASES[cat] = {};
-    (BD_EQUIPOS[cat] || []).forEach(eq => {
-        BD_MERCADO_PASES[cat][eq.clase] = { altas: [], bajas: [] };
+    (MERCADO_PASES_EQUIPOS[cat] || []).forEach(clase => {
+        BD_MERCADO_PASES[cat][clase] = { altas: [], bajas: [] };
     });
 });
-BD_MERCADO_PASES["federala"] = {
-    villamitre: { altas: [], bajas: [] },
-    olimpo:     { altas: [], bajas: [] }
-};
-
 
 // — OFICIAL —
 BD_MERCADO_PASES["oficial"]["sanfrancisco"].bajas.push({ jugador: "Julio Román (DT)", club: "Libre" });
 
 function generarMercadoPases(cat) {
-const equipos = Object.keys(BD_MERCADO_PASES[cat] || {}).map(clase => BD_EQUIPOS[cat]?.find(e => e.clase === clase) || { nombre: clase, clase }).filter(Boolean);
+const equipos = Object.keys(BD_MERCADO_PASES[cat] || {}).map(clase => BD_EQUIPOS[cat]?.find(e => e.clase === clase) || Object.values(BD_EQUIPOS).flat().find(e => e.clase === clase) || { nombre: clase, clase }).filter(Boolean);
     const datosCat = BD_MERCADO_PASES[cat] || {};
     const etiqueta = MERCADO_PASES_CATEGORIAS[cat] || cat;
 
-    let html = `<div class="header-t">MERCADO DE PASES · INVIERNO 2026 · ${etiqueta.toUpperCase()}</div>`;
+    let html = `<div class="header-t">MERCADO DE PASES · VERANO 2027 · ${etiqueta.toUpperCase()}</div>`;
     html += `<div class="mp-volver" onclick="navegar('home')">← Volver al inicio</div>`;
     html += `<div class="mp-lista-equipos">`;
 
@@ -132,12 +135,12 @@ const equipos = Object.keys(BD_MERCADO_PASES[cat] || {}).map(clase => BD_EQUIPOS
 
 function generarMercadoPasesEquipo(cat, clase) {
     const equipos = BD_EQUIPOS[cat] || [];
-    const equipo = equipos.find(e => e.clase === clase);
+    const equipo = equipos.find(e => e.clase === clase) || Object.values(BD_EQUIPOS).flat().find(e => e.clase === clase);
     const nombre = equipo ? equipo.nombre : clase;
     const etiqueta = MERCADO_PASES_CATEGORIAS[cat] || cat;
     const mov = (BD_MERCADO_PASES[cat] && BD_MERCADO_PASES[cat][clase]) || { altas: [], bajas: [] };
 
-    let html = `<div class="header-t">MERCADO DE PASES · INVIERNO 2026</div>`;
+    let html = `<div class="header-t">MERCADO DE PASES · VERANO 2027</div>`;
     html += `<div class="mp-volver" onclick="navegarMercado('${cat}')">← Volver a ${etiqueta}</div>`;
     html += `<div class="mp-equipo-header">
         <div class="escudo ${clase}" style="width:26px;height:26px;"></div>
@@ -2074,40 +2077,40 @@ function generarHome() {
        ]},
      { id: "2026-12-20", label: "DOM 20/12", torneos: [
             { nombre: "REGIONAL FEDERAL AMATEUR - FINAL - PARTIDO ÚNICO", cat: "regamateurtemporada", torLink: "regamateurtemporada", noAutoResult: true, partidos: [
-            {l:"Huracán", v:"Alianza Cutral Có", hora:"17:00", gl:null, gv:null, claseL:"huracan", claseV:"alianzacc",nota:"Ida: 3-0 - El ganador jugará la final por el ascenso ante Huracán de White"},
+            {l:"Huracán", v:"Alianza Cutral Có", hora:"17:00", gl:2, gv:1, claseL:"huracan", claseV:"alianzacc",nota:"Ida: 3-0 - El ganador jugará la final por el ascenso ante Huracán de White"},
             ]},
             { nombre: "SUR CUP - FINAL COPA ORO - CATEGORÍA 2010", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"La Armonía", v:"Club Villa Obrera", hora:"12:20", gl:null, gv:null, claseL:"laarmonia", claseV:"aconfirmar"},
+            {l:"La Armonía", v:"Club Villa Obrera", hora:"12:20", gl:1, gv:3, claseL:"laarmonia", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FINAL COPA PLATA - CATEGORÍA 2011", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Club Villa del Parque", hora:"11:05", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Club Villa del Parque", hora:"11:05", gl:0, gv:0, pen_l:4, pen_v:2, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 3° PUESTO COPA PLATA - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"La Armonía", v:"Liniers", hora:"10:10", gl:null, gv:null, claseL:"laarmonia", claseV:"liniers"},
             ]},
             { nombre: "SUR CUP - FINAL COPA PUERTO QQN - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Rosario PB", v:"Vélez Sarsfield", hora:"13:00", gl:null, gv:null, claseL:"rosariopb", claseV:"aconfirmar",nota:"Final"},
+            {l:"Rosario PB", v:"Vélez Sarsfield", hora:"13:00", gl:2, gv:0, claseL:"rosariopb", claseV:"aconfirmar",nota:"Final"},
             ]},
             { nombre: "SUR CUP - FINAL COPA ORO - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Liniers", v:"Club del Valle", hora:"09:05", gl:null, gv:null, claseL:"liniers", claseV:"aconfirmar"},
+            {l:"Liniers", v:"Club del Valle", hora:"09:05", gl:2, gv:1, claseL:"liniers", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FINAL COPA OLIVER - CATEGORÍA 2013", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Club Villa del Parque B", hora:"11:15", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Club Villa del Parque B", hora:"11:15", gl:0, gv:0, pen_l:4, pen_v:2, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 3° PUESTO COPA ORO - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista A", v:"Villa Mitre Fortín", hora:"08:00", gl:null, gv:null, claseL:"bellavista", claseV:"villamitre"},
+            {l:"Bella Vista A", v:"Villa Mitre Fortín", hora:"08:00", gl:2, gv:1, claseL:"bellavista", claseV:"villamitre"},
             ]},
             { nombre: "SUR CUP - FINAL COPA PLATA - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Bella Vista B", v:"Proyección de Venezuela", hora:"08:00", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 3° PUESTO COPA ORO - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Villa Mitre Fortín", v:"Argentinos Juniors de Neuquén", hora:"07:00", gl:null, gv:null, claseL:"villamitre", claseV:"aconfirmar"}
+            {l:"Villa Mitre Fortín", v:"Argentinos Juniors de Neuquén", hora:"07:00", gl:3, gv:1, claseL:"villamitre", claseV:"aconfirmar"}
             ]},
             { nombre: "SUR CUP - FINAL COPA OLIVER - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Bella Vista", v:"Proyección de Venezuela", hora:"09:10", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FINAL COPA PLATA - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Selectivo Moreno", hora:"15:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Guillermo Brown (PM)", hora:"15:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
     ];
@@ -24378,17 +24381,21 @@ const BD_REGAMATEUR_PLAYOFFS = {
     quinta: [
         { ida:    { local: "<b>Huracán</b>", clL: "huracan", visitante: "<s>Racing de Olavarría</s>", clV: "racingolavarria", gl: 3, gv: 1, goles_l: ["Leonel Navarro","Brian Scalco","Agustín Seisdedos"], goles_v: [] },
           vuelta: { local: "<s>Racing de Olavarría</s>", clL: "racingolavarria", visitante: "<b>Huracán</b>", clV: "huracan", gl: 1, gv: 0, goles_l: [], goles_v: [] } }
+    ],
+    final: [
+        { partido: { local: "Huracán", clL: "huracan", visitante: "Alianza de Cutral Có", clV: "alianzacc", gl: 2, gv: 1, goles_l: ["Facundo Aguirre","Leonel Navarro"], goles_v: [] },
+          nota: "📍 Jugado en cancha de All Boys de Santa Rosa" }
     ]
 };
 
-let subRondaRegAmateurPlayoffs = 'quinta';
+let subRondaRegAmateurPlayoffs = 'final';
 
 function generarRegAmateurPlayoffs() {
     let html = `<div class="header-t">REGIONAL AMATEUR — PLAYOFFS</div>`;
 
     const rondasRegAmateur = [
         ['segunda', 'Segunda Ronda Regional'], ['tercera', 'Tercera Ronda Regional'],
-        ['cuarta', 'Cuarta Ronda Regional'], ['quinta', 'Quinta Ronda Regional']
+        ['cuarta', 'Cuarta Ronda Regional'], ['quinta', 'Quinta Ronda Regional'], ['final', 'Final']
     ];
     html += `<div style="display:flex;flex-wrap:wrap;gap:6px;padding:8px 8px 4px;background:#f9f9f9;border-bottom:1px solid #eee;">`;
     rondasRegAmateur.forEach(([key, label]) => {
@@ -24402,8 +24409,12 @@ function generarRegAmateurPlayoffs() {
 
     html += `<div class="header-t" style="font-size:11px;background:#2c6e49;">${tituloRonda.toUpperCase()}</div><table>`;
     duelos.forEach((d, i) => {
-        html += _renderPartidoPlayoff(d.ida);
-        html += _renderPartidoPlayoff(d.vuelta);
+        if (d.partido) html += _renderPartidoPlayoff(d.partido, 'Pendiente');
+        if (d.ida) html += _renderPartidoPlayoff(d.ida);
+        if (d.vuelta) html += _renderPartidoPlayoff(d.vuelta);
+        if (d.nota) {
+            html += `<tr><td colspan="3" style="font-size:10px;color:#555;background:#f3f3f3;text-align:center;padding:6px 8px;border-top:1px solid #e0e0e0;">${d.nota}</td></tr>`;
+        }
         if (i < duelos.length - 1) {
             html += `<tr><td colspan="3" style="padding:0;height:20px;background:#729b3c;"></td></tr>`;
         }
@@ -24621,11 +24632,12 @@ BD_GOLEADORES_REGAMATEUR.push({
     ]
 });
 BD_GOLEADORES_REGAMATEUR.push({
-    jugador: "Leonel Navarro", equipo: "Huracán", goles: 4,
+    jugador: "Leonel Navarro", equipo: "Huracán", goles: 5,
     partidos: [
         { rival: "Sarmiento de Pigué", resultado: "Sarmiento de Pigué 1 - 2 Huracán", instancia: "Zona 3 - Fecha 4 - Primera Instancia" },
         { rival: "Ferro de Pico", resultado: "Huracán 5 - 1 Ferro de Pico", instancia: "Bonaerense Pampeana Sur - Cuarta Instancia - Vuelta (DOBLETE)" },
         { rival: "Racing de Olavarría", resultado: "Huracán 3 - 1 Racing de Olavarría", instancia: "Bonaerense Pampeana Sur - Quinta Instancia - Ida" },
+        { rival: "Alianza de Cutral Co", resultado: "Huracán 2 - 1 Alianza de Cutral Co", instancia: "Final" },
     ]
 });
 BD_GOLEADORES_REGAMATEUR.push({
@@ -24668,6 +24680,12 @@ BD_GOLEADORES_REGAMATEUR.push({
     jugador: "Walter Linares", equipo: "Huracán", goles: 1,
     partidos: [
         { rival: "Ferro de Pico", resultado: "Huracán 5 - 1 Ferro de Pico", instancia: "Bonaerense Pampeana Sur - Cuarta Instancia - Vuelta" },
+    ]
+});
+BD_GOLEADORES_REGAMATEUR.push({
+    jugador: "Facundo Aguirre", equipo: "Huracán", goles: 1,
+    partidos: [
+        { rival: "Alianza de Cutral Co", resultado: "Huracán 2 - 1 Alianza de Cutral Co", instancia: "Final" },
     ]
 });
 
@@ -28375,13 +28393,13 @@ const BD_SURCUP_PLAYOFFS_CAT = {
         oro: {
             cuartos: [ _scpo("La Armonía", "Alumni Orense", "18/12", "14:15hs", 1,0) ],
             semis: [ _scpo("La Armonía", "Unión FC Totoras", "19/12", "11:10hs", 0,0,4,2) ],
-            final: [ _scpo("La Armonía", "Club Villa Obrera", "20/12", "12:20hs") ],
+            final: [ _scpo("La Armonía", "Club Villa Obrera", "20/12", "12:20hs",1,3) ],
         }
     },
     c2011: {
         plata: {
             semis: [ _scpo("Bella Vista", "Club Atlético Villa del Parque", "18/12", "7hs", 1,1,5,3) ],
-            final: [ _scpo("Bella Vista", "Club Villa del Parque", "20/12", "11:05hs") ]
+            final: [ _scpo("Bella Vista", "Club Villa del Parque", "20/12", "11:05hs",0,0,4,2) ]
         }
     },
     c2012: {
@@ -28411,7 +28429,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
         qqn: {
             cuartos: [ _scpo("Rosario PB", "Esporte Clube de Brasil", "19/12", "08:05hs", 2,2,4,2) ],
             semis: [ _scpo("Rosario PB", "Unión Güemes", "19/12", "17:20hs",0,0,5,3) ],
-            final: [ _scpo("Rosario PB", "Vélez Sarsfield", "20/12", "13:00hs") ]
+            final: [ _scpo("Rosario PB", "Vélez Sarsfield", "20/12", "13:00hs",2,0) ]
         }
     },
     c2013: {
@@ -28427,12 +28445,12 @@ const BD_SURCUP_PLAYOFFS_CAT = {
                 _scpo("Liniers", "Beto Ávalos Granate", "19/12", "17:05hs",3,0)
             ],
             final: [
-                _scpo("Liniers", "Club del Valle", "20/12", "09:05hs")
+                _scpo("Liniers", "Club del Valle", "20/12", "09:05hs",2,1)
             ]
         },
         oliver: {
             semis: [ _scpo("Bella Vista", "San Martín de Carhué", "19/12", "18hs",5,0) ],
-            final: [ _scpo("Bella Vista", "Club Villa del Parque B", "20/12", "11:15hs") ]
+            final: [ _scpo("Bella Vista", "Club Villa del Parque B", "20/12", "11:15hs",0,0,4,2) ]
         },
         qqn: {
             cuartos: [ _scpo("La Armonía", "Academia Maracanazo Chocontá de Colombia", "19/12", "12:05hs",2,0) ],
@@ -28457,7 +28475,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
                 _scpo("Villa Mitre Fortín", "Villa Díaz Vélez", "19/12", "14:00hs", 0,2),
             ],
             tercero: [
-                _scpo("Bella Vista A", "Villa Mitre Fortín", "20/12", "08:00hs"),
+                _scpo("Bella Vista A", "Villa Mitre Fortín", "20/12", "08:00hs",2,1),
             ],
         },
         plata: {
@@ -28473,7 +28491,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
             octavos: [ _scpo("Villa Mitre Fortín", "La Armonía", "18/12", "11:20hs", 6,0) ],
             cuartos: [ _scpo("Villa Mitre Fortín", "Guillermo Brown", "19/12", "08:05hs",3,0) ],
             semis: [ _scpo("Villa Mitre Fortín", "Club del Valle", "19/12", "15:05hs",0,0,7,8) ],
-            tercero: [ _scpo("Villa Mitre Fortín", "Argentinos Juniors de Neuquén", "20/12", "07:00hs") ],
+            tercero: [ _scpo("Villa Mitre Fortín", "Argentinos Juniors de Neuquén", "20/12", "07:00hs",3,1) ],
         },
         oliver: {
             octavos: [ _scpo("Bella Vista", "Gimnasia de Necochea", "18/12", "07:30hs", 3,0) ],
@@ -28495,7 +28513,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
         },
         plata: {
             semis: [ _scpo("Bella Vista", "Proyección de Venezuela", "19/12", "17:00hs", 2,0) ],
-            final: [ _scpo("Bella Vista", "Selectivo Moreno", "20/12", "15:00hs") ]
+            final: [ _scpo("Bella Vista", "Guillermo Brown", "20/12", "15:00hs") ]
         }
     }
 };
