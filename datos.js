@@ -108,6 +108,7 @@ Object.keys(MERCADO_PASES_CATEGORIAS).forEach(cat => {
 
 // — OFICIAL —
 BD_MERCADO_PASES["oficial"]["sanfrancisco"].bajas.push({ jugador: "Julio Román (DT)", club: "Libre" });
+BD_MERCADO_PASES["oficial"]["bellavista"].bajas.push({ jugador: "Martín Carrillo (DT)", club: "Libre" });
 
 function generarMercadoPases(cat) {
 const equipos = Object.keys(BD_MERCADO_PASES[cat] || {}).map(clase => BD_EQUIPOS[cat]?.find(e => e.clase === clase) || Object.values(BD_EQUIPOS).flat().find(e => e.clase === clase) || { nombre: clase, clase }).filter(Boolean);
@@ -2086,7 +2087,7 @@ function generarHome() {
             {l:"Bella Vista", v:"Club Villa del Parque", hora:"11:05", gl:0, gv:0, pen_l:4, pen_v:2, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 3° PUESTO COPA PLATA - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"La Armonía", v:"Liniers", hora:"10:10", gl:null, gv:null, claseL:"laarmonia", claseV:"liniers"},
+            {l:"La Armonía", v:"Liniers", hora:"10:10", gl:2, gv:1, claseL:"laarmonia", claseV:"liniers"},
             ]},
             { nombre: "SUR CUP - FINAL COPA PUERTO QQN - CATEGORÍA 2012", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Rosario PB", v:"Vélez Sarsfield", hora:"13:00", gl:2, gv:0, claseL:"rosariopb", claseV:"aconfirmar",nota:"Final"},
@@ -2101,7 +2102,7 @@ function generarHome() {
             {l:"Bella Vista A", v:"Villa Mitre Fortín", hora:"08:00", gl:2, gv:1, claseL:"bellavista", claseV:"villamitre"},
             ]},
             { nombre: "SUR CUP - FINAL COPA PLATA - CATEGORÍA 2014", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista B", v:"Proyección de Venezuela", hora:"08:00", gl:null, gv:null, claseL:"bellavistab", claseV:"aconfirmar"},
+            {l:"Bella Vista B", v:"Proyección de Venezuela", hora:"08:00", gl:0, gv:0, pen_l:3, pen_v:1, claseL:"bellavistab", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - 3° PUESTO COPA ORO - CATEGORÍA 2015", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
             {l:"Villa Mitre Fortín", v:"Argentinos Juniors de Neuquén", hora:"07:00", gl:3, gv:1, claseL:"villamitre", claseV:"aconfirmar"}
@@ -2110,7 +2111,7 @@ function generarHome() {
             {l:"Bella Vista", v:"Proyección de Venezuela", hora:"09:10", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
             { nombre: "SUR CUP - FINAL COPA PLATA - CATEGORÍA 2016", cat: "surcup", torLink: "surcup", noAutoResult: true, partidos: [
-            {l:"Bella Vista", v:"Guillermo Brown (PM)", hora:"15:00", gl:null, gv:null, claseL:"bellavista", claseV:"aconfirmar"},
+            {l:"Bella Vista", v:"Guillermo Brown (PM)", hora:"15:00", gl:0, gv:0, pen_l:4, pen_v:3, claseL:"bellavista", claseV:"aconfirmar"},
             ]},
        ]},
     ];
@@ -7681,8 +7682,9 @@ const BD_DETALLES_FUERA = {
             },
             {
                 nombre: "Final",
+                nota: "🏆 Huracán se coronó y ascendió al Federal A",
                 partidos: [
-                    { condicion: "Final",    local: "Huracán de White",          visitante: "Alianza de Cutral Có", gl: 3, gv: 1, goles_local: [], goles_visitante: [] }
+                    { condicion: "Final",    local: "Huracán de White",          visitante: "Alianza de Cutral Có", gl: 2, gv: 1, goles_local: [], goles_visitante: [] }
                 ]
             },
         ]
@@ -18540,6 +18542,9 @@ const BD_H2H = {
         { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Tercera Ronda - Ida", torneo: "regamateurtemp", l: "Huracán", v: "Santa Rita", gl: 3, gv: 0, goles_l: ["Iván Agudiak (2)","Agustín Seisdedos"], goles_v: [] },
         { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Tercera Ronda - Vuelta", torneo: "regamateurtemp", l: "Santa Rita", v: "Huracán", gl: 2, gv: 0, goles_l: [], goles_v: [] },
     ],
+    "Alianza de Cutral Có|Huracán": [
+        { fecha: "Regional Amateur 2026 - Final - 20 dic. - Cancha neutral", torneo: "regamateurtemp", l: "Huracán", v: "Alianza de Cutral Có", gl: 2, gv: 1, goles_l: ["Leonel Navarro","Facundo Aguirre"], goles_v: [] },
+    ],
     "Huracán|Ferro de Pico": [
         { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Cuarta Ronda - Ida", torneo: "regamateurtemp", l: "Ferro de Pico", v: "Huracán", gl: 3, gv: 0, goles_l: [], goles_v: [] },
         { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Cuarta Ronda - Vuelta", torneo: "regamateurtemp", l: "Huracán", v: "Ferro de Pico", gl: 5, gv: 1, goles_l: ["Iván Agudiak (2)","Leonel Navarro (2)","Walter Linares"], goles_v: [] },
@@ -18552,6 +18557,9 @@ const BD_H2H = {
     ],
     "Ferro de Comodoro Rivadavia|Villa Mitre": [
         { fecha: "Torneo Federal Femenino 2026 - Cuartos de final - 05 dic. 2026", torneo: "regamateurfem", l: "Villa Mitre", v: "Ferro de Comodoro Rivadavia", gl: 10, gv: 1, goles_l: [], goles_v: ["Sol Menéndez Perrone (3)","Jéssica Mella (2)","Lucrecia Semper","Dana Ramos","Morena Bouven","Sofía Gómez","Vera Moggia"] },
+    ],
+    "Somra|Villa Mitre": [
+        { fecha: "Torneo Federal Femenino 2026 - Semifinal - 06 dic. 2026", torneo: "regamateurfem", l: "Villa Mitre", v: "Somra", gl: 1, gv: 0, goles_l: ["Vera Moggia"], goles_v: [] },
     ],
     "Huracán|Ferro de Pico": [
         { fecha: "Regional Amateur 2026 - Bonaerense Pampeana Sur - Cuarta Ronda - Ida", torneo: "regamateurtemp", l: "Ferro de Pico", v: "Huracán", gl: 3, gv: 0, goles_l: [], goles_v: [] },
@@ -20654,6 +20662,7 @@ function generarHistorial() {
                         { nombre: "Independiente de San Cayetano",              clase: "indeptesancayetano",      cat: "Regional Amateur" },
                         { nombre: "Ferro de Pico",              clase: "ferropico",      cat: "Regional Amateur" },
                         { nombre: "Racing de Olavarría",              clase: "racingolavarria",      cat: "Regional Amateur" },
+                        { nombre: "Alianza de Cutral Có",              clase: "alianzacc",      cat: "Regional Amateur" },
                     ]
                 },
                 {
@@ -25915,7 +25924,9 @@ const BD_CAMPEONES_2026 = {
     { anio: "2026", equipo: "Pacífico (C)", clase: "pacificoc", detalle: "Ganador del Apertura 2026 al vencer a Sporting por 2-1 el 22/7/2026" }
 ],
     otros:              [
-    { anio: "2026", equipo: "Bella Vista Verde 2015", clase: "bellavista", detalle: "Ganó el torneo PreMundialito disputado en Río Colorado en diciembre de 2026 como invicto" },
+    { anio: "2026", equipo: "Liniers 2013", clase: "liniers", detalle: "Ganó el torneo Sur Cup Internacional disputado en Necochea/Quequén en diciembre de 2026 venciendo a equipos de todo el país y extranjeros", destacado: true },
+    { anio: "2026", equipo: "Bella Vista Verde 2015", clase: "bellavista", detalle: "Ganó el torneo PreMundialito disputado en Río Colorado en diciembre de 2026 como invicto", destacado: true },
+    { anio: "2026", equipo: "Huracán", clase: "huracan", detalle: "Campeón al vencer a Alianza de Cutral Có por 2-1 el 20/12/2026 y ascenso al Federal A", destacado: "verde" },
     { anio: "2026", equipo: "Huracán", clase: "huracan", detalle: "Ganador de la región Bonaerense Pampeana Sur tras vencer a Racing de Olavarría en el global el 22/11/2026" }
 ]
 };
@@ -28420,7 +28431,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
                 _scpo("La Armonía", "Unión de Arroyo Seco", "19/12", "17:05hs",0,1)
             ],
             tercero: [
-                _scpo("Liniers", "La Armonía", "20/12", "10:10hs")
+                _scpo("Liniers", "La Armonía", "20/12", "10:10hs",2,1)
             ]
         },
         oliver: {
@@ -28480,7 +28491,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
         },
         plata: {
             semis: [ _scpo("Bella Vista B", "Unión de Arroyo Seco", "19/12", "14:00hs", 2,0) ],
-            final: [ _scpo("Bella Vista B", "Proyección de Venezuela", "20/12", "08:00hs") ]
+            final: [ _scpo("Bella Vista B", "Proyección de Venezuela", "20/12", "08:00hs",0,0,3,1) ]
         },
         qqn: {
             cuartos: [ _scpo("Villa Mitre Tricolor", "Rivadavia", "19/12", "07:00hs", 0,3) ]
@@ -28513,7 +28524,7 @@ const BD_SURCUP_PLAYOFFS_CAT = {
         },
         plata: {
             semis: [ _scpo("Bella Vista", "Proyección de Venezuela", "19/12", "17:00hs", 2,0) ],
-            final: [ _scpo("Bella Vista", "Guillermo Brown", "20/12", "15:00hs") ]
+            final: [ _scpo("Bella Vista", "Guillermo Brown", "20/12", "15:00hs",0,0,4,3) ]
         }
     }
 };
