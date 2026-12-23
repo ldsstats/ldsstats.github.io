@@ -5435,6 +5435,710 @@ const BD_DETALLES_FUERA = {
             }
         ]
     },
+"Liniers|1997-98|Reclasificatorio": {
+        descripcion: "Al terminar segundo en el Argentino B 1997-98, el Chivo automáticamente clasificó al reclasificatorio. Era una promoción ante los peores del Argentino A",
+        fases: [
+            {
+                nombre: "Reclasificatorio 1997/98",
+                nota: "Liniers no logró ascender",
+                partidos: [
+                    { condicion: "Partido Único", local: "Liniers", visitante: "Concepción FC", gl: 2, gv: 2, pen_l:2, pen_v:3,
+                      nota: "Jugado en cancha de 9 de Julio de Río Cuarto" }
+                ]
+            }
+        ]
+    },
+"Liniers|1994-95|Torneo del Interior": {
+        fases: [
+            {
+                nombre: "Segunda Etapa — Primera Ronda — Zona 1",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Liniers",                  clase: "liniers", pts:11 },
+                            { nombre: "Defensores (Fernández)",                  clase: "", pts:10 },
+                            { nombre: "Dep. Patagones",                  clase: "", pts:8 },
+                            { nombre: "Racing de Carhué",                  clase: "", pts:5 },
+                            { nombre: "Alvarado (MdP)",                  clase: "", pts:4 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Alvarado (MdP)",   gl: 2, gv: 0 },
+                            { condicion: "2° Fecha", local: "Dep. Patagones",              visitante: "Liniers",   gl: 1, gv: 2 },
+                            { condicion: "3° Fecha", local: "Liniers",              visitante: "Racing de Carhué",   gl: 2, gv: 0 },
+                            { condicion: "5° Fecha", local: "Defensores (Fernández)",              visitante: "Liniers",   gl: 3, gv: 0 },
+                            { condicion: "6° Fecha", local: "Alvarado (MdP)",              visitante: "Liniers",   gl: 1, gv: 1 },
+                            { condicion: "7° Fecha", local: "Liniers",              visitante: "Dep. Patagones",   gl: 4, gv: 2 },
+                            { condicion: "8° Fecha", local: "Racing de Carhué",              visitante: "Liniers",   gl: 1, gv: 2 },
+                            { condicion: "10° Fecha", local: "Liniers",              visitante: "Defensores (Fernández)",   gl: 0, gv: 1 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Segunda Etapa — Segunda Ronda — Zona 1",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Cipolletti",                  clase: "", pts:9 },
+                            { nombre: "Liniers",                  clase: "liniers", pts:6 },
+                            { nombre: "Defensores (Fernández)",                  clase: "", pts:5 },
+                            { nombre: "Alianza (Cutral Có)",                  clase: "", pts:4 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Defensores (Fernández)",              visitante: "Liniers",   gl: 3, gv: 1 },
+                            { condicion: "2° Fecha", local: "Liniers",              visitante: "Alianza (CC)",   gl: 2, gv: 1 },
+                            { condicion: "3° Fecha", local: "Liniers",              visitante: "Cipolletti",   gl: 3, gv: 3 },
+                            { condicion: "4° Fecha", local: "Liniers",              visitante: "Defensores (Fernández)",   gl: 2, gv: 1 },
+                            { condicion: "5° Fecha", local: "Alianza (CC)",              visitante: "Liniers",   gl: 2, gv: 0 },
+                            { condicion: "6° Fecha", local: "Cipolletti",              visitante: "Liniers",   gl: 2, gv: 2 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Segunda Etapa — Tercera Ronda — Zona 1",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Cipolletti",                  clase: "", pts:7 },
+                            { nombre: "Rosamonte (Apóstoles)",                  clase: "", pts:7 },
+{ nombre: "Liniers",                  clase: "liniers", pts:7 },
+                            { nombre: "Mitre de Posadas",                  clase: "", pts:3 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Cipolletti",              visitante: "Liniers",   gl: 3, gv: 1 },
+                            { condicion: "2° Fecha", local: "Liniers",              visitante: "Rosamonte",   gl: 2, gv: 2 },
+                            { condicion: "3° Fecha", local: "Liniers",              visitante: "Mitre",   gl: 3, gv: 0 },
+                            { condicion: "4° Fecha", local: "Liniers",              visitante: "Cipolletti",   gl: 0, gv: 0 },
+                            { condicion: "5° Fecha", local: "Rosamonte",              visitante: "Liniers",   gl: 2, gv: 2 },
+                            { condicion: "6° Fecha", local: "Mitre",              visitante: "Liniers",   gl: 1, gv: 2 },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+"Liniers|1996-97|Argentino B": {
+        fases: [
+            {
+                nombre: "Primera Etapa - Región Bonaerense - Grupo B3",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Sporting (Punta Alta)",                  clase: "", pts:6 },
+                            { nombre: "Once Corazones",                  clase: "", pts:5 },
+                            { nombre: "Liniers",                  clase: "liniers", pts:4 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Once Corazones",   gl: 2, gv: 1 },
+                            { condicion: "2° Fecha", local: "Sporting",              visitante: "Liniers",   gl: 1, gv: 1 },
+                            { condicion: "4° Fecha", local: "Once Corazones",              visitante: "Liniers",   gl: 1, gv: 0 },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Sporting",   gl: 1, gv: 5 },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+"Liniers|1997-98|Argentino B": {
+        fases: [
+            {
+                nombre: "Región Bonaerense — Primera fase — Grupo 2",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Liniers",                  clase: "liniers", pts:9 },
+                            { nombre: "Quilmes (Tres Arroyos)",     clase: "",       pts:7 },
+                            { nombre: "Sarmiento de Pigué",    clase: "",       pts:1 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Sarmiento",   gl: 4, gv: 0 },
+                            { condicion: "2° Fecha", local: "Quilmes", visitante: "Liniers",                 gl: 2, gv: 0 },
+                            { condicion: "4° Fecha", local: "Sarmiento", visitante: "Liniers",                gl: 1, gv: 4 },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Quilmes",    gl: 2, gv: 0 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Región Bonaerense - Segunda Fase",
+                nota: "Global: 4-0 para Liniers",
+                partidos: [
+                    { condicion: "Ida",    local: "Liniers",                    visitante: "Independiente de San Cayetano", gl: 2, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Independiente de San Cayetano",    visitante: "Liniers",                 gl: 0, gv: 2, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Segunda Etapa — Grupo 1",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Liniers",                  clase: "liniers", pts:6 },
+                            { nombre: "San Vicente de Pinamar",     clase: "",       pts:4 },
+                            { nombre: "Mataderos de Necochea",    clase: "",       pts:3 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "San Vicente",   gl: 1, gv: 1 },
+                            { condicion: "2° Fecha", local: "Mataderos", visitante: "Liniers",                 gl: 1, gv: 1 },
+                            { condicion: "4° Fecha", local: "San Vicente", visitante: "Liniers",                gl: 2, gv: 2 },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Mataderos",    gl: 1, gv: 0 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Tercera Etapa — Grupo 1",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Liniers",                  clase: "liniers", pts:15 },
+                            { nombre: "CAI (Comodoro Rivadavia)",     clase: "",       pts:14 },
+                            { nombre: "Independiente de Neuquén",     clase: "",       pts:4 },
+                            { nombre: "San Vicente de Pinamar",    clase: "",       pts:3 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "San Vicente",              visitante: "Liniers",   gl: 0, gv: 4 },
+                            { condicion: "2° Fecha", local: "Liniers", visitante: "Independiente",                 gl: 3, gv: 1 },
+                            { condicion: "3° Fecha", local: "CAI", visitante: "Liniers",                 gl: 2, gv: 1 },
+                            { condicion: "4° Fecha", local: "Liniers", visitante: "San Vicente",                gl: 4, gv: 2 },
+                            { condicion: "5° Fecha", local: "Independiente",              visitante: "Liniers",    gl: 1, gv: 2 },
+                            { condicion: "6° Fecha", local: "Liniers", visitante: "CAI",                 gl: 2, gv: 1 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Etapa Final — Grupo A",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Barraca (Paso de los Libres)",     clase: "",       pts:12 },
+                            { nombre: "Liniers",                  clase: "liniers", pts:11 },
+                            { nombre: "Unión de Crespo",     clase: "",       pts:10 },
+                            { nombre: "CAI (Comodoro Rivadavia",    clase: "",       pts:1 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Unión",              visitante: "Liniers",   gl: 1, gv: 2 },
+                            { condicion: "2° Fecha", local: "Liniers", visitante: "CAI",                 gl: 3, gv: 1 },
+                            { condicion: "3° Fecha", local: "Barraca", visitante: "Liniers",                 gl: 3, gv: 0 },
+                            { condicion: "4° Fecha", local: "Liniers", visitante: "Unión",                gl: 2, gv: 2 },
+                            { condicion: "5° Fecha", local: "CAI",              visitante: "Liniers",    gl: 1, gv: 1 },
+                            { condicion: "6° Fecha", local: "Liniers", visitante: "Barraca",                 gl: 2, gv: 1 },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+"Liniers|1999-00|Argentino B": {
+        fases: [
+            {
+                nombre: "Región Bonaerense — Primera Etapa — Zona 1",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Liniers",                  clase: "liniers", pts:9 },
+                            { nombre: "Blanco y Negro (Coronel Suárez)",     clase: "",       pts:7 },
+                            { nombre: "Ferrocarril Sud (Tandil)",    clase: "",       pts:1 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Blanco y Negro",              visitante: "Liniers",   gl: 0, gv: 5 },
+                            { condicion: "3° Fecha", local: "Liniers",              visitante: "Ferrocarril Sud",   gl: 2, gv: 0 },
+                            { condicion: "4° Fecha", local: "Liniers",              visitante: "Blanco y Negro",   gl: 0, gv: 1 },
+                            { condicion: "6° Fecha", local: "Blanco y Negro",              visitante: "Liniers",   gl: 0, gv: 5 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Segunda Etapa — Zona 1",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Liniers",                  clase: "liniers", pts:9 },
+                            { nombre: "Estudiantes (Olavarría)",     clase: "",       pts:9 },
+                            { nombre: "Blanco y Negro",    clase: "",       pts:1 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Blanco y Negro",   gl: 4, gv: 1 },
+                            { condicion: "2° Fecha", local: "Estudiantes",              visitante: "Liniers",   gl: 1, gv: 0 },
+                            { condicion: "4° Fecha", local: "Blanco y Negro",              visitante: "Liniers",   gl: 0, gv: 3 },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Estudiantes",   gl: 5, gv: 0 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Segunda Ronda — Zona 1",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Liniers",                  clase: "liniers", pts:7 },
+                            { nombre: "Banfield (MdP)",     clase: "",       pts:6 },
+                            { nombre: "Quilmes (TA)",    clase: "",       pts:1 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Banfield",   gl: 2, gv: 0 },
+                            { condicion: "2° Fecha", local: "Quilmes",              visitante: "Liniers",   gl: 0, gv: 0 },
+                            { condicion: "4° Fecha", local: "Banfield",              visitante: "Banfield",   gl: 1, gv: 0 },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Quilmes",   gl: 4, gv: 0 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Tercera Etapa — Zona 1",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Banfield",                  clase: "", pts:11 },
+                            { nombre: "Liniers",     clase: "liniers",       pts:11 },
+                            { nombre: "Atl. Santa Rosa",                  clase: "", pts:6 },
+                            { nombre: "Alianza",    clase: "",       pts:1 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Alianza",              visitante: "Liniers",   gl: 0, gv: 1 },
+                            { condicion: "2° Fecha", local: "Liniers",              visitante: "Atl. Santa Rosa",   gl: 2, gv: 1 },
+                            { condicion: "3° Fecha", local: "Liniers",              visitante: "Banfield",   gl: 1, gv: 1 },
+                            { condicion: "4° Fecha", local: "Liniers",              visitante: "Alianza",   gl: 4, gv: 0 },
+                            { condicion: "5° Fecha", local: "Atl. Santa Rosa",              visitante: "Liniers",   gl: 1, gv: 1 },
+                            { condicion: "6° Fecha", local: "Banfield",              visitante: "Liniers",   gl: 3, gv: 1 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Cuarta Etapa — Zona 1",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Tigre (Santo Pipó)",                  clase: "", pts:10 },
+                            { nombre: "Liniers",     clase: "liniers",       pts:8 },
+                            { nombre: "Banfield (MdP)",                  clase: "", pts:8 },
+                            { nombre: "Sporting (Laboulaye)",    clase: "",       pts:6 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Banfield",   gl: 4, gv: 0 },
+                            { condicion: "2° Fecha", local: "Tigre",              visitante: "Liniers",   gl: 2, gv: 1 },
+                            { condicion: "3° Fecha", local: "Liniers",              visitante: "Sporting",   gl: 2, gv: 2 },
+                            { condicion: "4° Fecha", local: "Banfield",              visitante: "Liniers",   gl: 3, gv: 2  },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Tigre",   gl: 1, gv: 1 },
+                            { condicion: "6° Fecha", local: "Sporting",              visitante: "Liniers",   gl: 0, gv: 1 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Quinta Etapa — Zona 1",
+                nota: "Liniers ascendió",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Chacras de Coria",                  clase: "", pts:13 },
+                            { nombre: "Liniers",     clase: "liniers",       pts:12 },
+                            { nombre: "Tigre (Santo Pipó)",                  clase: "", pts:10 },
+                            { nombre: "Sarmiento (Catamarca)",    clase: "",       pts:0 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Tigre",   gl: 4, gv: 1 },
+                            { condicion: "2° Fecha", local: "Sarmiento",              visitante: "Liniers",   gl: 0, gv: 1 },
+                            { condicion: "3° Fecha", local: "Chacras de Coria",              visitante: "Liniers",   gl: 1, gv: 0 },
+                            { condicion: "4° Fecha", local: "Tigre",              visitante: "Liniers",   gl: 2, gv: 1 },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Sarmiento",   gl: 7, gv: 0 },
+                            { condicion: "6° Fecha", local: "Liniers",              visitante: "Chacras de Coria",   gl: 3, gv: 2 },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+"Liniers|2000-01|Argentino A": {
+        fases: [
+            {
+                nombre: "Tabla Acumulada — Zona B",
+                solo_puntos: true,
+                clasificados_rojo: 1,
+                clasificados_promocion: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        nota_zona: "Liniers descendió al Argentino B",
+                        equipos: [
+                            { nombre: "Huracán (TA)",           clase: "", pts:34 },
+                            { nombre: "Juventud Alianza",           clase: "", pts:29 },
+                            { nombre: "Cultural Argentino",           clase: "", pts:26 },
+                            { nombre: "Luján de Cuyo",           clase: "", pts:23 },
+                            { nombre: "CAI",           clase: "", pts:22 },
+                            { nombre: "Huracán (SR)",           clase: "", pts:17 },
+                            { nombre: "Aldosivi",           clase: "", pts:16 },
+                            { nombre: "Gral. Belgrano",           clase: "", pts:15 },
+                            { nombre: "Liniers",           clase: "liniers", pts:13 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha",  local: "CAI",                     visitante: "Liniers",          gl: 0, gv: 0 },
+                            { condicion: "2° Fecha",  local: "Liniers",                     visitante: "Gral. Belgrano",          gl: 3, gv: 2 },
+                            { condicion: "3° Fecha",  local: "Luján de Cuyo",                     visitante: "Liniers",          gl: 4, gv: 1 },
+                            { condicion: "4° Fecha",  local: "Liniers",                     visitante: "Huracán (SR)",          gl: 0, gv: 0 },
+                            { condicion: "5° Fecha",  local: "Huracán (TA)",                     visitante: "Liniers",          gl: 2, gv: 1 },
+                            { condicion: "6° Fecha",  local: "Liniers",                     visitante: "Cultural Argentino",          gl: 1, gv: 2 },
+                            { condicion: "8° Fecha",  local: "Aldosivi",                     visitante: "Liniers",          gl: 3, gv: 1 },
+                            { condicion: "9° Fecha",  local: "Liniers",                     visitante: "Juventud Alianza",          gl: 2, gv: 2 },
+                            { condicion: "10° Fecha",  local: "Liniers",                     visitante: "CAI",          gl: 2, gv: 0 },
+                            { condicion: "11° Fecha",  local: "Gral. Belgrano",                     visitante: "Liniers",          gl: 2, gv: 0 },
+                            { condicion: "12° Fecha",  local: "Liniers",                     visitante: "Luján de Cuyo",          gl: 0, gv: 0 },
+                            { condicion: "13° Fecha",  local: "Huracán (SR)",                     visitante: "Liniers",          gl: 2, gv: 1 },
+                            { condicion: "14° Fecha",  local: "Liniers",                     visitante: "Huracán (TA)",          gl: 2, gv: 3 },
+                            { condicion: "15° Fecha",  local: "Cultural Argentino",                     visitante: "Liniers",          gl: 6, gv: 1 },
+                            { condicion: "17° Fecha",  local: "Liniers",                     visitante: "Aldosivi",          gl: 2, gv: 0 },
+                            { condicion: "18° Fecha",  local: "Juventud Alianza",                     visitante: "Liniers",          gl: 2, gv: 1 },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+"Liniers|2006|Torneo del Interior": {
+        fases: [
+            {
+                nombre: "Primera Fase — Zona 5",
+                solo_puntos: true,
+                clasificados: 2,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Bella Vista",                  clase: "", pts:11 },
+                            { nombre: "Liniers",     clase: "liniers",       pts:11 },
+                            { nombre: "Dep. Patagones",                  clase: "", pts:8 },
+                            { nombre: "Sol de Mayo",    clase: "",       pts:2 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Bella Vista",              visitante: "Liniers",   gl: 2, gv: 2 },
+                            { condicion: "2° Fecha", local: "Liniers",              visitante: "Dep. Patagones",   gl: 3, gv: 1 },
+                            { condicion: "3° Fecha", local: "Sol de Mayo",              visitante: "Liniers",   gl: 1, gv: 2 },
+                            { condicion: "4° Fecha", local: "Liniers",              visitante: "Bella Vista",   gl: 0, gv: 2  },
+                            { condicion: "5° Fecha", local: "Dep. Patagones",              visitante: "Liniers",   gl: 1, gv: 1 },
+                            { condicion: "6° Fecha", local: "Liniers",              visitante: "Sol de Mayo",   gl: 5, gv: 2 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Segunda Fase - Primera Eliminatoria",
+                nota: "Global: 2-1 para All Boys de Santa Rosa",
+                partidos: [
+                    { condicion: "Ida",    local: "Liniers",                    visitante: "All Boys de Santa Rosa", gl: 1, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "All Boys de Santa Rosa",    visitante: "Liniers",                 gl: 2, gv: 0, goles_local: [], goles_visitante: [] }
+                ]
+            }
+        ]
+    },
+"Liniers|2007|Torneo del Interior": {
+        fases: [
+            {
+                nombre: "Primera Fase — Zona 44",
+                solo_puntos: true,
+                clasificados: 1,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Sansinena",                  clase: "", pts:13 },
+                            { nombre: "Liniers",     clase: "liniers",       pts:13 },
+                            { nombre: "Rosario PB",                  clase: "", pts:8 },
+                            { nombre: "Ferroviario (Dorrego)",    clase: "",       pts:0 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Liniers",              visitante: "Sansinena",   gl: 0, gv: 1 },
+                            { condicion: "2° Fecha", local: "Rosario PB",              visitante: "Liniers",   gl: 1, gv: 2 },
+                            { condicion: "3° Fecha", local: "Liniers",              visitante: "Ferroviario",   gl: 2, gv: 1 },
+                            { condicion: "4° Fecha", local: "Sansinena",              visitante: "Liniers",   gl: 1, gv: 2  },
+                            { condicion: "5° Fecha", local: "Liniers",              visitante: "Rosario PB",   gl: 1, gv: 1 },
+                            { condicion: "6° Fecha", local: "Ferroviario",              visitante: "Liniers",   gl: 0, gv: 3 },
+                        ]
+                    }
+                ]
+            },
+            {
+                nombre: "Tabla de Mejores Segundos",
+                solo_puntos: true,
+                clasificados: 39,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+            { nombre: "Salto Grande",                       clase: "", pts:15 },
+            { nombre: "Liniers",                            clase: "liniers", pts:13 },
+            { nombre: "Unión (MdP)",                        clase: "", pts:13 },
+            { nombre: "San Lorenzo de Barrio Lindo",        clase: "", pts:12 },
+            { nombre: "Banfield (San Pedro)",               clase: "", pts:12 },
+            { nombre: "Central Norte (Tucumán)",            clase: "", pts:12 },
+            { nombre: "Alumni de Casilda",                  clase: "", pts:11 },
+            { nombre: "Dep. Unión (Roque Sáenz Peña)",      clase: "", pts:11 },
+            { nombre: "Estrella del Norte",                clase: "", pts:11 },
+            { nombre: "Asoc. Cnel. Brandsen",               clase: "", pts:11 },
+            { nombre: "Sp. Peñarol",                       clase: "", pts:11 },
+            { nombre: "Maronese",                           clase: "", pts:11 },
+            { nombre: "Atl. San Miguel",                    clase: "", pts:11 },
+            { nombre: "Independiente",                      clase: "", pts:11 },
+            { nombre: "La Perla del Oeste",                clase: "", pts:10 },
+            { nombre: "Tiro Federal (Morteros)",            clase: "", pts:10 },
+            { nombre: "Independencia (Gonzales Chávez)",    clase: "", pts:10 },
+            { nombre: "Sp. Bragado",                       clase: "", pts:10 },
+            { nombre: "Sp. Norte (Rafaela)",                clase: "", pts:10 },
+            { nombre: "River de Embarcación",               clase: "", pts:10 },
+            { nombre: "Juv. Unida de Rosario de Lerma",     clase: "", pts:10 },
+            { nombre: "Atl. Cuyaya",                        clase: "", pts:10 },
+            { nombre: "Fortín Club (Pedro Luro)",           clase: "", pts:10 },
+            { nombre: "SD Sapere",                          clase: "", pts:10 },
+            { nombre: "Andino SC",                          clase: "", pts:10 },
+            { nombre: "Sportigo Argentino",                 clase: "", pts:10 },
+            { nombre: "Def. Formosa",                       clase: "", pts:10 },
+            { nombre: "SAC Florencio Varela",               clase: "", pts:9 },
+            { nombre: "Unión Santiago",                     clase: "", pts:9 },
+            { nombre: "Jorge Newbery de Laprida",           clase: "", pts:9 },
+            { nombre: "Atenas (Río Cuarto)",                clase: "", pts:9 },
+            { nombre: "Real Madrid (Río Grande)",           clase: "", pts:9 },
+            { nombre: "Atl. María Grande",                  clase: "", pts:9 },
+            { nombre: "Brandsen (Brandsen)",                clase: "", pts:9 },
+            { nombre: "Atl. Independiente Tirol",           clase: "", pts:9 },
+            { nombre: "Sp. Alberdi",                        clase: "", pts:8 },
+            { nombre: "Unión Calilegua",                    clase: "", pts:8 },
+            { nombre: "Don Orione",                         clase: "", pts:8 },
+            { nombre: "Atl. Villa Gesell",                  clase: "", pts:8 },
+            { nombre: "Fundación San Jorge",                clase: "", pts:8 },
+            { nombre: "CSD Ascensión",                      clase: "", pts:8 },
+            { nombre: "Atl. Nueva Vizaya",                  clase: "", pts:8 },
+            { nombre: "Talleres MP",                        clase: "", pts:8 },
+            { nombre: "Obas Sanitarias",                    clase: "", pts:8 },
+            { nombre: "Sp. Mercedes",                       clase: "", pts:8 },
+            { nombre: "Def. del Este",                      clase: "", pts:8 },
+            { nombre: "Atl. Rivadavia",                     clase: "", pts:7 },
+                        ],
+                        partidos: []
+                    }
+                ]
+            },
+            {
+                nombre: "Tercer ascenso — Primera eliminatoria",
+                nota: "Global: 4-3 Liniers",
+                partidos: [
+                    { condicion: "Ida",    local: "Independencia (Gonzales Chávez)",                visitante: "Liniers", gl: 2, gv: 2, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Liniers",          visitante: "Independencia (Gonzales Chávez)",       gl: 2, gv: 1, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Tercer ascenso — Segunda eliminatoria",
+                nota: "Global: 3-2 Liniers",
+                partidos: [
+                    { condicion: "Ida",    local: "Liniers",                visitante: "Sansinena", gl: 1, gv: 1, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Sansinena",          visitante: "Liniers",       gl: 1, gv: 2, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Tercer ascenso — Tercera eliminatoria",
+                nota: "Global: 3-1 Liniers",
+                partidos: [
+                    { condicion: "Ida",    local: "Carmen de Patagones",                visitante: "Liniers", gl: 0, gv: 2, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Liniers",          visitante: "Carmen de Patagones",       gl: 1, gv: 1, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Tercer ascenso — Cuarta eliminatoria",
+                nota: "Global: 6-1 Liniers",
+                partidos: [
+                    { condicion: "Ida",    local: "Maronese",                visitante: "Liniers", gl: 0, gv: 2, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Liniers",          visitante: "Maronese",       gl: 4, gv: 1, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Final",
+                nota: "Global: 5-2 Liniers - Ascendió el Chivo",
+                partidos: [
+                    { condicion: "Ida",    local: "Liniers",                visitante: "Unión de Mar del Plata", gl: 2, gv: 1, goles_local: [], goles_visitante: [] },
+                    { condicion: "Vuelta", local: "Unión de Mar del Plata",          visitante: "Liniers",       gl: 1, gv: 3, goles_local: [], goles_visitante: [] }
+                ]
+            }
+        ]
+    },
+"Liniers|2007-08|Argentino B": {
+        fases: [
+            {
+                nombre: "Fase clasificatoria — Zona 6",
+                solo_puntos: true,
+                clasificados_rojo: 1,
+                clasificados: 3,
+                zonas: [
+                    {
+                        nombre: "",
+                        equipos: [
+                            { nombre: "Dep. Madryn",                  clase: "", pts:48 },
+                            { nombre: "Bella Vista",                  clase: "", pts:48 },
+                            { nombre: "General Roca",                  clase: "", pts:48 },
+                            { nombre: "Liniers",     clase: "liniers",       pts:48 },
+                            { nombre: "Independiente (NQN)",                  clase: "", pts:38 },
+                            { nombre: "Cruz del Sur",                  clase: "", pts:30 },
+                            { nombre: "Racing (Trelew)",                  clase: "", pts:30 },
+                            { nombre: "Maronese",                  clase: "", pts:23 },
+                        ],
+                        partidos: [
+                            { condicion: "1° Fecha", local: "Racing",        visitante: "Liniers",         gl: 2, gv: 3 },
+                            { condicion: "2° Fecha", local: "Liniers",        visitante: "Roca",            gl: 0, gv: 1 },
+                            { condicion: "3° Fecha", local: "Bella Vista",    visitante: "Liniers",         gl: 2, gv: 1 },
+                            { condicion: "4° Fecha", local: "Liniers",        visitante: "Maronese",        gl: 1, gv: 2 },
+                            { condicion: "5° Fecha", local: "Madryn",         visitante: "Liniers",         gl: 3, gv: 3 },
+                            { condicion: "6° Fecha", local: "Liniers",        visitante: "Cruz del Sur",    gl: 2, gv: 1 },
+                            { condicion: "7° Fecha", local: "Liniers",        visitante: "Independiente",   gl: 3, gv: 1 },
+                            { condicion: "8° Fecha", local: "Liniers",        visitante: "Racing",          gl: 3, gv: 2 },
+                            { condicion: "9° Fecha", local: "Roca",           visitante: "Liniers",         gl: 1, gv: 1 },
+                            { condicion: "10° Fecha", local: "Liniers",       visitante: "Bella Vista",     gl: 1, gv: 1 },
+                            { condicion: "11° Fecha", local: "Maronese",      visitante: "Liniers",         gl: 1, gv: 3 },
+                            { condicion: "12° Fecha", local: "Liniers",       visitante: "Madryn",          gl: 2, gv: 1 },
+                            { condicion: "13° Fecha", local: "Cruz del Sur",  visitante: "Liniers",         gl: 4, gv: 3 },
+                            { condicion: "14° Fecha", local: "Independiente", visitante: "Liniers",         gl: 1, gv: 0 },
+                            { condicion: "15° Fecha", local: "Racing",        visitante: "Liniers",         gl: 0, gv: 1 },
+                            { condicion: "16° Fecha", local: "Liniers",       visitante: "Roca",            gl: 1, gv: 0 },
+                            { condicion: "17° Fecha", local: "Bella Vista",   visitante: "Liniers",         gl: 3, gv: 1 },
+                            { condicion: "18° Fecha", local: "Liniers",       visitante: "Maronese",        gl: 0, gv: 0 },
+                            { condicion: "19° Fecha", local: "Madryn",        visitante: "Liniers",         gl: 1, gv: 0 },
+                            { condicion: "20° Fecha", local: "Liniers",       visitante: "Cruz del Sur",    gl: 2, gv: 1 },
+                            { condicion: "21° Fecha", local: "Liniers",       visitante: "Independiente",   gl: 2, gv: 1 },
+                            { condicion: "22° Fecha", local: "Liniers",       visitante: "Racing",          gl: 3, gv: 0 },
+                            { condicion: "23° Fecha", local: "Roca",          visitante: "Liniers",         gl: 1, gv: 2 },
+                            { condicion: "24° Fecha", local: "Liniers",       visitante: "Bella Vista",     gl: 0, gv: 0 },
+                            { condicion: "25° Fecha", local: "Maronese",      visitante: "Liniers",         gl: 1, gv: 0 },
+                            { condicion: "26° Fecha", local: "Liniers",       visitante: "Madryn",          gl: 1, gv: 1 },
+                            { condicion: "27° Fecha", local: "Cruz del Sur",  visitante: "Liniers",         gl: 1, gv: 2 },
+                            { condicion: "28° Fecha", local: "Independiente", visitante: "Liniers",         gl: 0, gv: 1 },
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "Liniers|2011-12|Copa Argentina": {
+        fases: [
+            {
+                nombre: "Fase Inicial - Zona Interior",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Unión (MdP)", gl: 0, gv: 2, goles_local: [], goles_visitante: [] }
+                ]
+            }
+        ]
+    },
+    "Liniers|2012-13|Copa Argentina": {
+        fases: [
+            {
+                nombre: "Fase Preliminar",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Tiro Federal (BB)", gl: 4, gv: 4, goles_local: [], goles_visitante: [],
+                      nota: "Penales: 5-4 para Tiro Federal" }
+                ]
+            }
+        ]
+    },
+    "Liniers|2013-14|Copa Argentina": {
+        fases: [
+            {
+                nombre: "Fase Preliminar Regional II",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Tiro Federal (BB)", gl: 3, gv: 0, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Fase Preliminar Regional III",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Villa Mitre", gl: 1, gv: 1, goles_local: [], goles_visitante: [],
+                      nota: "Penales 5-3 Villa Mitre." }
+                ]
+            }
+        ]
+    },
+    "Liniers|2014-15|Copa Argentina": {
+        fases: [
+            {
+                nombre: "Grupo B : Federal B - Primera Fase",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Villa Mitre", gl: 2, gv: 1, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "Grupo B : Federal B - Segunda Fase",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Tiro Federal", gl: 0, gv: 0, goles_local: [], goles_visitante: [],
+                      nota: "Penales 3-0 Liniers." }
+                ]
+            },
+            {
+                nombre: "Grupo B : Federal B - Tercera Fase",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Independiente de Río Colorado", gl: 0, gv: 0, goles_local: [], goles_visitante: [],
+                      nota: "Independiente de Río Colorado no se presentó por problemas económicos" }
+                ]
+            },
+            {
+                nombre: "Grupo B : Federal B - Cuarta Fase",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "Petrolero Argentino", gl: 0, gv: 0, goles_local: [], goles_visitante: [],
+                      nota: "Penales: 4-2 Liniers" }
+                ]
+            },
+            {
+                nombre: "Grupo B : Federal B - Etapa Final",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "CAI", gl: 2, gv: 0, goles_local: [], goles_visitante: [] }
+                ]
+            },
+            {
+                nombre: "32vos",
+                partidos: [
+                    { condicion: "Único", local: "Liniers", visitante: "River Plate", gl: 0, gv: 2, goles_local: [], goles_visitante: [] }
+                ]
+            }
+        ]
+    },
     "Puerto Comercial|1974|Torneo Nacional": {
         zona: {
             nombre: "Zona 9 — Torneo Nacional 1974",
@@ -6149,7 +6853,7 @@ const BD_DETALLES_FUERA = {
                 nombre: "Primera Ronda",
                 partidos: [
                     { condicion: "Ida",    local: "Rosario Puerto Belgrano", visitante: "Platense", gl: 3, gv: 2, goles_local: ["Clemente Espinosa", "Ricardo Dagotto", "Marco Rúperez"], goles_visitante: [], nota: "Partido jugado en cancha de Bella Vista" },
-                    { condicion: "Vuelta", local: "Rosario Puerto Belgrano", visitante: "Platense", gl: 0, gv: 2, goles_local: [], goles_visitante: [] }
+                    { condicion: "Vuelta", local: "Platense", visitante: "Rosario Puerto Belgrano", gl: 2, gv: 0, goles_local: [], goles_visitante: [] }
                 ]
             }
         ]
@@ -8436,7 +9140,7 @@ const BD_DETALLES_FUERA = {
             },
             {
                 nombre: "Repechaje",
-                nota: "Global: 3-3. Desamparados avanzó por lanzamiento de moneda",
+                nota: "Global: 2-2. Desamparados avanzó por lanzamiento de moneda",
                 partidos: [
                     { condicion: "Ida",    local: "Desamparados", visitante: "Olimpo",        gl: 0, gv: 0, goles_local: [], goles_visitante: [] },
                     { condicion: "Vuelta", local: "Olimpo",       visitante: "Desamparados",  gl: 2, gv: 2, goles_local: [], goles_visitante: [] }
@@ -8614,7 +9318,7 @@ const BD_DETALLES_FUERA = {
         fases: [
             {
                 nombre: "Grupo 1A — 1° Ronda",
-                nota: "Global: 8-2 para Olimpo",
+                nota: "Global: 9-1 para Olimpo",
                 partidos: [
                     { condicion: "Ida",    local: "Olimpo",               visitante: "San Martín (Pehuajó)", gl: 7, gv: 0, goles_local: [], goles_visitante: [] },
                     { condicion: "Vuelta", local: "San Martín (Pehuajó)", visitante: "Olimpo",               gl: 1, gv: 2, goles_local: [], goles_visitante: [] }
@@ -12852,7 +13556,7 @@ const BD_DETALLES_FUERA = {
             },
             {
                 nombre: "Reválida — 4° Etapa",
-                nota: "Global: 1-1. Pasa Olimpo por ventaja deportiva.",
+                nota: "Global: 2-2. Pasa Olimpo por ventaja deportiva.",
                 partidos: [
                     { condicion: "Ida",    local: "Kimberley",       visitante: "Olimpo",           gl: 1, gv: 1 },
                     { condicion: "Vuelta", local: "Olimpo",               visitante: "Kimberley",   gl: 1, gv: 1 }
@@ -13703,7 +14407,7 @@ const BD_DETALLES_FUERA = {
             },
             {
                 nombre: "Apertura — 2° Fase — Cuartos de Final",
-                nota: "Global: 3-3. Cipolletti avanzó por penales.",
+                nota: "Global: 4-4. Cipolletti avanzó por penales.",
                 partidos: [
                     { condicion: "Ida",    local: "Cipolletti",  visitante: "Villa Mitre", gl: 2, gv: 1 },
                     { condicion: "Vuelta", local: "Villa Mitre", visitante: "Cipolletti",  gl: 3, gv: 2,
@@ -13929,7 +14633,7 @@ const BD_DETALLES_FUERA = {
             },
             {
                 nombre: "Torneo Apertura — 2° Fase — Cuartos de Final",
-                nota: "Global: 3-3. Villa Mitre avanzó por ventaja deportiva.",
+                nota: "Global: 4-4. Villa Mitre avanzó por ventaja deportiva.",
                 partidos: [
                     { condicion: "Ida",    local: "Guillermo Brown", visitante: "Villa Mitre", gl: 3, gv: 1 },
                     { condicion: "Vuelta", local: "Villa Mitre",     visitante: "Guillermo Brown", gl: 3, gv: 1 }
@@ -19875,6 +20579,7 @@ const BD_GOLEADORES_SENIOR = [
     { nombre: "Marcos Pierucci", equipo: "Sansinena", goles: 3 },
     { nombre: "Gabriel Bernengo", equipo: "Sporting", goles: 3 },
     { nombre: "Víctor Torrero", equipo: "Bella Vista", goles: 2 },
+    { nombre: "Gustavo Pereyra", equipo: "Bella Vista", goles: 2 },
     { nombre: "Héctor Soto Sassi", equipo: "Huracán", goles: 2 },
     { nombre: "Sebastián Faillá", equipo: "Huracán", goles: 2 },
     { nombre: "Luis Khin", equipo: "Libertad", goles: 2 },
@@ -19893,10 +20598,8 @@ const BD_GOLEADORES_SENIOR = [
     { nombre: "Nicolás Bellito", equipo: "Bella Vista", goles: 1 },
     { nombre: "Maximiliano Álvarez", equipo: "Bella Vista", goles: 1 },
     { nombre: "Matías Roque", equipo: "Bella Vista", goles: 1 },
-    { nombre: "Gustavo Pereyra", equipo: "Bella Vista", goles: 1 },
     { nombre: "Luciano Álvarez", equipo: "Bella Vista", goles: 1 },
     { nombre: "Fernando Lucas", equipo: "Bella Vista", goles: 1 },
-    { nombre: "Gustavo Pereyra", equipo: "Bella Vista", goles: 1 },
     { nombre: "José Luis Chaparro", equipo: "Bella Vista", goles: 1 },
     { nombre: "Jonathan Bravo de Laguna", equipo: "Comercial", goles: 1 },
     { nombre: "Santiago Ayala", equipo: "Comercial", goles: 1 },
@@ -24065,7 +24768,7 @@ const BD_POSICIONES = {
 ],
         acumulada: [
             { nombre: "Municipales <b>(S)</b>",           clase: "municipales", pj:28, pg:23, pe:3, pp:2, gf:101, gc:25, pts:72 },
-            { nombre: "Tiro Federal <b>(S)</b>",          clase: "tirofederal", pj:28, pg:21, pe:3, pp:4, gf:82, gc:320, pts:66 },
+            { nombre: "Tiro Federal <b>(S)</b>",          clase: "tirofederal", pj:28, pg:21, pe:3, pp:4, gf:82, gc:32, pts:66 },
             { nombre: "Villa Mitre <b>(S)</b>",           clase: "villamitre",  pj:28, pg:20, pe:4, pp:4, gf:117, gc:30, pts:64 },
             { nombre: "Sporting <b>(S)</b>",              clase: "sporting",    pj:28, pg:10, pe:5, pp:13, gf:37, gc:64, pts:35 },
             { nombre: "Empleados de Comercio <b>(S)</b>", clase: "empleados",   pj:28, pg:8, pe:5, pp:15, gf:40, gc:71, pts:29 },
@@ -25789,7 +26492,7 @@ const BD_CRONOLOGIA = [
     { anio: "2023", clase: "bellavista",     nombre: "Bella Vista",      detalle: "8° título: título compartido con Huracán por temporal que imposibilitó jugar la final del 17 de diciembre de 2023)" },
     { anio: "2024", clase: "liniers",     nombre: "Liniers",      detalle: "20° Título: al ganar ambos torneos, superando por penales a Bella Vista en el último partido el 1 de diciembre de 2024" },
     { anio: "2025", clase: "huracan",     nombre: "Huracán",      detalle: "5° título: venció a Bella Vista por penales en cancha de Villa Mitre luego de empatar 1-1 (14 de diciembre de 2025)" },
-    { anio: "2026", clase: "huracan",     nombre: "Huracán",      detalle: "6° título: Bicampeón al vencer al haberse quedado con ambos certámenes del año. La final extra del Clausura la ganó en la última pelota por 3-2 a Bella Vista (2 de diciembre de 2026)" }
+    { anio: "2026", clase: "huracan",     nombre: "Huracán",      detalle: "6° título: Bicampeón al haberse quedado con ambos certámenes del año. La final extra del Clausura la ganó en la última pelota por 3-2 a Bella Vista (2 de diciembre de 2026)" }
 ];
 
 function generarCampeonesHistoricos() {
