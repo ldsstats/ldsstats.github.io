@@ -109,6 +109,7 @@ Object.keys(MERCADO_PASES_CATEGORIAS).forEach(cat => {
 // — OFICIAL —
 BD_MERCADO_PASES["oficial"]["sanfrancisco"].bajas.push({ jugador: "Julio Román (DT)", club: "Libre" });
 BD_MERCADO_PASES["oficial"]["bellavista"].bajas.push({ jugador: "Martín Carrillo (DT)", club: "Libre" });
+BD_MERCADO_PASES["federala"]["villamitre"].bajas.push({ jugador: "Nicolás Cavagnero", club: "Cipolletti" });
 
 function generarMercadoPases(cat) {
 const equipos = Object.keys(BD_MERCADO_PASES[cat] || {}).map(clase => BD_EQUIPOS[cat]?.find(e => e.clase === clase) || Object.values(BD_EQUIPOS).flat().find(e => e.clase === clase) || { nombre: clase, clase }).filter(Boolean);
