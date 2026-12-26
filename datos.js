@@ -110,6 +110,8 @@ Object.keys(MERCADO_PASES_CATEGORIAS).forEach(cat => {
 BD_MERCADO_PASES["oficial"]["sanfrancisco"].bajas.push({ jugador: "Julio Román (DT)", club: "Libre" });
 BD_MERCADO_PASES["oficial"]["bellavista"].bajas.push({ jugador: "Martín Carrillo (DT)", club: "Libre" });
 BD_MERCADO_PASES["federala"]["villamitre"].bajas.push({ jugador: "Nicolás Cavagnero", club: "Cipolletti" });
+BD_MERCADO_PASES["federala"]["olimpo"].bajas.push({ jugador: "Agustín Stancato", club: "Midland" });
+BD_MERCADO_PASES["federala"]["olimpo"].bajas.push({ jugador: "Juan Pablo Lungarzo", club: "Libre" });
 
 function generarMercadoPases(cat) {
 const equipos = Object.keys(BD_MERCADO_PASES[cat] || {}).map(clase => BD_EQUIPOS[cat]?.find(e => e.clase === clase) || Object.values(BD_EQUIPOS).flat().find(e => e.clase === clase) || { nombre: clase, clase }).filter(Boolean);
@@ -6136,6 +6138,176 @@ const BD_DETALLES_FUERA = {
                 nombre: "32vos",
                 partidos: [
                     { condicion: "Único", local: "Liniers", visitante: "River Plate", gl: 0, gv: 2, goles_local: [], goles_visitante: [] }
+                ]
+            }
+        ]
+    },
+    "Liniers|2023|Federal A": {
+        descripcion: "Originalmente el último de cada zona iba a descender de categoría. Sin embargo, el Consejo Federal anunció cambios y redujo el cupo de cuatro a dos descensos, obligando a que los últimos de las cuatro zonas jueguen un repechaje",
+        fases: [
+            {
+                nombre: "Etapa Clasificatoria — Zona A",
+                solo_puntos: true,
+                clasificados: 2,
+                clasificados_amarillo: 4,
+                clasificados_rojo: 1,
+                zonas: [{
+                    nombre: "",
+                    equipos: [
+                        { nombre: "Olimpo",              clase: "olimpo", pj:36, pts:70 },
+                        { nombre: "Villa Mitre",         clase: "villamitre", pj:36, pts:67 },
+                        { nombre: "Cipolletti",          clase: "", pj:36, pts:47 },
+                        { nombre: "Santamarina",     clase: "", pj:36, pts:44 },
+                        { nombre: "Sansinena",           clase: "sansinena", pj:36, pts:43 },
+                        { nombre: "Sol de Mayo",         clase: "", pj:36, pts:38 },
+                        { nombre: "Germinal",        clase: "", pj:36, pts:34 },
+                        { nombre: "Círculo Dep.",    clase: "", pj:36, pts:29 },
+                        { nombre: "Liniers",             clase: "", pj:36, pts:24 }
+                    ],
+                    partidos: [
+                        { condicion: "1° Fecha",  local: "Villa Mitre",      visitante: "Liniers",           gl: 0, gv: 0 },
+                        { condicion: "2° Fecha",  local: "Liniers",           visitante: "Santamarina",       gl: 2, gv: 1 },
+                        { condicion: "3° Fecha",  local: "Cipolletti",        visitante: "Liniers",           gl: 1, gv: 0 },
+                        { condicion: "4° Fecha",  local: "Liniers",           visitante: "Germinal",          gl: 2, gv: 1 },
+                        { condicion: "5° Fecha",  local: "Sol de Mayo",      visitante: "Liniers",           gl: 0, gv: 1 },
+                        { condicion: "6° Fecha",  local: "Liniers",           visitante: "Olimpo",            gl: 2, gv: 2 },
+                        { condicion: "7° Fecha",  local: "Círculo Deportivo", visitante: "Liniers",          gl: 3, gv: 0 },
+                        { condicion: "8° Fecha",  local: "Liniers",           visitante: "Sansinena",         gl: 2, gv: 0 },
+                        { condicion: "10° Fecha", local: "Liniers",           visitante: "Villa Mitre",       gl: 0, gv: 0 },
+                        { condicion: "11° Fecha", local: "Santamarina",       visitante: "Liniers",           gl: 1, gv: 0 },
+                        { condicion: "12° Fecha", local: "Liniers",           visitante: "Cipolletti",        gl: 1, gv: 2 },
+                        { condicion: "13° Fecha", local: "Germinal",          visitante: "Liniers",           gl: 1, gv: 0 },
+                        { condicion: "14° Fecha", local: "Liniers",           visitante: "Sol de Mayo",       gl: 0, gv: 1 },
+                        { condicion: "15° Fecha", local: "Olimpo",            visitante: "Liniers",           gl: 1, gv: 0 },
+                        { condicion: "16° Fecha", local: "Liniers",           visitante: "Círculo Deportivo", gl: 2, gv: 0 },
+                        { condicion: "17° Fecha", local: "Sansinena",         visitante: "Liniers",           gl: 2, gv: 0 },
+                        { condicion: "19° Fecha", local: "Villa Mitre",       visitante: "Liniers",           gl: 4, gv: 1 },
+                        { condicion: "20° Fecha", local: "Liniers",           visitante: "Santamarina",       gl: 0, gv: 1 },
+                        { condicion: "21° Fecha", local: "Cipolletti",        visitante: "Liniers",           gl: 1, gv: 0 },
+                        { condicion: "22° Fecha", local: "Liniers",           visitante: "Germinal",          gl: 1, gv: 3 },
+                        { condicion: "23° Fecha", local: "Sol de Mayo",       visitante: "Liniers",           gl: 3, gv: 0 },
+                        { condicion: "24° Fecha", local: "Liniers",           visitante: "Olimpo",            gl: 1, gv: 3 },
+                        { condicion: "25° Fecha", local: "Círculo Deportivo", visitante: "Liniers",          gl: 0, gv: 0 },
+                        { condicion: "26° Fecha", local: "Liniers",           visitante: "Sansinena",         gl: 0, gv: 1 },
+                        { condicion: "28° Fecha", local: "Liniers",           visitante: "Villa Mitre",       gl: 0, gv: 2 },
+                        { condicion: "29° Fecha", local: "Santamarina",       visitante: "Liniers",           gl: 1, gv: 1 },
+                        { condicion: "30° Fecha", local: "Liniers",           visitante: "Cipolletti",        gl: 0, gv: 1 },
+                        { condicion: "31° Fecha", local: "Germinal",          visitante: "Liniers",           gl: 1, gv: 0 },
+                        { condicion: "32° Fecha", local: "Liniers",           visitante: "Sol de Mayo",       gl: 2, gv: 0 },
+                        { condicion: "33° Fecha", local: "Olimpo",            visitante: "Liniers",           gl: 4, gv: 0 },
+                        { condicion: "34° Fecha", local: "Liniers",           visitante: "Círculo Deportivo", gl: 0, gv: 0 },
+                        { condicion: "35° Fecha", local: "Sansinena",         visitante: "Liniers",           gl: 1, gv: 0 },
+                    ]
+                }]
+            },
+            {
+                nombre: "Definición por el descenso",
+                nota: "Jugado en cancha de Sportivo Las Parejas y suspendido a los 70' por incidentes que involucraron a jugadores e hinchas del Chivo",
+                partidos: [
+                    { condicion: "Partido Único", local: "Liniers", visitante: "Gimnasia de Concepción del Uruguay", gl: 0, gv: 2 }
+                ]
+            }
+        ]
+    },
+    "Liniers|2024-25|Torneo Regional Amateur": {
+        zonas: [
+            {
+                nombre: "Región Bonaerense Pampeana Sur — Primera Ronda — Zona 4",
+                solo_puntos: true,
+                clasificados: 1,
+                equipos: [
+                    { nombre: "Liniers", clase: "liniers",           pts:10 },
+                    { nombre: "Sporting",     clase: "", pts:7 },
+                    { nombre: "Huracán Ciclista",      clase: "",           pts:0 }
+                ],
+                partidos: [
+                    { condicion: "F1", local: "Liniers", visitante: "Sporting",     gl: 1, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "F2", local: "Huracán Ciclista", visitante: "Liniers",     gl: 0, gv: 3, goles_local: [], goles_visitante: [] },
+                    { condicion: "F4", local: "Sporting", visitante: "Liniers",     gl: 0, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "F5", local: "Liniers", visitante: "Huracán Ciclista",     gl: 4, gv: 1, goles_local: [], goles_visitante: [] },
+                ]
+            },
+            {
+                nombre: "Región Bonaerense Pampeana Sur — Segunda Ronda — Octavos de final",
+                solo_partidos: true,
+                partidos: [
+                    {
+                        condicion: "Ida",
+                        local: "All Boys de Santa Rosa", visitante: "Liniers",
+                        gl: 2, gv: 1,
+                        goles_local: [],
+                        goles_visitante: []
+                    },
+                    {
+                        condicion: "Vuelta",
+                        local: "Liniers", visitante: "All Boys (SR)",
+                        gl: 0, gv: 2,
+                        goles_local: [],
+                        goles_visitante: [],
+                        nota:"Global: 4-1 All Boys"
+                    }
+                ]
+            }
+        ]
+    },
+    "Liniers|2025-26|Torneo Regional Amateur": {
+        zonas: [
+            {
+                nombre: "Región Bonaerense Pampeana Sur — Primera Ronda — Zona 2",
+                solo_puntos: true,
+                clasificados: 1,
+                equipos: [
+                    { nombre: "Liniers", clase: "liniers",           pts:7 },
+                    { nombre: "Bella Vista",     clase: "", pts:6 },
+                    { nombre: "Sporting",      clase: "",           pts:4 }
+                ],
+                partidos: [
+                    { condicion: "F2", local: "Liniers", visitante: "Sporting",     gl: 2, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "F3", local: "Bella Vista", visitante: "Liniers",     gl: 0, gv: 0, goles_local: [], goles_visitante: [] },
+                    { condicion: "F5", local: "Sporting", visitante: "Liniers",     gl: 0, gv: 3, goles_local: [], goles_visitante: [] },
+                    { condicion: "F6", local: "Liniers", visitante: "Bella Vista",     gl: 0, gv: 1, goles_local: [], goles_visitante: [] },
+                ]
+            },
+            {
+                nombre: "Región Bonaerense Pampeana Sur — Segunda Ronda — Octavos de final",
+                solo_partidos: true,
+                partidos: [
+                    {
+                        condicion: "Ida",
+                        local: "Huracán Ciclista", visitante: "Liniers",
+                        gl: 1, gv: 2,
+                        goles_local: [],
+                        goles_visitante: []
+                    },
+                    {
+                        condicion: "Vuelta",
+                        local: "Liniers", visitante: "Huracán Ciclista",
+                        gl: 2, gv: 1,
+                        goles_local: [],
+                        goles_visitante: [],
+                        nota:"Global: 4-2 Liniers"
+                    }
+                ]
+            },
+                  {
+                nombre: "Región Bonaerense Pampeana Sur — Segunda Ronda — Cuartos de final",
+                solo_partidos: true,
+                partidos: [
+                    {
+                        condicion: "Ida",
+                        local: "Liniers", visitante: "Ayacucho",
+                        gl: 1, gv: 1,
+                        goles_local: [],
+                        goles_visitante: []
+                    },
+                    {
+                        condicion: "Vuelta",
+                        local: "Ayacucho", visitante: "Liniers",
+                        gl: 0, gv: 0,
+                        goles_local: [],
+                        goles_visitante: [],
+                        nota:"Global: 1-1. Avanza Ayacucho por ventaja deportiva"
+                    }
                 ]
             }
         ]
@@ -25367,12 +25539,12 @@ BD_GOLEADORES_REGAMATEUR.push({
     ]
 });
 BD_GOLEADORES_REGAMATEUR.push({
-    jugador: "Iván Agudiak", equipo: "Huracán", goles: 7,
+    jugador: "Iván Agudiak", equipo: "Huracán", goles: 8,
     partidos: [
         { rival: "Ferro de Olavarría", resultado: "Huracán 3 - 0 Ferro de Olavarría", instancia: "Zona 3 - Fecha 5 - Primera Instancia" },
         { rival: "Independiente de San Cayetano", resultado: "Independiente (SC) 1 - 2 Huracán", instancia: "Segunda Ronda - Bonaerense Pampeana Sur - Ida" },
         { rival: "Independiente de San Cayetano", resultado: "Huracán 1 - 0 Independiente de San Cayetano", instancia: "Bonaerense Pampeana Sur - Segunda Instancia - Vuelta" },
-        { rival: "Santa Rita", resultado: "Huracán 3 - 0 Santa Rita", instancia: "Bonaerense Pampeana Sur - Tercera Instancia - Ida" },
+        { rival: "Santa Rita", resultado: "Huracán 3 - 0 Santa Rita", instancia: "Bonaerense Pampeana Sur - Tercera Instancia - Ida (DOBLETE)" },
         { rival: "Ferro de Pico", resultado: "Huracán 5 - 1 Ferro de Pico", instancia: "Bonaerense Pampeana Sur - Cuarta Instancia - Vuelta (DOBLETE)" },
     ]
 });
